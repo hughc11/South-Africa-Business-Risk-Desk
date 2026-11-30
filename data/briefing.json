@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-11-29T15:38:11.094642+00:00",
-    "generated_display": "29 Nov 2026, 15:38",
+    "generated_at": "2026-11-30T19:22:16.190057+00:00",
+    "generated_display": "30 Nov 2026, 19:22",
     "timezone": "Europe/London",
-    "raw_item_count": 609,
-    "normalised_item_count": 89,
-    "final_item_count": 82,
+    "raw_item_count": 578,
+    "normalised_item_count": 79,
+    "final_item_count": 76,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -19,7 +19,7 @@
       },
       "National and city news": {
         "status": "success",
-        "item_count": 583
+        "item_count": 552
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -35,7 +35,7 @@
     "components": [
       {
         "name": "Security",
-        "score": 31
+        "score": 36
       },
       {
         "name": "Civil unrest",
@@ -43,7 +43,7 @@
       },
       {
         "name": "Infrastructure",
-        "score": 32
+        "score": 29
       },
       {
         "name": "Transport",
@@ -57,7 +57,7 @@
   },
   "timeline": [
     {
-      "date": "29 Nov",
+      "date": "30 Nov",
       "score": 67,
       "explanation": "High national business risk (67/100). The main current drivers are Road and transport disruption, Security and crime."
     }
@@ -69,9 +69,9 @@
       "latitude": -26.2041,
       "longitude": 28.0473,
       "default_zoom": 11,
-      "score": 30,
-      "level": "Guarded",
-      "summary": "Current city risk is being driven by protests and civil unrest, infrastructure."
+      "score": 25,
+      "level": "Low",
+      "summary": "Current city risk is being driven by infrastructure, unclassified news."
     },
     {
       "id": "cape-town",
@@ -89,9 +89,9 @@
       "latitude": -25.7479,
       "longitude": 28.2293,
       "default_zoom": 11,
-      "score": 29,
-      "level": "Low",
-      "summary": "Current city risk is being driven by unclassified news, security and crime."
+      "score": 33,
+      "level": "Guarded",
+      "summary": "Current city risk is being driven by security and crime, unclassified news."
     },
     {
       "id": "durban-ethekwini",
@@ -99,9 +99,9 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 45,
+      "score": 35,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by road and transport disruption, security and crime."
+      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
     {
       "id": "gqeberha",
@@ -109,9 +109,9 @@
       "latitude": -33.9608,
       "longitude": 25.6022,
       "default_zoom": 11,
-      "score": 29,
-      "level": "Low",
-      "summary": "Current city risk is being driven by security and crime."
+      "score": 37,
+      "level": "Guarded",
+      "summary": "No strong city-specific incidents were identified in the current collection period."
     },
     {
       "id": "bloemfontein",
@@ -140,7 +140,7 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "05 Nov 2026, 11:07 UTC",
-    "last_checked": "2026-11-29T15:38:11.094642+00:00",
+    "last_checked": "2026-11-30T19:22:16.190057+00:00",
     "summary": "Local government elections Local government elections are scheduled in South Africa on 4 November 2026. There may be an increase in political activity, including rallies and demonstrations, around the election period. Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel se...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
@@ -161,17 +161,17 @@
       "business_impact_score": 54
     },
     {
-      "title": "Borussia Dortmund vs Bayer Leverkusen predictions: Schick to strike - Goal.com",
+      "title": "Famine may strike four countries in the Horn of Africa all at once - The Economist",
       "location": "National",
       "type": "Demonstration",
       "severity": "Medium",
       "status": "Active",
-      "time_window": "28 Nov 2026, 13:27 UTC",
-      "summary": "Borussia Dortmund vs Bayer Leverkusen predictions: Schick to strike Goal.com",
+      "time_window": "29 Nov 2026, 12:53 UTC",
+      "summary": "Famine may strike four countries in the Horn of Africa all at once The Economist",
       "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
       "confidence": "Reported",
-      "source": "Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbTVzdmFSN2lGemczdWxDQzlIeGRCLTlUcEcwWFFyXzRtNHlXX0JXemxrSkZNMi1QUXM3M1huaGJUVFEyYU1lWHg3cHVDQXR6RENqMEJEeEowX1dBY1h0ckRJLUhYWFBvdDRSNzNMU01GYi1FVmVrY2ZKLTJHamlvdTdnX2FwcFlkZGdQNU5KbHdjbGYtb1pVOUNxczN1NG1oOXk2bnpMQnFHTFd3T0ZlYm1PVUFIcGFFb01idnQwQkxZdw?oc=5",
+      "source": "The Economist",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaERtdC1Zcml4SHo5RTJQX0N3VUNwZWN6VlhRQ2lPQTVnbVloVkgta3N0czhKTmZyVnVoYl9seUdnM2JEdC1fR3lzY05PX0RBQ3ZtU0pWREdJQURUOFVRbWtvcEJ6QnM1ajZtR0FsczF1RlhFQlNuN2gyeVM2QXNocEwyYkVjTHBOeU9BRmJRY0tUNnJhZTRQTlNYSWZHbTZQNFZTOVJ3c1BpYlZMZFBlUFY4b1RsaWp5TlVETUkwU2pwYkRE?oc=5",
       "business_impact_score": 46
     }
   ],
@@ -191,46 +191,116 @@
       "business_impact_score": 54
     },
     {
-      "title": "Power outage hits domestic terminal at O. R. Tambo International Airport - IOL",
+      "title": "Restitution of Land Rights: Withdrawal of various portions of the Farm Wachtenbietjieskop 506 JR",
       "location": "National",
       "city_id": null,
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "29 Nov 2026, 10:16 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (51/100). Assessed as limited disruption, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is direct travel relevance.",
-      "source": "IOL",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUTFJOE1PN0I4T3hja0FTazhITzNwTTlEbnBPRm01Nk93dTBhbHVVT2E3LVd1dkxkTzZxRkdRMTJ4VWdlb2hBVl81LUM2MC1zUmJGZHZobmpEcFVHRlJ6Nm5YS25PSE5BZDV2UTNVQnY0Zlp5bURZYXFabG1aS2RrMXgzUjlrcUlJclkxYUVQemhnRnJURUtKWDhGV25pRWNRaVNMVDRiVEJDTl9nMWpFdjNxWWxWT0M0RFE?oc=5",
-      "business_impact_score": 51
+      "published": "30 Nov 2026, 18:50 UTC",
+      "event_date": "Mon, 30 Nov 2026 18:50:01 +0000",
+      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is movement relevance.",
+      "source": "South African Government",
+      "confidence": "Confirmed",
+      "url": "https://www.gov.za/documents/notices/restitution-land-rights-withdrawal-various-portions-farm-wachtenbietjieskop-506",
+      "business_impact_score": 46
     },
     {
-      "title": "Borussia Dortmund vs Bayer Leverkusen predictions: Schick to strike - Goal.com",
+      "title": "Restitution of Land Rights: Portion 4 and Portion 11 of the farm Rietpan 263 IS.",
+      "location": "National",
+      "city_id": null,
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "30 Nov 2026, 18:46 UTC",
+      "event_date": "Mon, 30 Nov 2026 18:46:06 +0000",
+      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is movement relevance.",
+      "source": "South African Government",
+      "confidence": "Confirmed",
+      "url": "https://www.gov.za/documents/notices/restitution-land-rights-portion-4-and-portion-11-farm-rietpan-263-27-nov-2026",
+      "business_impact_score": 46
+    },
+    {
+      "title": "Restitution of Land Rights: Portion 4 of Marsfontein 91 KS",
+      "location": "National",
+      "city_id": null,
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "30 Nov 2026, 17:45 UTC",
+      "event_date": "Mon, 30 Nov 2026 17:45:46 +0000",
+      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is movement relevance.",
+      "source": "South African Government",
+      "confidence": "Confirmed",
+      "url": "https://www.gov.za/documents/notices/restitution-land-rights-portion-4-marsfontein-91-ks-27-nov-2026",
+      "business_impact_score": 46
+    },
+    {
+      "title": "Restitution of Land Rights : Portion 13 of the Farm Drinkwater 451 IS",
+      "location": "National",
+      "city_id": null,
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "30 Nov 2026, 16:24 UTC",
+      "event_date": "Mon, 30 Nov 2026 16:24:38 +0000",
+      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is movement relevance.",
+      "source": "South African Government",
+      "confidence": "Confirmed",
+      "url": "https://www.gov.za/documents/notices/restitution-land-rights-portion-13-farm-drinkwater-451-27-nov-2026",
+      "business_impact_score": 46
+    },
+    {
+      "title": "Famine may strike four countries in the Horn of Africa all at once - The Economist",
       "location": "National",
       "city_id": null,
       "category": "Protests and civil unrest",
       "relevance": "Moderate",
-      "published": "28 Nov 2026, 13:27 UTC",
+      "published": "29 Nov 2026, 12:53 UTC",
       "event_date": "",
       "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "Goal.com",
+      "source": "The Economist",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbTVzdmFSN2lGemczdWxDQzlIeGRCLTlUcEcwWFFyXzRtNHlXX0JXemxrSkZNMi1QUXM3M1huaGJUVFEyYU1lWHg3cHVDQXR6RENqMEJEeEowX1dBY1h0ckRJLUhYWFBvdDRSNzNMU01GYi1FVmVrY2ZKLTJHamlvdTdnX2FwcFlkZGdQNU5KbHdjbGYtb1pVOUNxczN1NG1oOXk2bnpMQnFHTFd3T0ZlYm1PVUFIcGFFb01idnQwQkxZdw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaERtdC1Zcml4SHo5RTJQX0N3VUNwZWN6VlhRQ2lPQTVnbVloVkgta3N0czhKTmZyVnVoYl9seUdnM2JEdC1fR3lzY05PX0RBQ3ZtU0pWREdJQURUOFVRbWtvcEJ6QnM1ajZtR0FsczF1RlhFQlNuN2gyeVM2QXNocEwyYkVjTHBOeU9BRmJRY0tUNnJhZTRQTlNYSWZHbTZQNFZTOVJ3c1BpYlZMZFBlUFY4b1RsaWp5TlVETUkwU2pwYkRE?oc=5",
       "business_impact_score": 46
     },
     {
-      "title": "Power fully restored at OR Tambo International Airport - EWN",
+      "title": "Pretoria hijacking ends in high-speed chase and arrest - The Citizen",
+      "location": "Pretoria / Tshwane",
+      "city_id": "pretoria-tshwane",
+      "category": "Security and crime",
+      "relevance": "Moderate",
+      "published": "29 Nov 2026, 23:36 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (43/100). Assessed as material incident, with localised (pretoria / tshwane) scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance. Calibration applied: local impact ceiling.",
+      "source": "The Citizen",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOc3h4a0g3Y0ctRHM1V1FEbUlXNGE0VHdva1ZVRkxESEdjbm1ocF9STGRpdDQtaE9hdG1McG1EZV9RZFhyR0sxbE1hc1hyZFZXZldfMXM3WDFkNHNWQVdjOFZBanNJem45N0JRNUdWYzR4akJRcmdsVFZ6ZzdoQjNhdWd5OGNaSS1LVVNYN0ZSTnZGazBGZXBPeTVqa0ZUNGJRT3ZNU2w0UVJsRmhtd1psSEZqZ0M?oc=5",
+      "business_impact_score": 43
+    },
+    {
+      "title": "Economic wrap-up for November 2026",
       "location": "National",
       "city_id": null,
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "29 Nov 2026, 00:56 UTC",
+      "published": "30 Nov 2026, 12:03 UTC",
+      "event_date": "Mon, 30 Nov 2026 12:03:45 +0000",
+      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "Statistics South Africa",
+      "confidence": "Confirmed",
+      "url": "https://www.statssa.gov.za/?p=20169",
+      "business_impact_score": 42
+    },
+    {
+      "title": "Port disruption spreads across UK and North European networks as vessel pressure builds - Kuehne+Nagel",
+      "location": "National",
+      "city_id": null,
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "30 Nov 2026, 10:33 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is direct travel relevance.",
-      "source": "EWN",
+      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "Kuehne+Nagel",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMDZpdG9HeElRNF9xMkVKTWxvd1BNa3NvcFhmLXJ0dXpWbjFNOFpOM1JST3RCNGpvZm81ODJ2MW1NT2RHQWFCN0h5ZDV3eGRvbWVKaE9ZazVFY19nQnFISks0cnd1RVJaa0V6ZmZFcDlXaWpuU2stclV4NW1NN0tRcGhCWQ?oc=5",
-      "business_impact_score": 46
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRDBtLV96NTVrdjBVZ3BKcmJ5VlJ3d3h4eWtUX09MZTdidjdGS2VJVjNmaW1oMmVlWjZmZV9SRHQ2c0VpTTRzT0hxNkdVLWgzZlgxY3VJUTRQRGxVZWpkdVM2cmlTR3BmSTdVcnRTUm0wd2pzX09sRmxUM2tTc2dVYW91SWlwcHRhT0JHQzczaw?oc=5",
+      "business_impact_score": 42
     },
     {
       "title": "Durban port crisis expected to drag into January as medicines, businesses face delays - Inside Politic",
@@ -245,53 +315,25 @@
       "confidence": "Reported",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaFhWdjhhRVIzR1d6RE1OUmkxZzlxWXd4bWpIa0RqTHNSYndwRmRJQ1BmSlBrUTEzT2xVTGpUUUhrdEhpbFFCc1UyQUpjNUl3S2hRY2UzNl81WHczMTBvMnRhakRBc2dpYXpYb1AtQVY5dGdyWXo1YjlZTXA5ZDBsT3lJMkwyS0lQQUF0UDQ1MzM2aWVmbDA3WlZwTTctcWpabnhYa0Q5NlJkc1cyUXZOTURsNA?oc=5",
       "business_impact_score": 42
-    },
-    {
-      "title": "Durban Port delays leave truckers stranded and South African factories under pressure - IOL",
-      "location": "National",
-      "city_id": null,
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "29 Nov 2026, 07:09 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "IOL",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS18wSXp6TVJxdy1Nc2NhX1ZhNEY0b2ktZUFiZ0tOOWlTaTNlZk9aVVNVVTNDWF93ZkoteHVnb0xlbEJqazhaelktS1RQWjZEZVNvaFdwZ04wR0VUcmVVbzZ5MkRaRmpUNTRxOV92TGZlcFB0MHhQd3ZTbUNsYlMzbUlGUk9yWXFyc2xnQ2phSDI4MDdBOS1LZTlfNHRfMnB3Q2ZCWVBfZkxwT0p5d2N3ZGc2QTcxejNYbC10SFVqdk83UXlWY3ljZnZ0Uks?oc=5",
-      "business_impact_score": 42
-    },
-    {
-      "title": "Durban port delays expose businesses to container charges of up to R17,500 a day - themercury.co.za",
-      "location": "National",
-      "city_id": null,
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "28 Nov 2026, 15:14 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "themercury.co.za",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUVGVZaEpBcXZ0YVhYSkVPSWp6R2E1N2JGZWp1SEdaanByamRvckNYcV9BM3BZTVdJdnBPVDUyLV9pZnRXZUZMMHhSN0pYQ1FNRm93Y0U3Zkg0Ykp5b0t6N1BFX0FoQQ?oc=5",
-      "business_impact_score": 42
     }
   ],
   "daily_language_brief": {
-    "date": "2026-11-29",
+    "date": "2026-11-30",
     "afrikaans": {
-      "word": "Kollega",
-      "english": "Colleague",
-      "pronunciation": "koo-LEH-khah",
-      "example": "Laat ek jou aan my kollega voorstel.",
-      "example_english": "Let me introduce you to my colleague.",
-      "use_note": "Useful when making introductions in meetings or workplace settings."
+      "word": "Kantoor",
+      "english": "Office",
+      "pronunciation": "kahn-TOOR",
+      "example": "Ons ontmoet by die kantoor.",
+      "example_english": "We are meeting at the office.",
+      "use_note": "Useful for confirming a workplace or meeting location."
     },
     "isixhosa": {
-      "word": "Sala kakuhle",
-      "english": "Goodbye (to one person staying)",
-      "pronunciation": "SAH-lah kah-KOO-hleh",
-      "example": "Sala kakuhle.",
-      "example_english": "Goodbye.",
-      "use_note": "Traditionally said by the person leaving to one person who is staying."
+      "word": "Molweni",
+      "english": "Hello (several people)",
+      "pronunciation": "moh-LWEH-nee",
+      "example": "Molweni.",
+      "example_english": "Hello, everyone.",
+      "use_note": "The plural greeting, useful when entering a meeting or greeting a group."
     },
     "rotation": "daily",
     "source_type": "curated"
