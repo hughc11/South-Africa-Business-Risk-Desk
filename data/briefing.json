@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-03T07:34:07.019465+00:00",
-    "generated_display": "03 Dec 2026, 07:34",
+    "generated_at": "2026-12-04T14:56:43.022812+00:00",
+    "generated_display": "04 Dec 2026, 14:56",
     "timezone": "Europe/London",
-    "raw_item_count": 568,
-    "normalised_item_count": 80,
-    "final_item_count": 76,
+    "raw_item_count": 591,
+    "normalised_item_count": 89,
+    "final_item_count": 88,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -15,11 +15,11 @@
       },
       "South African Government": {
         "status": "success",
-        "item_count": 20
+        "item_count": 10
       },
       "National and city news": {
         "status": "success",
-        "item_count": 542
+        "item_count": 575
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -28,10 +28,10 @@
     }
   },
   "national": {
-    "score": 64,
+    "score": 66,
     "level": "High",
     "seven_day_change": 0,
-    "summary": "High national business risk (64/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
+    "summary": "High national business risk (66/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
     "components": [
       {
         "name": "Security",
@@ -43,23 +43,23 @@
       },
       {
         "name": "Infrastructure",
-        "score": 30
+        "score": 29
       },
       {
         "name": "Transport",
-        "score": 46
+        "score": 47
       },
       {
         "name": "Business environment",
-        "score": 27
+        "score": 26
       }
     ]
   },
   "timeline": [
     {
-      "date": "03 Dec",
-      "score": 64,
-      "explanation": "High national business risk (64/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
+      "date": "04 Dec",
+      "score": 66,
+      "explanation": "High national business risk (66/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
     }
   ],
   "cities": [
@@ -69,7 +69,7 @@
       "latitude": -26.2041,
       "longitude": 28.0473,
       "default_zoom": 11,
-      "score": 26,
+      "score": 25,
       "level": "Low",
       "summary": "Current city risk is being driven by infrastructure."
     },
@@ -79,9 +79,9 @@
       "latitude": -33.9249,
       "longitude": 18.4241,
       "default_zoom": 11,
-      "score": 49,
+      "score": 30,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by road and transport disruption."
+      "summary": "Current city risk is being driven by road and transport disruption, economy and business."
     },
     {
       "id": "pretoria-tshwane",
@@ -89,7 +89,7 @@
       "latitude": -25.7479,
       "longitude": 28.2293,
       "default_zoom": 11,
-      "score": 35,
+      "score": 38,
       "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
@@ -99,9 +99,9 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 38,
+      "score": 41,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by road and transport disruption, security and crime."
+      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
     {
       "id": "gqeberha",
@@ -111,7 +111,7 @@
       "default_zoom": 11,
       "score": 26,
       "level": "Low",
-      "summary": "Current city risk is being driven by infrastructure."
+      "summary": "Current city risk is being driven by infrastructure, unclassified news."
     },
     {
       "id": "bloemfontein",
@@ -119,7 +119,7 @@
       "latitude": -29.0852,
       "longitude": 26.1596,
       "default_zoom": 11,
-      "score": 35,
+      "score": 36,
       "level": "Guarded",
       "summary": "No strong city-specific incidents were identified in the current collection period."
     },
@@ -129,7 +129,7 @@
       "latitude": -33.0153,
       "longitude": 27.9116,
       "default_zoom": 11,
-      "score": 35,
+      "score": 36,
       "level": "Guarded",
       "summary": "No strong city-specific incidents were identified in the current collection period."
     }
@@ -140,7 +140,7 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "05 Nov 2026, 11:07 UTC",
-    "last_checked": "2026-12-03T07:34:07.019465+00:00",
+    "last_checked": "2026-12-04T14:56:43.022812+00:00",
     "summary": "Local government elections Local government elections are scheduled in South Africa on 4 November 2026. There may be an increase in political activity, including rallies and demonstrations, around the election period. Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel se...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
@@ -152,43 +152,113 @@
       "type": "Road closure",
       "severity": "Medium",
       "status": "Active",
-      "time_window": "02 Dec 2026, 21:29 UTC",
+      "time_window": "03 Dec 2026, 05:11 UTC",
       "summary": "N1 traffic alert: Road closed between Polokwane and Makhado after crash The Citizen",
       "action": "Check the route before departure and allow additional journey time.",
       "confidence": "Reported",
       "source": "The Citizen",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOM2hIOWp4N2N6WHR2ZGRsWC1YT1hPcFBZcm5yMjRlUUxHRU5sN3VMZHlBc2x5SE1XY2tsYXpPOGRqSjJpN0xMcTFhbnFTc3U5VlNud21nRXcyNmtoZUUxVEtOSUhwMGNwQWVQOGs4YnJJZ0lzQjdoSnF0OXRTY2NFcjVic25mMzVWSFR1X2o2S29UTFpQR1Fxc2cyNmdWeFF0bVEyRGJIZXNURVRVYVVsQjhnVHVFQlh2enM0c28taERTbGxIV2NyQlVUdUdTbEQxVkhRWWJQSDdCQzlKOXNMQkRn?oc=5",
       "business_impact_score": 44
+    },
+    {
+      "title": "South Africa's Abrahams and Mocke strike gold at Lifesaving World Championships - HeraldLIVE",
+      "location": "National",
+      "type": "Demonstration",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "04 Dec 2026, 04:50 UTC",
+      "summary": "South Africa's Abrahams and Mocke strike gold at Lifesaving World Championships HeraldLIVE",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
+      "confidence": "Reported",
+      "source": "HeraldLIVE",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd2pKOXNPeWJQMVNEMHRTZmhSeElnMVFCNHo5NWVHek1yaE5YYmFaZ1FIWWI5RUU4eVpvZHpkQU4wNUNpZlRkQUd2ZmNVd2tGYThBb2wzQ0VwTFhSakVILUw2ckloRm93ZUJDVHVENi1FTnhueGh1d3dkVGJfbU5IV2J5LXR0RTlUUno4QTJlUkhlX2tlbGRhNnlVVDM5WW0yOTNieE5XTEQ0RU43YWdJRDZkZmZwUQ?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "We Have The Rights: Protest And Democracy In Three African Cities – Book Review - Eurasia Review",
+      "location": "National",
+      "type": "Demonstration",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "03 Dec 2026, 22:13 UTC",
+      "summary": "We Have The Rights: Protest And Democracy In Three African Cities – Book Review Eurasia Review",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
+      "confidence": "Reported",
+      "source": "Eurasia Review",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMVVDSXpaZHV0ZHRseFZQYmdyWUxBRmgwUjdXT0dCVWIyNWtSQkNmMU1JWHFuakxnRGlveGdsMjFkamZsUnljR1NWcWFaVEo5YVducEVaM1JPUV9QWE5BYmtUS3JqOGEwUDh0VkRvRG5KZ3JZaXRMMHRaZnAwWF9PcDZfTm5jZTFraGs3NVBsQjBTRHNUdUtFNktmUGRPYjFuaUhLUllkLUtDWXY5MXpJaWUzcDlSMHM?oc=5",
+      "business_impact_score": 46
     }
   ],
   "news": [
     {
-      "title": "Pretoria man in court over ‘R70,000 bribe for transport permits’ - TimesLIVE",
-      "location": "Pretoria / Tshwane",
-      "city_id": "pretoria-tshwane",
+      "title": "FlySafair flight delays disrupt morning travel at OR Tambo - thenational.co.za",
+      "location": "National",
+      "city_id": null,
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "02 Dec 2026, 14:47 UTC",
+      "published": "03 Dec 2026, 08:54 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with localised (pretoria / tshwane) scope and substantial business disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is movement relevance.",
-      "source": "TimesLIVE",
+      "summary": "Moderate business impact (51/100). Assessed as limited disruption, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is direct travel relevance.",
+      "source": "thenational.co.za",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS25nLXFXQVFMR1Uwakg0eG8wdm1kRUdoSmhBTUw0Mi1Cc0IzWG5KY0Z6STlDRTZibXF5bnItYTZLcUQwbmwwVVZGcFZmNGQxTEJWdkFLRkYzQmdNTHBWWEFyZC14SVVZZm9TWmpfUWpTa3cyM3hLS3N2U1BaR0xRa1Nha2J1dnRxUlZlQ0trNGY4bHVvMWUtZFVrV0JnaWdlYjVoX2ZYOFo0RTBZeGotR0RSbkhpdElsWmhr?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0lmU3VqX3ZqV2VhVjZBU0lVMTVXZnBKTGNuQlFxaW5yQW9Pbm5iajRreXJ2M3FIRWFhQU4tRV9QMGlHdVRmVVlOLWJGbHQxMzk1aWNNaXR1YjRBeEVoSTliNXRqSW9KR05pM0hCdTZpOXFzc1ZvLWFEWFJTaU9sTVNpdzBER2FPWmRwTHZoeU0yaHhGaXVQdE5lMWZubU1Xd0VJbWxQZTM3Zw?oc=5",
+      "business_impact_score": 51
+    },
+    {
+      "title": "Cape Town gears up for a bumper summer weekend of sport, music and cultural celebrations - City of Cape Town",
+      "location": "Cape Town",
+      "city_id": "cape-town",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "03 Dec 2026, 15:04 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (47/100). Assessed as no clear immediate threat, with localised (cape town) scope and substantial business disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is movement relevance.",
+      "source": "City of Cape Town",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQWTRKUXdWaDNUTE1WYWstQ0g3dVMyajFNOGhEd19YUmdIc2F2cUwxeXhRSy1yRjFSRlVoejlFLU45aUpRdTlJanRUUF9yYl9RVFlDZ1gtMHg1Qkh6QjZBM3FvOU5td0pHZ0xBdGJ3c1RZSTZQdTQ3YzdPXzF1RjRRWVN0NmwzaVpRT0NnNExhQl9ReE9vYzctRjdtTlRVdmhqV3FMbVV1bDJaanptRGtNMmFUZFA1cWMxbVlLYk1RdnludWdBNURzSUs1SQ?oc=5",
+      "business_impact_score": 47
+    },
+    {
+      "title": "Durban port congestion and added security features contributing to delays in Parliament rebuild - EWN",
+      "location": "Durban / eThekwini",
+      "city_id": "durban-ethekwini",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "04 Dec 2026, 13:01 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is movement relevance.",
+      "source": "EWN",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVk5xdjBsQkl2SUNpTThRalJvMVloTVowWmVRS3NqMFJVdjBhNzkxb0VwTVZyVDdjV2syWU5JRkJiQV9HVElESE1hcDA1SjFjTW5lb194aUNsNHFoUnhqZTRHbU1zSWdXYy11VWtpWkMwcDVGZGEyTnVxRmhuaGVHLXlrQ0RGRFZhSjNySnpsWjV1T1BrVzV2R3FLdTJRdmJJUTlQTHpNUE93YzJwR3dzVmZNeWQ0NXhPMjdGVlJSV3JveUt5bmNV?oc=5",
       "business_impact_score": 46
     },
     {
-      "title": "OR Tambo power outage investigated as festive season travel rush approaches - TimesLIVE",
+      "title": "South Africa's Abrahams and Mocke strike gold at Lifesaving World Championships - HeraldLIVE",
       "location": "National",
       "city_id": null,
-      "category": "Infrastructure",
+      "category": "Protests and civil unrest",
       "relevance": "Moderate",
-      "published": "01 Dec 2026, 16:58 UTC",
+      "published": "04 Dec 2026, 04:50 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (45/100). Assessed as limited disruption, with local or unspecified scope and local operational disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is operational relevance. Calibration applied: local impact ceiling.",
-      "source": "TimesLIVE",
+      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "HeraldLIVE",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPM25Qd2hDd1hSZ3g1eTZaakhmTEExUGhVRDZ1bmFWTjkxeHRZQ0p3eWc5b09VZGdSRHYwWFNpTnY5Y3hPWlg4VFVqZ3dnTEtFUThSY0RPNzQ3QUlKOFVBV1dNY3NENjJyNnMyQy1jMGp6VmtXdTRTanJwOFVKaW1leTFETWZ4Z3gwd0J4QVNPQVgxaFNUTi0wcFItZ1B3RnpPQ2diaUFBWkI1MEtlaVY5M3FsRUxuWjJzcnI2ano1aWxwMzR1Ui1FUU9ydG0xdw?oc=5",
-      "business_impact_score": 45
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOd2pKOXNPeWJQMVNEMHRTZmhSeElnMVFCNHo5NWVHek1yaE5YYmFaZ1FIWWI5RUU4eVpvZHpkQU4wNUNpZlRkQUd2ZmNVd2tGYThBb2wzQ0VwTFhSakVILUw2ckloRm93ZUJDVHVENi1FTnhueGh1d3dkVGJfbU5IV2J5LXR0RTlUUno4QTJlUkhlX2tlbGRhNnlVVDM5WW0yOTNieE5XTEQ0RU43YWdJRDZkZmZwUQ?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "We Have The Rights: Protest And Democracy In Three African Cities – Book Review - Eurasia Review",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "03 Dec 2026, 22:13 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "Eurasia Review",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMVVDSXpaZHV0ZHRseFZQYmdyWUxBRmgwUjdXT0dCVWIyNWtSQkNmMU1JWHFuakxnRGlveGdsMjFkamZsUnljR1NWcWFaVEo5YVducEVaM1JPUV9QWE5BYmtUS3JqOGEwUDh0VkRvRG5KZ3JZaXRMMHRaZnAwWF9PcDZfTm5jZTFraGs3NVBsQjBTRHNUdUtFNktmUGRPYjFuaUhLUllkLUtDWXY5MXpJaWUzcDlSMHM?oc=5",
+      "business_impact_score": 46
     },
     {
       "title": "N1 traffic alert: Road closed between Polokwane and Makhado after crash - The Citizen",
@@ -196,7 +266,7 @@
       "city_id": "polokwane",
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "02 Dec 2026, 21:29 UTC",
+      "published": "03 Dec 2026, 05:11 UTC",
       "event_date": "",
       "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (polokwane) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
       "source": "The Citizen",
@@ -205,73 +275,31 @@
       "business_impact_score": 44
     },
     {
-      "title": "Durban Port Delays: Christmas Cargo Deliveries Face Growing Uncertainty - SA Trucker",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "01 Dec 2026, 13:49 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "SA Trucker",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tSjlsVlBfZ2xmTUNnRGdDUUY0T2ZvRHllN3V1eklpbkhONDJlaWZHS1QxcHpJSERVZ3hvZDdNQ21jQXhLd0ZuTmFQd1dzVUJJMkhmckFqMUhKanpmMW5LSDF6dFgtYklTLUZFc295SzMtZzZnaUR3bERB0gF_QVVfeXFMT1lpY1ptTGpWM0VyMVI5eGxHZnA5VWxUM2NkeEQtUVN5RzYyRmF4ZUNCWEFrdmh3NW5oRHBRYkhSaG5yQm5CTnhYWTlIUl8wUzRoTGE4SmJPZ2ZPR1lvQ3YyWUdNSUxBUkZJaV9jQWllNGJRU1g1bWlsb3FxeTZZZw?oc=5",
-      "business_impact_score": 44
-    },
-    {
-      "title": "Transformation in focus as MPs support move to open access to Durban fuel hub for black traders - Engineering News",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "02 Dec 2026, 14:17 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "Engineering News",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOR2hkNFJvSXNqSzlvazRyMjR0XzJqNkFLaWFDTUJEU2ZMM0hlRmg3Skd3RXUyOEhXM0QyRGo5S3FiYzdVYmRDbWQ4SGpwak5vckZRMlFpWU9UcG54b0YzS1ZFVDhZNzRCU1RLanBGc0l0Zjh3Sml1V05QOUUydmVfREN1YU9hcFNEOVZwcExVNWd0YmxXanROdnpkaGZtYlVLbFN0bW5OUjVEUVZ4WEw5b2FSM3dCeXBkV2w1clh6T2hUaC1tN2dEZmRiM2ZnOHdjWG5aT21BUWhwNUpianNUeHNB?oc=5",
-      "business_impact_score": 44
-    },
-    {
-      "title": "New equipment to boost Durban port's container-handling capacity - Sunday Tribune",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "02 Dec 2026, 14:05 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "Sunday Tribune",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmJORkp2UlhTSHVVaFFLa1IzWkJCV3h5eG1UbXUzZlZyMmkyTmltQ3d1SkpZRHZxb2JYT0stNVVTdVpMV2VIaW13VGdsTzRGQjA3LUp5UHFHbnpaQ1RiOTBiMDNzOXVvMVg2ZTlOWUU4bU43czFwUGdPUFVPQmtrdndSWW0xVVc0Z1ZLRU5sOUlkcS1nRkhnQmxpaWVPQ0JyZE5TWUs3R29zRXhY?oc=5",
-      "business_impact_score": 44
-    },
-    {
-      "title": "International conferences: Who can challenge Cape Town’s supremacy? - The Africa Report",
-      "location": "Cape Town",
-      "city_id": "cape-town",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "02 Dec 2026, 09:01 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (cape town) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "The Africa Report",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMGt2UHg2aVdldGJMRTRfR214RFdvbXZ6Q09NNkZ3Rnh1MXo4cExFaE1vdm1CNktOa3N0ZzJtcFpVVHlIZklqS1UzbEFmalFBbGtqNWxiakxpSzJDR3NWeFJmT1NTRV9iSEl3ZV9tVkRxRUg0c1l5b1VNODl6UkFJR2F6cW1wNW80Q3hXTlFONjVrNThNMVFrSXlNRWxJaW02d1B2QXFIWQ?oc=5",
-      "business_impact_score": 44
-    },
-    {
-      "title": "Tshwane spends R274 140 repairing vandalised Pretoria North traffic lights - The Citizen",
+      "title": "Gauteng Traffic Police target high-risk areas in Pretoria festive clampdown - The Citizen",
       "location": "Pretoria / Tshwane",
       "city_id": "pretoria-tshwane",
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "02 Dec 2026, 00:15 UTC",
+      "published": "04 Dec 2026, 08:07 UTC",
       "event_date": "",
       "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (pretoria / tshwane) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
       "source": "The Citizen",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMlB6QnY4a25CX0RVdXZvbG1oamUzcW5zeElMMFVtbGpIWUpBdDFLVzYzR2dERWl6RVNiYTJVV290M3NNZmZPMXBtcjhQYlNtXzdDZVpCRnR2TTFDR09zeWxaNzR6YmJJcW85dlRjWEhWM1phMF9uRGd0LTY0SUJYWDdRNTJmMWpiMTB6T2lWOWJyS1VZN3F6STVxU2FnTDFKSnIyei1rQTVDV1ZnbDRpZUV0ZTh6MWZ3YnZWeTBkU0JEWnhfQ1hlSkVvdHVzakk?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQUhhd0xtUllheFJuS2l6RVZGaG9RMXpkTnJhb1AtRlRJVElyek1xaU9OeDhBS0lCcDhabGxNbUtOOVZnSzhtalRDSktlT1lFTWR5ZUt2SFlxWG9tN1lRWHA1TW90WjVSUWlVaHo5enROdnZQX044VHAtQzFUVDYtNUloN3pLcF9XS0Mwa0c1VDBsRWlEckxmczk1b1I2bDNQUWNMYjJyQTdJbnFmNGprU0twdTQ2M19QUWpoUjNLQXdwUDJpaFJHRUlZTGZYNVk?oc=5",
+      "business_impact_score": 44
+    },
+    {
+      "title": "New equipment to boost Durban port's container-handling capacity - The Mercury.co.za",
+      "location": "Durban / eThekwini",
+      "city_id": "durban-ethekwini",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "02 Dec 2026, 20:05 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "The Mercury.co.za",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcGhtdkVJVjVOQmhya0RtVW9kcDVrQWw5cXI4dm9KX1R3SENqSXdpX0RjbTlQMTdrdnQxTEozdjVabzVEN0t4TkUtN3hfd0habmkzaTZ2YnluU20tNmpRUDhuOGxjdkp4X1pZQzFnM1BVZWJGd2RqTUd3VXhUSGE1eVlGQkwzbmRZU3pUbk5sRURhQXpHSG1IMmFnbnZldTVXYVFIcnNGLWFZaHdOOF9HbWFnWGlHeGJPUmJaMw?oc=5",
       "business_impact_score": 44
     },
     {
@@ -280,7 +308,7 @@
       "city_id": null,
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "02 Dec 2026, 08:34 UTC",
+      "published": "04 Dec 2026, 11:36 UTC",
       "event_date": "",
       "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
       "source": "businessreport.co.za",
@@ -289,37 +317,37 @@
       "business_impact_score": 42
     },
     {
-      "title": "Refugees Act: Standing Committee for Refugee Affairs (SCRA) Rules 2026",
+      "title": "South Africa's next big investment and jobs opportunity - thenational.co.za",
       "location": "National",
       "city_id": null,
-      "category": "Government",
-      "relevance": "Guarded",
-      "published": "02 Dec 2026, 10:16 UTC",
-      "event_date": "Wed, 02 Dec 2026 10:16:02 +0000",
-      "summary": "Guarded business impact (27/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
-      "source": "South African Government",
-      "confidence": "Confirmed",
-      "url": "https://www.gov.za/documents/notices/refugees-act-standing-committee-refugee-affairs-scra-rules-2026-02-dec-2026",
-      "business_impact_score": 27
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "03 Dec 2026, 08:00 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "thenational.co.za",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX0J1Q01DQ3ZnSnlKcDlOT1JaLURGRlItZy1zZWlKekk2c3NUaFNkaWpzZkUxYUVBbk94R09qVkFVZUVhV1dkUUxjQlE1eE5TVkhLZjhnZ3FsWV9mampsOE9xdS1JSHlfbEtIcEtXMXlVaUJvZHB4YmJsOUNvM2MtTUFEQVQ1aDRZS1YtdHMxb2pOYUE0UjVRM3dMYzBuYWJkckow?oc=5",
+      "business_impact_score": 42
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "afrikaans": {
-      "word": "Begin",
-      "english": "Begin / Start",
-      "pronunciation": "buh-KHIN",
-      "example": "Sal ons begin?",
-      "example_english": "Shall we begin?",
-      "use_note": "A concise and useful phrase for opening a meeting once everyone is ready."
+      "word": "Saamstem",
+      "english": "Agree",
+      "pronunciation": "SAHM-stem",
+      "example": "Ek stem saam.",
+      "example_english": "I agree.",
+      "use_note": "Useful in meetings and negotiations when expressing agreement clearly and politely."
     },
     "isixhosa": {
-      "word": "Igama",
-      "english": "Name",
-      "pronunciation": "ee-GAH-mah",
-      "example": "Lithini igama lakho?",
-      "example_english": "What is your name?",
-      "use_note": "Useful in introductions; the full phrase is more practical than using the noun on its own."
+      "word": "Nceda",
+      "english": "Please / Help",
+      "pronunciation": "n-CEH-dah",
+      "example": "Nceda.",
+      "example_english": "Please / Help.",
+      "use_note": "A useful polite or assistance-related expression; the precise meaning depends on the sentence around it."
     },
     "rotation": "daily",
     "source_type": "curated"
