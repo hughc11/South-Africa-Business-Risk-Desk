@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-05T15:42:42.193375+00:00",
-    "generated_display": "05 Dec 2026, 15:42",
+    "generated_at": "2026-12-06T15:44:28.494385+00:00",
+    "generated_display": "06 Dec 2026, 15:44",
     "timezone": "Europe/London",
-    "raw_item_count": 609,
-    "normalised_item_count": 82,
-    "final_item_count": 80,
+    "raw_item_count": 608,
+    "normalised_item_count": 81,
+    "final_item_count": 79,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -19,7 +19,7 @@
       },
       "National and city news": {
         "status": "success",
-        "item_count": 583
+        "item_count": 582
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -28,10 +28,10 @@
     }
   },
   "national": {
-    "score": 63,
+    "score": 64,
     "level": "High",
     "seven_day_change": 0,
-    "summary": "High national business risk (63/100). The main current drivers are Road and transport disruption, Security and crime.",
+    "summary": "High national business risk (64/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
     "components": [
       {
         "name": "Security",
@@ -39,11 +39,11 @@
       },
       {
         "name": "Civil unrest",
-        "score": 0
+        "score": 46
       },
       {
         "name": "Infrastructure",
-        "score": 29
+        "score": 26
       },
       {
         "name": "Transport",
@@ -57,9 +57,9 @@
   },
   "timeline": [
     {
-      "date": "05 Dec",
-      "score": 63,
-      "explanation": "High national business risk (63/100). The main current drivers are Road and transport disruption, Security and crime."
+      "date": "06 Dec",
+      "score": 64,
+      "explanation": "High national business risk (64/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
     }
   ],
   "cities": [
@@ -99,7 +99,7 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 37,
+      "score": 34,
       "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, infrastructure."
     },
@@ -109,9 +109,9 @@
       "latitude": -33.9608,
       "longitude": 25.6022,
       "default_zoom": 11,
-      "score": 26,
+      "score": 25,
       "level": "Low",
-      "summary": "Current city risk is being driven by infrastructure."
+      "summary": "Current city risk is being driven by unclassified news."
     },
     {
       "id": "bloemfontein",
@@ -119,9 +119,9 @@
       "latitude": -29.0852,
       "longitude": 26.1596,
       "default_zoom": 11,
-      "score": 35,
-      "level": "Guarded",
-      "summary": "No strong city-specific incidents were identified in the current collection period."
+      "score": 25,
+      "level": "Low",
+      "summary": "Current city risk is being driven by unclassified news."
     },
     {
       "id": "east-london",
@@ -140,7 +140,7 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "05 Nov 2026, 11:07 UTC",
-    "last_checked": "2026-12-05T15:42:42.193375+00:00",
+    "last_checked": "2026-12-06T15:44:28.494385+00:00",
     "summary": "Local government elections Local government elections are scheduled in South Africa on 4 November 2026. There may be an increase in political activity, including rallies and demonstrations, around the election period. Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel se...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
@@ -148,93 +148,37 @@
   "incidents": [],
   "news": [
     {
-      "title": "Durban port congestion and added security features contributing to delays in Parliament rebuild - EWN",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
+      "title": "The Kingmaker Problem: South Africa’s Hung Councils Need a Two-Strike Rule - The Common Sense",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
       "relevance": "Moderate",
-      "published": "04 Dec 2026, 13:00 UTC",
+      "published": "05 Dec 2026, 03:03 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is movement relevance.",
-      "source": "EWN",
+      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "The Common Sense",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVk5xdjBsQkl2SUNpTThRalJvMVloTVowWmVRS3NqMFJVdjBhNzkxb0VwTVZyVDdjV2syWU5JRkJiQV9HVElESE1hcDA1SjFjTW5lb194aUNsNHFoUnhqZTRHbU1zSWdXYy11VWtpWkMwcDVGZGEyTnVxRmhuaGVHLXlrQ0RGRFZhSjNySnpsWjV1T1BrVzV2R3FLdTJRdmJJUTlQTHpNUE93YzJwR3dzVmZNeWQ0NXhPMjdGVlJSV3JveUt5bmNV?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUnhGekFaUG9iTno4alFaU1dsaF9lWmItbEJjQkJnc2libVFwRC1PZUVsOUtlNVVlWFhFc1hKTUxKUVI5QkNSck1rSlFLRE5nRF8tTHg2WF9MamNDMnQyY0lkcmlJZEV6NTBFbUxlNEIzcF9keHYxOHJSWERCRTRvWWJzYkxwZGhOeGpBaE9Kd25ONGFvVlI0ajZpOEp5dlE?oc=5",
       "business_impact_score": 46
-    },
-    {
-      "title": "Currency and Exchanges Act: Notice and Order of Forfeiture: Travel and Tours (Pty) Limited",
-      "location": "National",
-      "city_id": null,
-      "category": "Economy and business",
-      "relevance": "Guarded",
-      "published": "04 Dec 2026, 07:29 UTC",
-      "event_date": "Fri, 04 Dec 2026 07:29:58 +0000",
-      "summary": "Guarded business impact (28/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is business environment relevance. Calibration applied: local impact ceiling.",
-      "source": "South African Government",
-      "confidence": "Confirmed",
-      "url": "https://www.gov.za/documents/notices/currency-and-exchanges-act-notice-and-order-forfeiture-travel-and-tours-pty",
-      "business_impact_score": 28
-    },
-    {
-      "title": "National Qualifications Framework Act: Call for comments on the proposed Occupational Qualifications for registration on the Occupational Qualifications Sub-Framework for Trades and Occupations",
-      "location": "National",
-      "city_id": null,
-      "category": "Economy and business",
-      "relevance": "Guarded",
-      "published": "04 Dec 2026, 07:34 UTC",
-      "event_date": "Fri, 04 Dec 2026 07:34:18 +0000",
-      "summary": "Guarded business impact (27/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
-      "source": "South African Government",
-      "confidence": "Confirmed",
-      "url": "https://www.gov.za/documents/notices/national-qualifications-framework-act-call-comments-proposed-occupational",
-      "business_impact_score": 27
-    },
-    {
-      "title": "Planning Profession Act: Second Call for nominations to fill vacancies on the SACPLAN Appeal Board (1) and the Council (1)",
-      "location": "National",
-      "city_id": null,
-      "category": "Government",
-      "relevance": "Guarded",
-      "published": "04 Dec 2026, 07:31 UTC",
-      "event_date": "Fri, 04 Dec 2026 07:31:47 +0000",
-      "summary": "Guarded business impact (27/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
-      "source": "South African Government",
-      "confidence": "Confirmed",
-      "url": "https://www.gov.za/documents/notices/planning-profession-act-second-call-nominations-fill-vacancies-sacplan-appeal",
-      "business_impact_score": 27
-    },
-    {
-      "title": "Auditing Profession Act: The adoption of the International Auditing and Assurance Standards Board’s (IAASB) 2026 Handbook of International Quality Management, Auditing, Review, Sustainability and Other Assurance, and Related Service",
-      "location": "National",
-      "city_id": null,
-      "category": "Government",
-      "relevance": "Guarded",
-      "published": "04 Dec 2026, 07:27 UTC",
-      "event_date": "Fri, 04 Dec 2026 07:27:54 +0000",
-      "summary": "Guarded business impact (27/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
-      "source": "South African Government",
-      "confidence": "Confirmed",
-      "url": "https://www.gov.za/documents/notices/auditing-profession-act-adoption-international-auditing-and-assurance-standards-2",
-      "business_impact_score": 27
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "afrikaans": {
-      "word": "Voorstel",
-      "english": "Suggestion / Proposal",
-      "pronunciation": "FOOR-stel",
-      "example": "Wat stel jy voor?",
-      "example_english": "What do you suggest?",
-      "use_note": "Useful for inviting another person's recommendation during a discussion or negotiation."
+      "word": "Verslag",
+      "english": "Report",
+      "pronunciation": "fur-SLAKH",
+      "example": "Ek het die verslag nodig.",
+      "example_english": "I need the report.",
+      "use_note": "Common workplace vocabulary for written reporting and business information."
     },
     "isixhosa": {
-      "word": "Ninjani?",
-      "english": "How are you? (several people)",
-      "pronunciation": "neen-JAH-nee",
-      "example": "Molweni, ninjani?",
-      "example_english": "Hello, how are you all?",
-      "use_note": "The plural form, useful when greeting a small group or team."
+      "word": "Hamba kakuhle",
+      "english": "Goodbye (to one person leaving)",
+      "pronunciation": "HAHM-bah kah-KOO-hleh",
+      "example": "Hamba kakuhle.",
+      "example_english": "Go well / Goodbye.",
+      "use_note": "Traditionally said to one person who is leaving; useful when ending an interaction courteously."
     },
     "rotation": "daily",
     "source_type": "curated"
