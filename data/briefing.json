@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-07T19:45:04.331901+00:00",
-    "generated_display": "07 Dec 2026, 19:45",
+    "generated_at": "2026-12-08T18:37:44.629698+00:00",
+    "generated_display": "08 Dec 2026, 18:37",
     "timezone": "Europe/London",
     "raw_item_count": 609,
-    "normalised_item_count": 106,
-    "final_item_count": 100,
+    "normalised_item_count": 93,
+    "final_item_count": 88,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -35,7 +35,7 @@
     "components": [
       {
         "name": "Security",
-        "score": 36
+        "score": 34
       },
       {
         "name": "Civil unrest",
@@ -51,13 +51,13 @@
       },
       {
         "name": "Business environment",
-        "score": 27
+        "score": 29
       }
     ]
   },
   "timeline": [
     {
-      "date": "07 Dec",
+      "date": "08 Dec",
       "score": 70,
       "explanation": "High national business risk (70/100). The main current drivers are Road and transport disruption, Security and crime."
     }
@@ -69,9 +69,9 @@
       "latitude": -26.2041,
       "longitude": 28.0473,
       "default_zoom": 11,
-      "score": 28,
+      "score": 22,
       "level": "Low",
-      "summary": "Current city risk is being driven by protests and civil unrest, infrastructure."
+      "summary": "Current city risk is being driven by infrastructure."
     },
     {
       "id": "cape-town",
@@ -79,8 +79,8 @@
       "latitude": -33.9249,
       "longitude": 18.4241,
       "default_zoom": 11,
-      "score": 29,
-      "level": "Low",
+      "score": 30,
+      "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
     {
@@ -99,7 +99,7 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 42,
+      "score": 36,
       "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
@@ -111,7 +111,7 @@
       "default_zoom": 11,
       "score": 25,
       "level": "Low",
-      "summary": "Current city risk is being driven by unclassified news."
+      "summary": "Current city risk is being driven by economy and business, unclassified news."
     },
     {
       "id": "bloemfontein",
@@ -119,9 +119,9 @@
       "latitude": -29.0852,
       "longitude": 26.1596,
       "default_zoom": 11,
-      "score": 25,
-      "level": "Low",
-      "summary": "Current city risk is being driven by unclassified news."
+      "score": 38,
+      "level": "Guarded",
+      "summary": "No strong city-specific incidents were identified in the current collection period."
     },
     {
       "id": "east-london",
@@ -140,7 +140,7 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "05 Nov 2026, 11:07 UTC",
-    "last_checked": "2026-12-07T19:45:04.331901+00:00",
+    "last_checked": "2026-12-08T18:37:44.629698+00:00",
     "summary": "Local government elections Local government elections are scheduled in South Africa on 4 November 2026. There may be an increase in political activity, including rallies and demonstrations, around the election period. Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel se...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
@@ -176,21 +176,21 @@
       "business_impact_score": 56
     },
     {
-      "title": "South Africa’s Transnet expects full port terminal operations to resume after cyberattack - CNBC Africa",
+      "title": "Hortgro warns cyber attack threatens South Africa’s fruit exports - Fruitnet",
       "location": "National",
       "city_id": null,
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "07 Dec 2026, 13:16 UTC",
+      "published": "08 Dec 2026, 10:56 UTC",
       "event_date": "",
       "summary": "Moderate business impact (56/100). Assessed as material incident, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "CNBC Africa",
+      "source": "Fruitnet",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaVZ5dUJQTFRTVUhGNkNUQmNZOFN0bjd2TjUxZ2ZnMWRFYXZ4Y0FvalVoZ2NFdHNoUXpJYlhNY3JrWFFQdDEzaGZlaTJKUmxvaDlUMDl1X1JiRmlZOXdIRWtBVnhKRXYydXJZSXg0N1BXWWhEUXVzN3Z5MEV4b2hFQU5aaEVvNE8xbktGcFNfWldUUktkcDV0a1h4Y0xINzB4Umk2Z2ZoeW5jVUFZdjdaU2pvUFpnX3V4VzdTbDd2NEI3S1k?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYUh0dDJNcVhpTmxrY05yUzNzYW84Mm9faUdfQW5Mbmx6ajN6b0FXTThOeDEwRHQ1aklvb3BRdnFGTnZISjhYSW5CRHRxWDNvX2ljSUZ4SU9lMWFfLVZUa0dRTGk1Q21aelhJSVhBSnhaQkVVUm5LczdUeDA1ejNDWVhnbkpTeVZ6cVhrd080ZHZySVgxbEZ5Q1IxVXlhNWFreGdRUkdEOTVfbENlZHlzV012TWg?oc=5",
       "business_impact_score": 56
     },
     {
-      "title": "South Africa’s Transnet begins restoring port operations after cyberattack - Africanews",
+      "title": "South Africa’s Transnet begins restoring port operations after cyberattack - Africanews English",
       "location": "National",
       "city_id": null,
       "category": "Road and transport disruption",
@@ -198,52 +198,24 @@
       "published": "07 Dec 2026, 07:37 UTC",
       "event_date": "",
       "summary": "Moderate business impact (56/100). Assessed as material incident, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "Africanews",
+      "source": "Africanews English",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOclFXQ0ZqeTFxSGpncUxZRnVUSFNSMHNkdEVlT3ZIVmVkWWJmcmVOdEd2ZXlHdVJHYldOVVlmSGRyUF82TkktLU44ZW5hMi1qVmJxVllvcm1ZLVpLM2YzQXRYYmdBWmNfcEJnd2VCaGd2UG9jN0hSTVAteklFdHFsSmRoWFM5am1sQlBBVWhVc1QyN1NwVUU3cFN1MDNZRnB2eGFwQW9rZjBrYnQyWEpPUkJ30gG3AUFVX3lxTE5HYVRRUWdrc010bHpraDFYU3p1WEQ1MEVHSmNQQUMtckFtZHNLUW56c1JvenV6b3J1dm9OREJBQ09ReWRrczVnMjFxSGRKU19oMVdJM1ZFNmdwby1tejNHMHV0VENiR2xDQ2haUmtmX0lsVDhWTkp1TXNPbVBlVy0wV2VGXzlIT1c4ckVZYzZtU29EQWxGR3RhcG9lSmxLMWRLaHBvU1Uzd3BQY1pqVFNwMUprLVhaQQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOclFXQ0ZqeTFxSGpncUxZRnVUSFNSMHNkdEVlT3ZIVmVkWWJmcmVOdEd2ZXlHdVJHYldOVVlmSGRyUF82TkktLU44ZW5hMi1qVmJxVllvcm1ZLVpLM2YzQXRYYmdBWmNfcEJnd2VCaGd2UG9jN0hSTVAteklFdHFsSmRoWFM5am1sQlBBVWhVc1QyN1NwVUU3cFN1MDNZRnB2eGFwQW9rZjBrYnQyWEpPUkJ3?oc=5",
       "business_impact_score": 56
     },
     {
-      "title": "South Africa port operator declares force majeure after cyber attack - TRT Afrika",
-      "location": "National",
-      "city_id": null,
+      "title": "Cape Town installs traffic-light countdown timers in R69 000 CBD congestion trial - IOL",
+      "location": "Cape Town",
+      "city_id": "cape-town",
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "06 Dec 2026, 16:40 UTC",
+      "published": "08 Dec 2026, 06:00 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (56/100). Assessed as material incident, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "TRT Afrika",
+      "summary": "Moderate business impact (47/100). Assessed as no clear immediate threat, with city scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "IOL",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9JWkEwUXBCSWZIYmFfYVo0YmNpWkhUeVdsaVFmeGtVZ3hLU0dqakZFR185VHkyMy1jMl9xbXpPVHE5VkFSWHJyME5HRVh2Sk1DeHV5NlNHdUN3cXd1dUF0SG1DVno?oc=5",
-      "business_impact_score": 56
-    },
-    {
-      "title": "KZN deploys more traffic officers as Durban port delays clog N3, N2 - The Mercury.co.za",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "07 Dec 2026, 08:03 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "The Mercury.co.za",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMl96d2g2a1Q5RGI1d2ZyQWQtMGxQemgtRzNjSjM0NGdOUVNvRmhNM0xmRU5NWjl6blBWSE5LNXZFUldlWVlZcW9jdm8tT296R21EVGZvNFdDOFJQbi1CemtNSEFVdG9rQmRMcHdrbTRKb2FEbXJySHV0eEtoOHdNNGlHTFpCcGdQMlVXUEI1OEtXRUhwTmNxQk9BYVBBUnM3SE1JSldsTVY1djVPRUlxOU5URG5kcGJqXzgtdlFkUWRhQQ?oc=5",
-      "business_impact_score": 44
-    },
-    {
-      "title": "TPT declares force majeure after cyber disruption - Freight News",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "06 Dec 2026, 17:35 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "Freight News",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQzVxZnlDUGEzTlgzQ1pyQUwybHJMRGthNmJiZ3c4bk9qTjdLRlR1ejFvM1NrMFc0aWNlNEpKTF9teWZRZmdIVUVlX2NsUGpkeUVjMktORGVMakIzS2lNUVdNTnAwUEFlYzd0Z1dUTGRHRV9aREJwN09oMnlJVUMyN3hrakc5UWtqNmRZ?oc=5",
-      "business_impact_score": 44
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUWRvY19lT3hCR3RVdmhSZzVnQVRrZmF1blRFamprS2FPQUpHaTI0V0l0NVliU1NPOVdKN2xDWHJSbjRveUNwNmZFSU54STYzc0FiQ1pfVTFfYXR0UEp2ckZTclVmUV9fb3M5QTNxVUU0bk02RXJTbTRkaHdVMkZid0ltdTNuSl9vZ0ZzQUx2NnN6VTlCclRidGVTclpybGM1aExMVXViZ3k5TDNHZl9UVmJZTVBvVFU0SHBsWXI2QndfVVBJ?oc=5",
+      "business_impact_score": 47
     },
     {
       "title": "Transnet force majeure: Cyber threat disrupts operations at South Africa's ports - BBC",
@@ -260,6 +232,34 @@
       "business_impact_score": 44
     },
     {
+      "title": "Hortgro calls for urgent clarity on port recovery as fruit exports face disruption - FreshPlaza",
+      "location": "National",
+      "city_id": null,
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "08 Dec 2026, 17:12 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "FreshPlaza",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPemlNZjJYazgyVXNDZ3ZlTHJzUWt4NWE4R3JISXFJSEgzY3VVdG1BLVFHMXItQ3dOajNWNnhoM2JJMU5GNnVabno1RF9pN0VOa0tWaFN0bTlDNzJDeWlidzREQmlhZG55N2J6eEZQbzRXSWdXNk1yQ2dDYWZLcFk2SVloNjZuaWlfTG9iajBSY3NwLUxUVmtHdWRLV2NIZWNVaGxpQnVVOWZsT3dYd0piZk1INGF0dTNWZzlXZ2JaTl9vaHRDQkVKVHNqNUYxZw?oc=5",
+      "business_impact_score": 42
+    },
+    {
+      "title": "Festive shopping under pressure as port delays threaten stock deliveries - IOL",
+      "location": "National",
+      "city_id": null,
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "07 Dec 2026, 14:21 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "IOL",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc1JiNVQxbHFwY2FNRkN6UFUzcVZpd3R6YTRfSGdMcDFiQ0tmVGxSMVlEWk5wQWQ0RmhSTHk2bDk3cWRhUVEyaTFVbk5zZWJtMjBBUXdmdmVEcnRoY0dJQXZPSWZsSVVrVUxZZ1lUbEhFODBYSUVZcjVSa0NuSDdhdTdmeTZ4ZVh4WVNTcW9xbU5KUmFLb0VxR0dDZVZfRlpwSFlCOHlBZk1WSkZFa2M5bEdSeGxvY3dIMXk3YTZn?oc=5",
+      "business_impact_score": 42
+    },
+    {
       "title": "Importers suffer as Durban port delays jeopardise SARB deadline - thenational.co.za",
       "location": "National",
       "city_id": null,
@@ -274,37 +274,37 @@
       "business_impact_score": 42
     },
     {
-      "title": "Festive shopping under pressure as port delays threaten stock deliveries - IOL",
+      "title": "Transnet Cybersecurity Breach Disrupts Five Ports as Company Declares Force Majeure - newsnote",
       "location": "National",
       "city_id": null,
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "06 Dec 2026, 08:00 UTC",
+      "published": "06 Dec 2026, 21:03 UTC",
       "event_date": "",
       "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "IOL",
+      "source": "newsnote",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc1JiNVQxbHFwY2FNRkN6UFUzcVZpd3R6YTRfSGdMcDFiQ0tmVGxSMVlEWk5wQWQ0RmhSTHk2bDk3cWRhUVEyaTFVbk5zZWJtMjBBUXdmdmVEcnRoY0dJQXZPSWZsSVVrVUxZZ1lUbEhFODBYSUVZcjVSa0NuSDdhdTdmeTZ4ZVh4WVNTcW9xbU5KUmFLb0VxR0dDZVZfRlpwSFlCOHlBZk1WSkZFa2M5bEdSeGxvY3dIMXk3YTZn?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSk1hQ21XeEQwMnJIeFk5MjVzMXZaZFFxUEppOXJ1QXA5ZW03c1RkVEZWbFd3M2xmVDVvTGtja1pZQnJFbEhQYlBUNTAyQkIxOGFJN2s2NW94SXNiekpSVkpCRXB2aGF6ckd6WV9lYXA3MHdfSXN6bmxnY0RrYjV5LTRadGNZMlVYN040OHRybkFHU18zUkQwcHNBeW0teXNEbU92Mzk0cVBCLTA?oc=5",
       "business_impact_score": 42
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "afrikaans": {
-      "word": "Aanbieding",
-      "english": "Presentation",
-      "pronunciation": "AHN-bee-ding",
-      "example": "Dankie vir die aanbieding.",
-      "example_english": "Thank you for the presentation.",
-      "use_note": "Useful around briefings, pitches and formal business presentations."
+      "word": "Adviseur",
+      "english": "Adviser",
+      "pronunciation": "at-fuh-SUR",
+      "example": "Sy is ons adviseur.",
+      "example_english": "She is our adviser.",
+      "use_note": "Useful when describing professional roles in consulting or business discussions."
     },
     "isixhosa": {
-      "word": "Wamkelekile",
-      "english": "Welcome",
-      "pronunciation": "wahm-keh-LEH-kee-leh",
-      "example": "Wamkelekile.",
-      "example_english": "Welcome.",
-      "use_note": "Useful in hospitality and welcoming contexts; the exact form can vary with who is being addressed."
+      "word": "Uxolo",
+      "english": "Excuse me / Sorry",
+      "pronunciation": "oo-KHOH-loh",
+      "example": "Uxolo.",
+      "example_english": "Excuse me / Sorry.",
+      "use_note": "Useful for politely getting attention or apologising in everyday interaction."
     },
     "rotation": "daily",
     "source_type": "curated"
