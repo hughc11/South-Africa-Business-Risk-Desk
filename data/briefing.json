@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-09T21:11:08.595231+00:00",
-    "generated_display": "09 Dec 2026, 21:11",
+    "generated_at": "2026-12-10T22:54:54.018777+00:00",
+    "generated_display": "10 Dec 2026, 22:54",
     "timezone": "Europe/London",
-    "raw_item_count": 594,
-    "normalised_item_count": 100,
-    "final_item_count": 93,
+    "raw_item_count": 607,
+    "normalised_item_count": 109,
+    "final_item_count": 102,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -19,7 +19,7 @@
       },
       "National and city news": {
         "status": "success",
-        "item_count": 568
+        "item_count": 581
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -28,14 +28,14 @@
     }
   },
   "national": {
-    "score": 71,
+    "score": 72,
     "level": "High",
     "seven_day_change": 0,
-    "summary": "High national business risk (71/100). The main current drivers are Road and transport disruption, Security and crime.",
+    "summary": "High national business risk (72/100). The main current drivers are Road and transport disruption, Security and crime.",
     "components": [
       {
         "name": "Security",
-        "score": 36
+        "score": 43
       },
       {
         "name": "Civil unrest",
@@ -57,9 +57,9 @@
   },
   "timeline": [
     {
-      "date": "09 Dec",
-      "score": 71,
-      "explanation": "High national business risk (71/100). The main current drivers are Road and transport disruption, Security and crime."
+      "date": "10 Dec",
+      "score": 72,
+      "explanation": "High national business risk (72/100). The main current drivers are Road and transport disruption, Security and crime."
     }
   ],
   "cities": [
@@ -69,9 +69,9 @@
       "latitude": -26.2041,
       "longitude": 28.0473,
       "default_zoom": 11,
-      "score": 29,
-      "level": "Low",
-      "summary": "Current city risk is being driven by road and transport disruption, infrastructure."
+      "score": 37,
+      "level": "Guarded",
+      "summary": "Current city risk is being driven by road and transport disruption, protests and civil unrest."
     },
     {
       "id": "cape-town",
@@ -79,9 +79,9 @@
       "latitude": -33.9249,
       "longitude": 18.4241,
       "default_zoom": 11,
-      "score": 35,
-      "level": "Guarded",
-      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
+      "score": 28,
+      "level": "Low",
+      "summary": "Current city risk is being driven by security and crime, unclassified news."
     },
     {
       "id": "pretoria-tshwane",
@@ -89,9 +89,9 @@
       "latitude": -25.7479,
       "longitude": 28.2293,
       "default_zoom": 11,
-      "score": 30,
+      "score": 37,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by security and crime, unclassified news."
+      "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
     {
       "id": "durban-ethekwini",
@@ -99,9 +99,9 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 32,
+      "score": 44,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by road and transport disruption, infrastructure."
+      "summary": "Current city risk is being driven by security and crime, road and transport disruption."
     },
     {
       "id": "gqeberha",
@@ -129,7 +129,7 @@
       "latitude": -33.0153,
       "longitude": 27.9116,
       "default_zoom": 11,
-      "score": 39,
+      "score": 40,
       "level": "Guarded",
       "summary": "No strong city-specific incidents were identified in the current collection period."
     }
@@ -140,38 +140,52 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "05 Nov 2026, 11:07 UTC",
-    "last_checked": "2026-12-09T21:11:08.595231+00:00",
+    "last_checked": "2026-12-10T22:54:54.018777+00:00",
     "summary": "Local government elections Local government elections are scheduled in South Africa on 4 November 2026. There may be an increase in political activity, including rallies and demonstrations, around the election period. Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel se...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
   },
   "incidents": [
     {
-      "title": "South Africa's anti-immigration protest dilemma - Deutsche Welle",
+      "title": "SA A strike three times against England Lions - SA Cricket Mag",
       "location": "National",
       "type": "Demonstration",
       "severity": "Medium",
       "status": "Active",
-      "time_window": "09 Dec 2026, 05:38 UTC",
-      "summary": "South Africa's anti-immigration protest dilemma Deutsche Welle",
+      "time_window": "10 Dec 2026, 18:14 UTC",
+      "summary": "SA A strike three times against England Lions SA Cricket Mag",
       "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
       "confidence": "Reported",
-      "source": "Deutsche Welle",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVJTYk9QWWFORjR2ZmlyVW1xQ0tBbDVRR0Y1UWlHanRlXy1Dc2JIZHYyU3ZRREFHT0hLTGhKaUgyZGE3TGVfaG11WG5PMlVzZDlJQ2xBYm4tblNNVE4wbmhEU3ZzNC1ZSDJnNzdwVkRleVQ0MW5RMkt6c3RvNnlXb2pIeEhnSXVBV0R3?oc=5",
+      "source": "SA Cricket Mag",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaG4yeGdnenlqeFd1b0JOcjlGM2w0S1RZTWFRUmpVMHRoOFpzOHhNc0RqOVRRSjY3ZmlYdEt5YVpVMzNQdVVGUzl1U1AxUFJUcHU0Ri1fYjczLWwzcFJJNjAyUmN0bktuTjhxb2FPaFBUaXhKeDduZFZYYkZHbHdvaQ?oc=5",
       "business_impact_score": 46
     },
     {
-      "title": "WATCH | Ezemvelo staff protest pension and salary scale changes - The Witness | Your compass in the community",
+      "title": "Borussia Dortmund vs Augsburg predictions: Nmecha to strike again - Goal.com",
       "location": "National",
       "type": "Demonstration",
       "severity": "Medium",
       "status": "Active",
-      "time_window": "09 Dec 2026, 01:46 UTC",
-      "summary": "WATCH | Ezemvelo staff protest pension and salary scale changes The Witness | Your compass in the community",
+      "time_window": "10 Dec 2026, 13:50 UTC",
+      "summary": "Borussia Dortmund vs Augsburg predictions: Nmecha to strike again Goal.com",
       "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
       "confidence": "Reported",
-      "source": "The Witness | Your compass in the community",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd3JIY3VWQm54Z2M0Nm9oeUZnLW9OMi1Cc1g1cUlQMlBUYlBfSEZCOU1fckVMSUlfWDRYMXoySVRGNWMwOGw2YVdzT3pSSlpSM2hDV2dpVW1IeFdoZ3J2d2lrMi1fYzh4VVRfelRKT3JtSXMzZmlGZFpXTm5pYjVUc1RPbi04NFpmWm5QdHRkR3l6QUszTlNBbThhaUVNSmM?oc=5",
+      "source": "Goal.com",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeE90cFRRd2pjb0hRa3BDS3FSNDhMYUtQQnNEU2FoTl94Ty1mVWRKNmhTSy05M19VVlRaQkxaLUJEc2htYjBJQndqcGdnRUw2S3lHbDlWSk5LVFhlWlAwZlNvdUxiWE1WcEhWOGhWYTJtWlZWOG0wSUZ3UXFkTEVvaW1jREFPUXJVSF85QmZEY3ZLUXNGUzRFSVVOYTdQR0JxeDVaMklrUWZCT0Zub196MGpQM1E0OUE?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "Protest fails to stop Israeli violinist in SA - South African Jewish Report",
+      "location": "National",
+      "type": "Demonstration",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "10 Dec 2026, 11:56 UTC",
+      "summary": "Protest fails to stop Israeli violinist in SA South African Jewish Report",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
+      "confidence": "Reported",
+      "source": "South African Jewish Report",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMV3hSeFBkbEVYSXZKS3dIRUdJbjNZVTRRSzJQSTlhODBLSmY3Rm83X1RnT2lXcW1TRDhNMEwzT3R4TjdIMkRVWDBQTXdBNm9yX2pGRVdMd204akZoY2xySk5qUV9CUEpqek55ME53cjhxUDZabE42M9IBfkFVX3lxTE9CajJYUkU3al8wWUVYTm1iUmtVUm83MnZMcXBxYUZaTGhwM1VHdW4wMGI0RE1Cc3JTWk1LazR3bnFILUJFUHgyTjVESnZRUmZIT0JBYVNvSE5SdklORms5bkRsQUtYWVlHN0p4aWZWQmJuTUgzbHBjZFVhQmdTUQ?oc=5",
       "business_impact_score": 46
     },
     {
@@ -191,45 +205,31 @@
   ],
   "news": [
     {
-      "title": "Cyberattack, 120km/h Winds Disrupt South Africa’s Cape Town Port, Threaten Fruit Exports - TVC News",
+      "title": "Transnet restores port operations to 70% capacity after cyberattack - Logistics Update Africa",
       "location": "National",
       "city_id": null,
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "09 Dec 2026, 07:09 UTC",
+      "published": "09 Dec 2026, 12:10 UTC",
       "event_date": "",
       "summary": "Moderate business impact (56/100). Assessed as material incident, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "TVC News",
+      "source": "Logistics Update Africa",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ2xXSXFiUG5ZSTJVUi1jZWdTdDd5TXZKblltdUJRdW5VMDlPVXdnTmRSeThvVUFSVHhsZHdBRE5TMmFLN3hhZUxoVng5aGVQS0lQZkhQV3NkQmZOSlVSeEJwVUhfMWlsU0FWTkd1OTZzWDhXTjFUMkRQb2tINHdKSEpac1R4cG1BeHloaUdhUE12eEpjWmd1RG1NZS1sRGkwbUR2QkJsMEdxSFM0MlE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN25kWldGbE4tRWY2cnpYVXBWRUVzVk94V3ByckxaY2NYelU5QkduZnVYUk1GQTI0SUlROXRkQ1ZXcE0yc1kwNFpZb1h0aWpYU0NZS0w3SWpIa1dSVnlNQ0FPVy1yMDdwbnRfX3Mzdy1xTXFfTGNfVFpXUlpUSzVYTDRfT1V0ZGVNLWJCLVAzY1MwS0RPQW9nekhOZ2pnejI2bVJkUHNuNEJKVlF0T0RnX2xWdGtHRU0?oc=5",
       "business_impact_score": 56
     },
     {
-      "title": "Hortgro warns cyber attack threatens South Africa’s fruit exports - Fruitnet",
-      "location": "National",
-      "city_id": null,
+      "title": "JRA tackles backlog of non-working traffic lights across Johannesburg - IOL",
+      "location": "Johannesburg",
+      "city_id": "johannesburg",
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "08 Dec 2026, 10:56 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (56/100). Assessed as material incident, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "Fruitnet",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYUh0dDJNcVhpTmxrY05yUzNzYW84Mm9faUdfQW5Mbmx6ajN6b0FXTThOeDEwRHQ1aklvb3BRdnFGTnZISjhYSW5CRHRxWDNvX2ljSUZ4SU9lMWFfLVZUa0dRTGk1Q21aelhJSVhBSnhaQkVVUm5LczdUeDA1ejNDWVhnbkpTeVZ6cVhrd080ZHZySVgxbEZ5Q1IxVXlhNWFreGdRUkdEOTVfbENlZHlzV012TWg?oc=5",
-      "business_impact_score": 56
-    },
-    {
-      "title": "Cape Town installs traffic-light countdown timers in R69 000 CBD congestion trial - IOL",
-      "location": "Cape Town",
-      "city_id": "cape-town",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "08 Dec 2026, 06:00 UTC",
+      "published": "09 Dec 2026, 12:25 UTC",
       "event_date": "",
       "summary": "Moderate business impact (47/100). Assessed as no clear immediate threat, with city scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
       "source": "IOL",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUWRvY19lT3hCR3RVdmhSZzVnQVRrZmF1blRFamprS2FPQUpHaTI0V0l0NVliU1NPOVdKN2xDWHJSbjRveUNwNmZFSU54STYzc0FiQ1pfVTFfYXR0UEp2ckZTclVmUV9fb3M5QTNxVUU0bk02RXJTbTRkaHdVMkZid0ltdTNuSl9vZ0ZzQUx2NnN6VTlCclRidGVTclpybGM1aExMVXViZ3k5TDNHZl9UVmJZTVBvVFU0SHBsWXI2QndfVVBJ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHRick1CWlZtR21iTHV4NkdCWGdmakFTTXBXZlVld3cxVi1sMGJReXJvdzhhemh2QXZhbjUzYy1mcEJyY1oxWEdvZ3phTFludHFHazlBNWtBeld0T1ZRZEtfdHdiODhyWTlDejNJZ0RZUnVLcXYwLWRPM1k0ZFVfdHNmT2xZS0g2dFYtNktZNF9sRUhZX240Z0F4UzBldU9fZ3FOTGpwR3M1Nk94QjRQVE05bw?oc=5",
       "business_impact_score": 47
     },
     {
@@ -247,7 +247,63 @@
       "business_impact_score": 46
     },
     {
-      "title": "South Africa's anti-immigration protest dilemma - Deutsche Welle",
+      "title": "Zimbabwean arrested after police seize R6m explosives at Polokwane airport [PICS] - The Citizen",
+      "location": "Polokwane",
+      "city_id": "polokwane",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "09 Dec 2026, 14:38 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with localised (polokwane) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is direct travel relevance.",
+      "source": "The Citizen",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGM0c0NPaEpkM2dHUFU2STYxeDNmcDBaZmRDS040WnBfSWFfLVdpOTZnUEVwQnh2aGRZcnpCUHNtQUprVUhSUk1pQlpLenFvQjZhcGVWUnZWYnlfTXdOcmdnN3BxV3RiZmhqYThDZHR0eGRhMzNLNkFxNmlxWTV6VVU3dHhTVG1ESDctZGtfLWZKTXhLZTUwWFpwMzF2ejdHWHNKNHdCd3FhcEY3YlptYmtJZHdkdG1UVlpnd0xUVGp3OGNvdkRvSy13?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "SA A strike three times against England Lions - SA Cricket Mag",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "10 Dec 2026, 18:14 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "SA Cricket Mag",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaG4yeGdnenlqeFd1b0JOcjlGM2w0S1RZTWFRUmpVMHRoOFpzOHhNc0RqOVRRSjY3ZmlYdEt5YVpVMzNQdVVGUzl1U1AxUFJUcHU0Ri1fYjczLWwzcFJJNjAyUmN0bktuTjhxb2FPaFBUaXhKeDduZFZYYkZHbHdvaQ?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "Borussia Dortmund vs Augsburg predictions: Nmecha to strike again - Goal.com",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "10 Dec 2026, 13:50 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "Goal.com",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeE90cFRRd2pjb0hRa3BDS3FSNDhMYUtQQnNEU2FoTl94Ty1mVWRKNmhTSy05M19VVlRaQkxaLUJEc2htYjBJQndqcGdnRUw2S3lHbDlWSk5LVFhlWlAwZlNvdUxiWE1WcEhWOGhWYTJtWlZWOG0wSUZ3UXFkTEVvaW1jREFPUXJVSF85QmZEY3ZLUXNGUzRFSVVOYTdQR0JxeDVaMklrUWZCT0Zub196MGpQM1E0OUE?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "Protest fails to stop Israeli violinist in SA - South African Jewish Report",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "10 Dec 2026, 11:56 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "South African Jewish Report",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMV3hSeFBkbEVYSXZKS3dIRUdJbjNZVTRRSzJQSTlhODBLSmY3Rm83X1RnT2lXcW1TRDhNMEwzT3R4TjdIMkRVWDBQTXdBNm9yX2pGRVdMd204akZoY2xySk5qUV9CUEpqek55ME53cjhxUDZabE42M9IBfkFVX3lxTE9CajJYUkU3al8wWUVYTm1iUmtVUm83MnZMcXBxYUZaTGhwM1VHdW4wMGI0RE1Cc3JTWk1LazR3bnFILUJFUHgyTjVESnZRUmZIT0JBYVNvSE5SdklORms5bkRsQUtYWVlHN0p4aWZWQmJuTUgzbHBjZFVhQmdTUQ?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "South Africa's anti-immigration protest dilemma - DW.com",
       "location": "National",
       "city_id": null,
       "category": "Protests and civil unrest",
@@ -255,7 +311,7 @@
       "published": "09 Dec 2026, 05:38 UTC",
       "event_date": "",
       "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "Deutsche Welle",
+      "source": "DW.com",
       "confidence": "Reported",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVJTYk9QWWFORjR2ZmlyVW1xQ0tBbDVRR0Y1UWlHanRlXy1Dc2JIZHYyU3ZRREFHT0hLTGhKaUgyZGE3TGVfaG11WG5PMlVzZDlJQ2xBYm4tblNNVE4wbmhEU3ZzNC1ZSDJnNzdwVkRleVQ0MW5RMkt6c3RvNnlXb2pIeEhnSXVBV0R3?oc=5",
       "business_impact_score": 46
@@ -287,67 +343,25 @@
       "confidence": "Confirmed",
       "url": "https://www.gov.za/documents/notices/medicines-and-related-substances-act-amendment-general-regulations-made-terms-act",
       "business_impact_score": 45
-    },
-    {
-      "title": "Watch: 3, 2, 1… Cape Town traffic lights now count down - LNN - Network News - The Citizen",
-      "location": "Cape Town",
-      "city_id": "cape-town",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "09 Dec 2026, 13:31 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (cape town) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "The Citizen",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb0NXdVNIUld5ZS1mbFFVeHFJeHROenVLTjR4N050N2xWdnF2WldSdzFHcGZCVGF1NzZoZ1RvVTNnMnRjTzBMWEZ5WjRkVVZkaDh6VFZ1eFp5Rm9fc0F5aHQ1QUZvMWo5Z1VNOEF1ellSX0ZHOTFVNVZ5TFl5NzZweVhfOEdJTUNEMkJGMVUyVUxaTHZXTTZRWlprVjYyNVh5TEpHN1p3?oc=5",
-      "business_impact_score": 44
-    },
-    {
-      "title": "Johannesburg, Lagos, Nairobi, Kinshasa: Meet the big boys of the security business - The Africa Report",
-      "location": "Johannesburg",
-      "city_id": "johannesburg",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "08 Dec 2026, 17:36 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (johannesburg) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "The Africa Report",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYTUyNjB6WXdzZGdiOVlLcnZfbk5aYkdQeDFMUDdFbUd5MlBZV0NyYnlCcWVCVWo5azZsbk9IMi1GNk43Z2hLT2tGRXh5ZmdsSm1IX0dleXpBLTdIQUppVjkzMDlKWVloM1lxZGRGYnZVRG5UZzlrcHBGWThvdm00OWFkTTBtOTdqa192LTdSYkZJeXU0MldXekZLVmwxWjhHLXNER015NFItM0pXb0NSYjg4djdCb0Z3bkE?oc=5",
-      "business_impact_score": 44
-    },
-    {
-      "title": "Two suspects killed, six flee after alleged liquor store robbery in Tshwane - eNCA",
-      "location": "Pretoria / Tshwane",
-      "city_id": "pretoria-tshwane",
-      "category": "Security and crime",
-      "relevance": "Moderate",
-      "published": "09 Dec 2026, 08:57 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (43/100). Assessed as material incident, with localised (pretoria / tshwane) scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance. Calibration applied: local impact ceiling.",
-      "source": "eNCA",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVYtRmcweUVjb0ZZZlBDMW1ZcjhrSEdndVo3UGQ2dGNMM1I4RjlLX2tpMEFBdDdsZjJmQUZkRWlVaHpUSkg3X0Fxb3Nmc1hOTTROV0JSSW5qbDFiTmt4OU9QUkhBZ2lJWmg3YUxpR09fZDFxYTlqR0k0TmFJYzZmVmZMa1duTngtNy11N2pDcGZSTnItWE9jSERZNHIyWlJ1eWZSc0ZEYXU5T1NJUHc?oc=5",
-      "business_impact_score": 43
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "afrikaans": {
-      "word": "Produktief",
-      "english": "Productive",
-      "pronunciation": "pro-duk-TEEF",
-      "example": "Dit was baie produktief.",
-      "example_english": "That was very productive.",
-      "use_note": "A positive, professional way to describe a useful meeting or discussion."
+      "word": "Dankie",
+      "english": "Thank you",
+      "pronunciation": "DAHN-kee",
+      "example": "Dankie vir jou tyd.",
+      "example_english": "Thank you for your time.",
+      "use_note": "A simple, widely useful expression of thanks after a meeting, introduction or assistance."
     },
     "isixhosa": {
-      "word": "Molo",
-      "english": "Hello (one person)",
-      "pronunciation": "MOH-loh",
-      "example": "Molo.",
-      "example_english": "Hello.",
-      "use_note": "Use when greeting one person; a simple local greeting can be a respectful way to begin an interaction."
+      "word": "Ewe",
+      "english": "Yes",
+      "pronunciation": "EH-weh",
+      "example": "Ewe.",
+      "example_english": "Yes.",
+      "use_note": "A basic affirmative response useful in everyday interaction."
     },
     "rotation": "daily",
     "source_type": "curated"
