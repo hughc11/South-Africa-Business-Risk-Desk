@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-10T22:54:54.018777+00:00",
-    "generated_display": "10 Dec 2026, 22:54",
+    "generated_at": "2026-12-11T23:38:43.396617+00:00",
+    "generated_display": "11 Dec 2026, 23:38",
     "timezone": "Europe/London",
     "raw_item_count": 607,
-    "normalised_item_count": 109,
-    "final_item_count": 102,
+    "normalised_item_count": 111,
+    "final_item_count": 107,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -43,7 +43,7 @@
       },
       {
         "name": "Infrastructure",
-        "score": 27
+        "score": 29
       },
       {
         "name": "Transport",
@@ -57,7 +57,7 @@
   },
   "timeline": [
     {
-      "date": "10 Dec",
+      "date": "11 Dec",
       "score": 72,
       "explanation": "High national business risk (72/100). The main current drivers are Road and transport disruption, Security and crime."
     }
@@ -69,9 +69,9 @@
       "latitude": -26.2041,
       "longitude": 28.0473,
       "default_zoom": 11,
-      "score": 37,
+      "score": 36,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by road and transport disruption, protests and civil unrest."
+      "summary": "Current city risk is being driven by protests and civil unrest, road and transport disruption."
     },
     {
       "id": "cape-town",
@@ -79,8 +79,8 @@
       "latitude": -33.9249,
       "longitude": 18.4241,
       "default_zoom": 11,
-      "score": 28,
-      "level": "Low",
+      "score": 30,
+      "level": "Guarded",
       "summary": "Current city risk is being driven by security and crime, unclassified news."
     },
     {
@@ -89,9 +89,9 @@
       "latitude": -25.7479,
       "longitude": 28.2293,
       "default_zoom": 11,
-      "score": 37,
+      "score": 34,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by road and transport disruption, security and crime."
+      "summary": "Current city risk is being driven by security and crime, unclassified news."
     },
     {
       "id": "durban-ethekwini",
@@ -99,9 +99,9 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 44,
+      "score": 45,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by security and crime, road and transport disruption."
+      "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
     {
       "id": "gqeberha",
@@ -140,12 +140,96 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "05 Nov 2026, 11:07 UTC",
-    "last_checked": "2026-12-10T22:54:54.018777+00:00",
+    "last_checked": "2026-12-11T23:38:43.396617+00:00",
     "summary": "Local government elections Local government elections are scheduled in South Africa on 4 November 2026. There may be an increase in political activity, including rallies and demonstrations, around the election period. Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel se...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
   },
   "incidents": [
+    {
+      "title": "Motorists warned of traffic disruptions around Durban stadiums - South African Government News Agency",
+      "location": "Durban / eThekwini",
+      "type": "Road closure",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "11 Dec 2026, 11:19 UTC",
+      "summary": "Motorists warned of traffic disruptions around Durban stadiums South African Government News Agency",
+      "action": "Check the route before departure and allow additional journey time.",
+      "confidence": "Reported",
+      "source": "South African Government News Agency",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZmhyTHIxZFJ3bE43RkMtVE1ZRDlzQVpraTZzMUZHeVE3SVQwNWpNTjNVSDcyZFMyZWppTVFrSkdDeDB3SlRNWHBvSnpGenJfNGh5R3JaUUN1d09HQkF1RGNQeXRMSUxGMWtMalZpZ3RZeDIxcU05cy1qTHM3cnNOLWVraHBmaTMxYWFUUU9uZU9hNVhVUElBS3dGZkh3TU0?oc=5",
+      "business_impact_score": 47
+    },
+    {
+      "title": "Durban Metro Police issue road closures and traffic warning ahead of Saturday double-header at Moses Mabhida and Kings Park - IOL",
+      "location": "Durban / eThekwini",
+      "type": "Road closure",
+      "severity": "Low",
+      "status": "Active",
+      "time_window": "11 Dec 2026, 12:01 UTC",
+      "summary": "Durban Metro Police issue road closures and traffic warning ahead of Saturday double-header at Moses Mabhida and Kings Park IOL",
+      "action": "Check the route before departure and allow additional journey time.",
+      "confidence": "Reported",
+      "source": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNT3RoTGtEaHJvYnhPT1BxeUFKVjBqTUE2VGlsM1BkcTRleWtqc29Gb1VqMTBaVFFFM3JuNUI5SWRvTVFlaWZ1Tl9iZTRqQ1FTdW1BV0ptNGVVVi01Y3Y4UkVnVHZvNTlheXZ5cFVFTnlyU0dEd2t4d0diUm5rVlVrd19BRVJ2ejVxZnZqeHpxUlVwQUl1R0N4UmNXRXJJUzliLXlqYnpkMmxXbDlWZzhrMTZ3RUk3MXN6Y3Y4Y2FtdGdnRWQ4Q3ZkN2l5aEhSMUNjLWtraHFBNDktaVV3MUdmcElzYndKRWtWMWVPVFVobw?oc=5",
+      "business_impact_score": 32
+    },
+    {
+      "title": "Durban road closures announced for Pirates vs Chiefs final and Sharks match - IOL",
+      "location": "Durban / eThekwini",
+      "type": "Road closure",
+      "severity": "Low",
+      "status": "Active",
+      "time_window": "11 Dec 2026, 11:00 UTC",
+      "summary": "Durban road closures announced for Pirates vs Chiefs final and Sharks match IOL",
+      "action": "Check the route before departure and allow additional journey time.",
+      "confidence": "Reported",
+      "source": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOVAzbFlrWG11aXg4Ty1LUlA3aTQwQ3ZKYUpyZGEtRG9GbzlMVE5kVUZid0l6Nzgxc0p6WXFVLTZtQ2pMMFhJdWVmd29SWmhGVEtIQXRHOEV6d09QaGZ1NFQ3ME9BS24zZWRwY3BqT2c4LTNzaGZtR0JZdC1nRFVwTXA5WDNHSkQ0QTY1bnRMYXlMWXFCYWowV3JHMnhjNlJWVVBKeEYyWlByTWotTEE3OElaN2tCaUVzbngzTQ?oc=5",
+      "business_impact_score": 32
+    },
+    {
+      "title": "Here are the road closures and restrictions amid soccer and rugby matches this weekend - The Citizen",
+      "location": "Durban / eThekwini",
+      "type": "Road closure",
+      "severity": "Low",
+      "status": "Active",
+      "time_window": "11 Dec 2026, 10:57 UTC",
+      "summary": "Here are the road closures and restrictions amid soccer and rugby matches this weekend The Citizen",
+      "action": "Check the route before departure and allow additional journey time.",
+      "confidence": "Reported",
+      "source": "The Citizen",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZE5ucGp2bFFoZXdoMlM5aUo3bF85MlFJdllsLVdMYXIyVmVkYXB1YXRzRHhZLUpwZklBb2psQVQtck1NZjBJS1Nod2ZCTnBoeVhBTEFEV2N2d0tva1p4VnJubnBkWG85MWlzQ2ZYc2lMMnVSQnR1TFEtbEtJQmFvRjdXYWlibkFsZTgzbVJXOEhRZ3liVzdFU21YcUszdmJlcGNtZmZPbXJfQ2NRcy1feGdMYTNBQ1ZfeEE?oc=5",
+      "business_impact_score": 32
+    },
+    {
+      "title": "Durban traffic: road closures announced ahead of Chiefs-Pirates final and Sharks' rugby clash - IOL",
+      "location": "Durban / eThekwini",
+      "type": "Road closure",
+      "severity": "Low",
+      "status": "Active",
+      "time_window": "11 Dec 2026, 10:56 UTC",
+      "summary": "Durban traffic: road closures announced ahead of Chiefs-Pirates final and Sharks' rugby clash IOL",
+      "action": "Check the route before departure and allow additional journey time.",
+      "confidence": "Reported",
+      "source": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFh3blpsRUVhQ1NUdnFLaENqUGlZUDhFNV9CN0xRVFMzWWM0cEk4bDAxTl94RG16b1FISHpiMXZiVmdiWUs2Ni1xQkVfMGgxQ1NodVZ3b1c3YmpxbzFMajdUT25HeThQWVQ4X1VqYmhWcGpWN3c0SU0wY1ByVDQzVm9vSDZxMXVZRjRiMXNBUzNpUTBGYzU3Zm1XT0U5UkZsU2pkc3FnbnlwX3FTYkxaQlhZRTdKcFAtNVZXSF8tdS1zbUFSV1VpZ0pPYjJTZHM?oc=5",
+      "business_impact_score": 32
+    },
+    {
+      "title": "South Africans shine as Bosman, Singe strike gold in Gqeberha - HeraldLIVE",
+      "location": "National",
+      "type": "Demonstration",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "11 Dec 2026, 19:11 UTC",
+      "summary": "South Africans shine as Bosman, Singe strike gold in Gqeberha HeraldLIVE",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
+      "confidence": "Reported",
+      "source": "HeraldLIVE",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT2ZtNkphVkJCekJ4SFdQZWFQeWg2RmE3TVVmN1VDemxjMlYtQlVUcU50Q3o2eDQyMk5sdjgzSjlwRXdHdTE4OEYzdnRWLVM5Zkt0NDIybDVMU1owQVktWVAzaGhKT2w4QmtMcXA0OEk1TFVGSUc3NlZRZTZYTW5VakJ6emw0VzBURWZaQlVJbTRBaXFmUWtfUEZPWmZ1QkdmeVQ5cjNIUVZuc0FtRFBrMFFKMA?oc=5",
+      "business_impact_score": 46
+    },
     {
       "title": "SA A strike three times against England Lions - SA Cricket Mag",
       "location": "National",
@@ -161,20 +245,6 @@
       "business_impact_score": 46
     },
     {
-      "title": "Borussia Dortmund vs Augsburg predictions: Nmecha to strike again - Goal.com",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "10 Dec 2026, 13:50 UTC",
-      "summary": "Borussia Dortmund vs Augsburg predictions: Nmecha to strike again Goal.com",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "Goal.com",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeE90cFRRd2pjb0hRa3BDS3FSNDhMYUtQQnNEU2FoTl94Ty1mVWRKNmhTSy05M19VVlRaQkxaLUJEc2htYjBJQndqcGdnRUw2S3lHbDlWSk5LVFhlWlAwZlNvdUxiWE1WcEhWOGhWYTJtWlZWOG0wSUZ3UXFkTEVvaW1jREFPUXJVSF85QmZEY3ZLUXNGUzRFSVVOYTdQR0JxeDVaMklrUWZCT0Zub196MGpQM1E0OUE?oc=5",
-      "business_impact_score": 46
-    },
-    {
       "title": "Protest fails to stop Israeli violinist in SA - South African Jewish Report",
       "location": "National",
       "type": "Demonstration",
@@ -187,77 +257,35 @@
       "source": "South African Jewish Report",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBMV3hSeFBkbEVYSXZKS3dIRUdJbjNZVTRRSzJQSTlhODBLSmY3Rm83X1RnT2lXcW1TRDhNMEwzT3R4TjdIMkRVWDBQTXdBNm9yX2pGRVdMd204akZoY2xySk5qUV9CUEpqek55ME53cjhxUDZabE42M9IBfkFVX3lxTE9CajJYUkU3al8wWUVYTm1iUmtVUm83MnZMcXBxYUZaTGhwM1VHdW4wMGI0RE1Cc3JTWk1LazR3bnFILUJFUHgyTjVESnZRUmZIT0JBYVNvSE5SdklORms5bkRsQUtYWVlHN0p4aWZWQmJuTUgzbHBjZFVhQmdTUQ?oc=5",
       "business_impact_score": 46
-    },
-    {
-      "title": "Medicines and Related Substances Act: Amendment: General regulations made in terms of the Act: Comments invited",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "09 Dec 2026, 11:31 UTC",
-      "summary": "Medicines and Related Substances Act: Amendment: General regulations made in terms of the Act: Comments invited Tsoana Wed, 12/09/2026 - 13:31 Files Attachment Size 55982gon8272.pdf 569.05 KB Comment by Monday, March 8, 2027 - 12:00",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Confirmed",
-      "source": "South African Government",
-      "url": "https://www.gov.za/documents/notices/medicines-and-related-substances-act-amendment-general-regulations-made-terms-act",
-      "business_impact_score": 45
     }
   ],
   "news": [
     {
-      "title": "Transnet restores port operations to 70% capacity after cyberattack - Logistics Update Africa",
-      "location": "National",
-      "city_id": null,
+      "title": "Motorists warned of traffic disruptions around Durban stadiums - South African Government News Agency",
+      "location": "Durban / eThekwini",
+      "city_id": "durban-ethekwini",
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "09 Dec 2026, 12:10 UTC",
+      "published": "11 Dec 2026, 11:19 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (56/100). Assessed as material incident, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "Logistics Update Africa",
+      "summary": "Moderate business impact (47/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is movement relevance.",
+      "source": "South African Government News Agency",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNN25kWldGbE4tRWY2cnpYVXBWRUVzVk94V3ByckxaY2NYelU5QkduZnVYUk1GQTI0SUlROXRkQ1ZXcE0yc1kwNFpZb1h0aWpYU0NZS0w3SWpIa1dSVnlNQ0FPVy1yMDdwbnRfX3Mzdy1xTXFfTGNfVFpXUlpUSzVYTDRfT1V0ZGVNLWJCLVAzY1MwS0RPQW9nekhOZ2pnejI2bVJkUHNuNEJKVlF0T0RnX2xWdGtHRU0?oc=5",
-      "business_impact_score": 56
-    },
-    {
-      "title": "JRA tackles backlog of non-working traffic lights across Johannesburg - IOL",
-      "location": "Johannesburg",
-      "city_id": "johannesburg",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "09 Dec 2026, 12:25 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (47/100). Assessed as no clear immediate threat, with city scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "IOL",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPTHRick1CWlZtR21iTHV4NkdCWGdmakFTTXBXZlVld3cxVi1sMGJReXJvdzhhemh2QXZhbjUzYy1mcEJyY1oxWEdvZ3phTFludHFHazlBNWtBeld0T1ZRZEtfdHdiODhyWTlDejNJZ0RZUnVLcXYwLWRPM1k0ZFVfdHNmT2xZS0g2dFYtNktZNF9sRUhZX240Z0F4UzBldU9fZ3FOTGpwR3M1Nk94QjRQVE05bw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZmhyTHIxZFJ3bE43RkMtVE1ZRDlzQVpraTZzMUZHeVE3SVQwNWpNTjNVSDcyZFMyZWppTVFrSkdDeDB3SlRNWHBvSnpGenJfNGh5R3JaUUN1d09HQkF1RGNQeXRMSUxGMWtMalZpZ3RZeDIxcU05cy1qTHM3cnNOLWVraHBmaTMxYWFUUU9uZU9hNVhVUElBS3dGZkh3TU0?oc=5",
       "business_impact_score": 47
     },
     {
-      "title": "Electronic Communications Act: Applications for the transfer of ownership of the Individual Electronic Communications Network Service and Individual Electronic Communications Service Licences from Nextalk CC to Worldwide Traffic (Pty) Ltd: Comments invite",
+      "title": "South Africans shine as Bosman, Singe strike gold in Gqeberha - HeraldLIVE",
       "location": "National",
       "city_id": null,
-      "category": "Road and transport disruption",
+      "category": "Protests and civil unrest",
       "relevance": "Moderate",
-      "published": "09 Dec 2026, 13:49 UTC",
-      "event_date": "Wed, 09 Dec 2026 13:49:28 +0000",
-      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is movement relevance.",
-      "source": "South African Government",
-      "confidence": "Confirmed",
-      "url": "https://www.gov.za/documents/notices/electronic-communications-act-applications-transfer-ownership-individual-20",
-      "business_impact_score": 46
-    },
-    {
-      "title": "Zimbabwean arrested after police seize R6m explosives at Polokwane airport [PICS] - The Citizen",
-      "location": "Polokwane",
-      "city_id": "polokwane",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "09 Dec 2026, 14:38 UTC",
+      "published": "11 Dec 2026, 19:11 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with localised (polokwane) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is direct travel relevance.",
-      "source": "The Citizen",
+      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "HeraldLIVE",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGM0c0NPaEpkM2dHUFU2STYxeDNmcDBaZmRDS040WnBfSWFfLVdpOTZnUEVwQnh2aGRZcnpCUHNtQUprVUhSUk1pQlpLenFvQjZhcGVWUnZWYnlfTXdOcmdnN3BxV3RiZmhqYThDZHR0eGRhMzNLNkFxNmlxWTV6VVU3dHhTVG1ESDctZGtfLWZKTXhLZTUwWFpwMzF2ejdHWHNKNHdCd3FhcEY3YlptYmtJZHdkdG1UVlpnd0xUVGp3OGNvdkRvSy13?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT2ZtNkphVkJCekJ4SFdQZWFQeWg2RmE3TVVmN1VDemxjMlYtQlVUcU50Q3o2eDQyMk5sdjgzSjlwRXdHdTE4OEYzdnRWLVM5Zkt0NDIybDVMU1owQVktWVAzaGhKT2w4QmtMcXA0OEk1TFVGSUc3NlZRZTZYTW5VakJ6emw0VzBURWZaQlVJbTRBaXFmUWtfUEZPWmZ1QkdmeVQ5cjNIUVZuc0FtRFBrMFFKMA?oc=5",
       "business_impact_score": 46
     },
     {
@@ -275,20 +303,6 @@
       "business_impact_score": 46
     },
     {
-      "title": "Borussia Dortmund vs Augsburg predictions: Nmecha to strike again - Goal.com",
-      "location": "National",
-      "city_id": null,
-      "category": "Protests and civil unrest",
-      "relevance": "Moderate",
-      "published": "10 Dec 2026, 13:50 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "Goal.com",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeE90cFRRd2pjb0hRa3BDS3FSNDhMYUtQQnNEU2FoTl94Ty1mVWRKNmhTSy05M19VVlRaQkxaLUJEc2htYjBJQndqcGdnRUw2S3lHbDlWSk5LVFhlWlAwZlNvdUxiWE1WcEhWOGhWYTJtWlZWOG0wSUZ3UXFkTEVvaW1jREFPUXJVSF85QmZEY3ZLUXNGUzRFSVVOYTdQR0JxeDVaMklrUWZCT0Zub196MGpQM1E0OUE?oc=5",
-      "business_impact_score": 46
-    },
-    {
       "title": "Protest fails to stop Israeli violinist in SA - South African Jewish Report",
       "location": "National",
       "city_id": null,
@@ -303,65 +317,107 @@
       "business_impact_score": 46
     },
     {
-      "title": "South Africa's anti-immigration protest dilemma - DW.com",
-      "location": "National",
-      "city_id": null,
-      "category": "Protests and civil unrest",
+      "title": "Two police officers shot while pursuing armed robbery suspects in Durban - News24",
+      "location": "Durban / eThekwini",
+      "city_id": "durban-ethekwini",
+      "category": "Security and crime",
       "relevance": "Moderate",
-      "published": "09 Dec 2026, 05:38 UTC",
+      "published": "10 Dec 2026, 06:58 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "DW.com",
+      "summary": "Moderate business impact (44/100). Assessed as material incident, with localised (durban / ethekwini) scope and limited immediate disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is operational relevance. Calibration applied: local impact ceiling.",
+      "source": "News24",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVJTYk9QWWFORjR2ZmlyVW1xQ0tBbDVRR0Y1UWlHanRlXy1Dc2JIZHYyU3ZRREFHT0hLTGhKaUgyZGE3TGVfaG11WG5PMlVzZDlJQ2xBYm4tblNNVE4wbmhEU3ZzNC1ZSDJnNzdwVkRleVQ0MW5RMkt6c3RvNnlXb2pIeEhnSXVBV0R3?oc=5",
-      "business_impact_score": 46
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaVhCTmZQd3ZmM3lvOExfSHRSRjZHWS0yVGJrLWRuWXJ1dE1Pb2s0Y0dPRWlic0M1d0ZILWtBSkQ3X2Z5WTFKQzdKRXZlTzAyTUZLQ0JNQVJXMDk2TlJTODd3N2dhZzJSbERSU3Y5Y1ZOaVBGYWVZOFE5eno1R0lJbVlJdjhBcHVJUzZCS0liQ1lyM0RCVGFLb3FUc2YyUl81WDVSWURydHNRcHRWcGduaDBJRmZpQThjcl9VRUJCWjJKUzMxQkxybkZ5UVhCM28?oc=5",
+      "business_impact_score": 44
     },
     {
-      "title": "WATCH | Ezemvelo staff protest pension and salary scale changes - The Witness | Your compass in the community",
-      "location": "National",
-      "city_id": null,
-      "category": "Protests and civil unrest",
+      "title": "Rea Vaya bus cancellations raise concerns over J. Cole concert transport plans - newsnote",
+      "location": "Johannesburg",
+      "city_id": "johannesburg",
+      "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "09 Dec 2026, 01:46 UTC",
+      "published": "11 Dec 2026, 21:48 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "The Witness | Your compass in the community",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (johannesburg) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "newsnote",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPd3JIY3VWQm54Z2M0Nm9oeUZnLW9OMi1Cc1g1cUlQMlBUYlBfSEZCOU1fckVMSUlfWDRYMXoySVRGNWMwOGw2YVdzT3pSSlpSM2hDV2dpVW1IeFdoZ3J2d2lrMi1fYzh4VVRfelRKT3JtSXMzZmlGZFpXTm5pYjVUc1RPbi04NFpmWm5QdHRkR3l6QUszTlNBbThhaUVNSmM?oc=5",
-      "business_impact_score": 46
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdkFVMjYxdE55QzFiaXFLeE8xZm0xaDFjc3IxWFdLenBHVDdOeDhlVU9JVmIzNE5aN0Y0SkJJamtjOTAzUTZUUU9FVW5OVm4xdnNUZ05LeTBYVUN1d0szVzgwc0R2X2lyWkMtaTdSdzlWYjJublkwUWZJV0Q2LXRiaFdwZ0JGMGpnTnlzNnFNTi1EVjZnaGJ2MEdDMWhWRmFuTHRr?oc=5",
+      "business_impact_score": 44
     },
     {
-      "title": "Medicines and Related Substances Act: Amendment: General regulations made in terms of the Act: Comments invited",
+      "title": "Armed robbers pin Durban school transport operator against vehicle as children watch - dailynews.co.za",
+      "location": "Durban / eThekwini",
+      "city_id": "durban-ethekwini",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "10 Dec 2026, 12:50 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "dailynews.co.za",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN3I3bXNWMTFqVTZZVzUydDB1cUNGWDVmN2dKR0dSNjlTYnB2NDdfd2tJQkZ5Y0kydFUxbkNfZ21qMjAtOW03bjVkRk91S3VFRmdoSmIzb21wT2JYOS1GWjdUQzZ2Z3ZpV2JGdWdUa2VKdXIyWXI2SWx0TV94cnFLUlB4dm5VSF9CY1hONExPQjJXdEtVZjRhdmdraGlRcENnaGdSLVp6YkNpNXUyMjZfNV9BWVFoWENKNU5fbklMRTZxajZVMlJ0VFdYUC0xRmV0Wm1lbQ?oc=5",
+      "business_impact_score": 44
+    },
+    {
+      "title": "WATCH: Seven-year-old boy reportedly left alone at Durban Station with luggage - The Mercury.co.za",
+      "location": "Durban / eThekwini",
+      "city_id": "durban-ethekwini",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "10 Dec 2026, 11:38 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "The Mercury.co.za",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVmppUWx1X25UYTdzQlF2UW9FcDB2VURocUJwaTd4eXAyaDRBalVWeDhpU2dhdEl2aUFYTVZMdlhIOGgwVzltbG5FcDdmZnplNk5QUS15NzFfSFdnT0p6c1F1OVR2SUUySW1taVFLV1I5Z0gwajlJeElFVlkzdDN2dXF1Ym1DeVpieVB5d1RaMGFKZE5yeFhIRWM5Nk9zcjhpUGdyX0NIeEtEeWlObFhSTXRpNmw2RDdsTjNz?oc=5",
+      "business_impact_score": 44
+    },
+    {
+      "title": "NATJOINTS steps up security at Durban Port ahead of festive season rush - https://novanews.co.za/",
+      "location": "Durban / eThekwini",
+      "city_id": "durban-ethekwini",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "10 Dec 2026, 09:58 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "https://novanews.co.za/",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTIzM29ZQmk3eTVfdWpLeUp0NHhNT1ZNMkI1UzU3ZXdGS0c4bDFaY01BRE9FeDZIUHdreEdCUzZTSTFKWWVYU19lNm90UURjUHYzVnBsNUYxVDI4MFFXT000UzRob3I3QmQ5SVVPWmVlZ2UzdkxjcFdJVnU5ZF9FZE5jbU5JS05KOWhDanpCVEpKVnZkQ2h3aWlWVQ?oc=5",
+      "business_impact_score": 44
+    },
+    {
+      "title": "The South African man who made billions from Capitec and whose investment firm owns Lanseria International Airport and FlySafair - Daily Investor",
       "location": "National",
       "city_id": null,
-      "category": "Protests and civil unrest",
+      "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "09 Dec 2026, 11:31 UTC",
-      "event_date": "Wed, 09 Dec 2026 11:31:40 +0000",
-      "summary": "Moderate business impact (45/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance.",
-      "source": "South African Government",
-      "confidence": "Confirmed",
-      "url": "https://www.gov.za/documents/notices/medicines-and-related-substances-act-amendment-general-regulations-made-terms-act",
-      "business_impact_score": 45
+      "published": "10 Dec 2026, 15:22 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is direct travel relevance.",
+      "source": "Daily Investor",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPeXhnNkZ3UnhyTGtRSWlsUVZBTkVPQW9QQkl2MWREUkU2czlxaHVTclJJZTdyc0ZkOXNqNzFjY29MYVZfSHFyUGNLaDl0Y3NPVmRxdnBKSGxxckFVdlpQc2NPa0JIcEJ0Y2ZzeHlRMXh5UHdGVkRwSWRkY2RWTHVPX080TGJUQzh2emRqbndMTE5sOEo0UkxpQmUzS1JVMVRkVFc4Skd6SER3TUp5VG91V1FLZnAzTnNfMGhDZldTTjFuRGhjR0VEc3FWLTZCQ1Zmai00elBMaUVZLUs0dWNMY0kzMDhWaEJ1YjFWalNSMno2T1RpZXlfWXlITmJDLW9X?oc=5",
+      "business_impact_score": 44
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "afrikaans": {
-      "word": "Dankie",
-      "english": "Thank you",
-      "pronunciation": "DAHN-kee",
-      "example": "Dankie vir jou tyd.",
-      "example_english": "Thank you for your time.",
-      "use_note": "A simple, widely useful expression of thanks after a meeting, introduction or assistance."
+      "word": "Baie dankie",
+      "english": "Thank you very much",
+      "pronunciation": "BY-uh DAHN-kee",
+      "example": "Baie dankie vir die vergadering.",
+      "example_english": "Thank you very much for the meeting.",
+      "use_note": "A warmer form of thanks that remains appropriate in professional and hospitality settings."
     },
     "isixhosa": {
-      "word": "Ewe",
-      "english": "Yes",
-      "pronunciation": "EH-weh",
-      "example": "Ewe.",
-      "example_english": "Yes.",
-      "use_note": "A basic affirmative response useful in everyday interaction."
+      "word": "Ndiyabulela",
+      "english": "I thank you",
+      "pronunciation": "n-dee-yah-boo-LEH-lah",
+      "example": "Ndiyabulela.",
+      "example_english": "I thank you.",
+      "use_note": "A fuller expression of gratitude that can add warmth to a courteous interaction."
     },
     "rotation": "daily",
     "source_type": "curated"
