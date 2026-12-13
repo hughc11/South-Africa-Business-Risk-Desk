@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-12T22:18:33.267535+00:00",
-    "generated_display": "12 Dec 2026, 22:18",
+    "generated_at": "2026-12-13T21:46:23.171054+00:00",
+    "generated_display": "13 Dec 2026, 21:46",
     "timezone": "Europe/London",
-    "raw_item_count": 608,
-    "normalised_item_count": 88,
-    "final_item_count": 86,
+    "raw_item_count": 594,
+    "normalised_item_count": 79,
+    "final_item_count": 77,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -19,7 +19,7 @@
       },
       "National and city news": {
         "status": "success",
-        "item_count": 582
+        "item_count": 568
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -28,14 +28,14 @@
     }
   },
   "national": {
-    "score": 69,
+    "score": 67,
     "level": "High",
     "seven_day_change": 0,
-    "summary": "High national business risk (69/100). The main current drivers are Road and transport disruption, Security and crime.",
+    "summary": "High national business risk (67/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
     "components": [
       {
         "name": "Security",
-        "score": 42
+        "score": 39
       },
       {
         "name": "Civil unrest",
@@ -43,11 +43,11 @@
       },
       {
         "name": "Infrastructure",
-        "score": 25
+        "score": 24
       },
       {
         "name": "Transport",
-        "score": 52
+        "score": 48
       },
       {
         "name": "Business environment",
@@ -57,9 +57,9 @@
   },
   "timeline": [
     {
-      "date": "12 Dec",
-      "score": 69,
-      "explanation": "High national business risk (69/100). The main current drivers are Road and transport disruption, Security and crime."
+      "date": "13 Dec",
+      "score": 67,
+      "explanation": "High national business risk (67/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
     }
   ],
   "cities": [
@@ -69,9 +69,9 @@
       "latitude": -26.2041,
       "longitude": 28.0473,
       "default_zoom": 11,
-      "score": 39,
+      "score": 44,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by protests and civil unrest, road and transport disruption."
+      "summary": "Current city risk is being driven by road and transport disruption."
     },
     {
       "id": "cape-town",
@@ -89,7 +89,7 @@
       "latitude": -25.7479,
       "longitude": 28.2293,
       "default_zoom": 11,
-      "score": 33,
+      "score": 34,
       "level": "Guarded",
       "summary": "Current city risk is being driven by security and crime, unclassified news."
     },
@@ -99,7 +99,7 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 45,
+      "score": 44,
       "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
@@ -129,7 +129,7 @@
       "latitude": -33.0153,
       "longitude": 27.9116,
       "default_zoom": 11,
-      "score": 38,
+      "score": 37,
       "level": "Guarded",
       "summary": "No strong city-specific incidents were identified in the current collection period."
     }
@@ -140,33 +140,19 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "05 Nov 2026, 11:07 UTC",
-    "last_checked": "2026-12-12T22:18:33.267535+00:00",
+    "last_checked": "2026-12-13T21:46:23.171054+00:00",
     "summary": "Local government elections Local government elections are scheduled in South Africa on 4 November 2026. There may be an increase in political activity, including rallies and demonstrations, around the election period. Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel se...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
   },
   "incidents": [
     {
-      "title": "Motorists warned of traffic disruptions around Durban stadiums - South African Government News Agency",
-      "location": "Durban / eThekwini",
-      "type": "Road closure",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "11 Dec 2026, 11:19 UTC",
-      "summary": "Motorists warned of traffic disruptions around Durban stadiums South African Government News Agency",
-      "action": "Check the route before departure and allow additional journey time.",
-      "confidence": "Reported",
-      "source": "South African Government News Agency",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZmhyTHIxZFJ3bE43RkMtVE1ZRDlzQVpraTZzMUZHeVE3SVQwNWpNTjNVSDcyZFMyZWppTVFrSkdDeDB3SlRNWHBvSnpGenJfNGh5R3JaUUN1d09HQkF1RGNQeXRMSUxGMWtMalZpZ3RZeDIxcU05cy1qTHM3cnNOLWVraHBmaTMxYWFUUU9uZU9hNVhVUElBS3dGZkh3TU0?oc=5",
-      "business_impact_score": 47
-    },
-    {
       "title": "Durban motorists warned of road closures ahead of major sporting events - The Citizen",
       "location": "Durban / eThekwini",
       "type": "Road closure",
       "severity": "Low",
       "status": "Active",
-      "time_window": "12 Dec 2026, 10:34 UTC",
+      "time_window": "12 Dec 2026, 11:34 UTC",
       "summary": "Durban motorists warned of road closures ahead of major sporting events The Citizen",
       "action": "Check the route before departure and allow additional journey time.",
       "confidence": "Reported",
@@ -187,65 +173,9 @@
       "source": "IOL",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPN2NteWg1S25Nc181cFZEZ2E3Z3U4RFRjUjF3NWhrTUxYNHRiWXVaZkM3alE0blRwRmNZYnBwNzNZakFQQW42c3Z2eVlSQzg5aUhEbnEtdlBKVEZWNjczWjJiNEdXV29YMkpzMDluMmkxZkdrLXNWVU5RWURWTjc5VGdvd2tabklIakFTbS1WNVlzUGUtQ2hMOHlXTVBINWJpNmJTVWNwNEFkQVIwd1hDS2JBMTFhUUxaTGU0UC1B?oc=5",
       "business_impact_score": 32
-    },
-    {
-      "title": "Durban Metro Police issue road closures and traffic warning ahead of Saturday double-header at Moses Mabhida and Kings Park - IOL",
-      "location": "Durban / eThekwini",
-      "type": "Road closure",
-      "severity": "Low",
-      "status": "Active",
-      "time_window": "11 Dec 2026, 12:02 UTC",
-      "summary": "Durban Metro Police issue road closures and traffic warning ahead of Saturday double-header at Moses Mabhida and Kings Park IOL",
-      "action": "Check the route before departure and allow additional journey time.",
-      "confidence": "Reported",
-      "source": "IOL",
-      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNT3RoTGtEaHJvYnhPT1BxeUFKVjBqTUE2VGlsM1BkcTRleWtqc29Gb1VqMTBaVFFFM3JuNUI5SWRvTVFlaWZ1Tl9iZTRqQ1FTdW1BV0ptNGVVVi01Y3Y4UkVnVHZvNTlheXZ5cFVFTnlyU0dEd2t4d0diUm5rVlVrd19BRVJ2ejVxZnZqeHpxUlVwQUl1R0N4UmNXRXJJUzliLXlqYnpkMmxXbDlWZzhrMTZ3RUk3MXN6Y3Y4Y2FtdGdnRWQ4Q3ZkN2l5aEhSMUNjLWtraHFBNDktaVV3MUdmcElzYndKRWtWMWVPVFVobw?oc=5",
-      "business_impact_score": 32
-    },
-    {
-      "title": "Here are the road closures and restrictions amid soccer and rugby matches this weekend - The Citizen",
-      "location": "Durban / eThekwini",
-      "type": "Road closure",
-      "severity": "Low",
-      "status": "Active",
-      "time_window": "11 Dec 2026, 10:57 UTC",
-      "summary": "Here are the road closures and restrictions amid soccer and rugby matches this weekend The Citizen",
-      "action": "Check the route before departure and allow additional journey time.",
-      "confidence": "Reported",
-      "source": "The Citizen",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZE5ucGp2bFFoZXdoMlM5aUo3bF85MlFJdllsLVdMYXIyVmVkYXB1YXRzRHhZLUpwZklBb2psQVQtck1NZjBJS1Nod2ZCTnBoeVhBTEFEV2N2d0tva1p4VnJubnBkWG85MWlzQ2ZYc2lMMnVSQnR1TFEtbEtJQmFvRjdXYWlibkFsZTgzbVJXOEhRZ3liVzdFU21YcUszdmJlcGNtZmZPbXJfQ2NRcy1feGdMYTNBQ1ZfeEE?oc=5",
-      "business_impact_score": 32
-    },
-    {
-      "title": "Durban traffic: road closures announced ahead of Chiefs-Pirates final and Sharks' rugby clash - IOL",
-      "location": "Durban / eThekwini",
-      "type": "Road closure",
-      "severity": "Low",
-      "status": "Active",
-      "time_window": "11 Dec 2026, 10:56 UTC",
-      "summary": "Durban traffic: road closures announced ahead of Chiefs-Pirates final and Sharks' rugby clash IOL",
-      "action": "Check the route before departure and allow additional journey time.",
-      "confidence": "Reported",
-      "source": "IOL",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSFh3blpsRUVhQ1NUdnFLaENqUGlZUDhFNV9CN0xRVFMzWWM0cEk4bDAxTl94RG16b1FISHpiMXZiVmdiWUs2Ni1xQkVfMGgxQ1NodVZ3b1c3YmpxbzFMajdUT25HeThQWVQ4X1VqYmhWcGpWN3c0SU0wY1ByVDQzVm9vSDZxMXVZRjRiMXNBUzNpUTBGYzU3Zm1XT0U5UkZsU2pkc3FnbnlwX3FTYkxaQlhZRTdKcFAtNVZXSF8tdS1zbUFSV1VpZ0pPYjJTZHM?oc=5",
-      "business_impact_score": 32
     }
   ],
   "news": [
-    {
-      "title": "Motorists warned of traffic disruptions around Durban stadiums - South African Government News Agency",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "11 Dec 2026, 11:19 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (47/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is movement relevance.",
-      "source": "South African Government News Agency",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZmhyTHIxZFJ3bE43RkMtVE1ZRDlzQVpraTZzMUZHeVE3SVQwNWpNTjNVSDcyZFMyZWppTVFrSkdDeDB3SlRNWHBvSnpGenJfNGh5R3JaUUN1d09HQkF1RGNQeXRMSUxGMWtMalZpZ3RZeDIxcU05cy1qTHM3cnNOLWVraHBmaTMxYWFUUU9uZU9hNVhVUElBS3dGZkh3TU0?oc=5",
-      "business_impact_score": 47
-    },
     {
       "title": "Rea Vaya bus cancellations raise concerns over J. Cole concert transport plans - newsnote",
       "location": "Johannesburg",
@@ -261,20 +191,6 @@
       "business_impact_score": 44
     },
     {
-      "title": "WATCH: Seven-year-old boy reportedly left alone at Durban Station with luggage - themercury.co.za",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "11 Dec 2026, 07:18 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "themercury.co.za",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVmppUWx1X25UYTdzQlF2UW9FcDB2VURocUJwaTd4eXAyaDRBalVWeDhpU2dhdEl2aUFYTVZMdlhIOGgwVzltbG5FcDdmZnplNk5QUS15NzFfSFdnT0p6c1F1OVR2SUUySW1taVFLV1I5Z0gwajlJeElFVlkzdDN2dXF1Ym1DeVpieVB5d1RaMGFKZE5yeFhIRWM5Nk9zcjhpUGdyX0NIeEtEeWlObFhSTXRpNmw2RDdsTjNz?oc=5",
-      "business_impact_score": 44
-    },
-    {
       "title": "Investigation into power failure that delayed 191 flights at South Africa’s busiest airport - MyBroadband",
       "location": "National",
       "city_id": null,
@@ -287,39 +203,25 @@
       "confidence": "Reported",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOM3Y4VXVlSXNmcjFyRzBrLVhucHEtWDVGTzdkYnAzSmlMYXYxQjZyV2dVbGt1MENvTnh4X3NURG40cVo4MWRETEVTR015MDdvNnpiSHFXb0NXYk0wT1ljT1NQbDg5ZFc5YVpndnZYRElpUlJLTTVwWXRYUHI3SDNFVm13RkEyTXFYNWVYME9NZ0gtaEd5aUxscEZnVXlncEJRZzFtcnJMek1PTTVrakZUSjdnVjJnYlU4Rnl4c1cxbTl5cUxXU0VuaWgyWTF3SUo0U3phUUY1QQ?oc=5",
       "business_impact_score": 44
-    },
-    {
-      "title": "MEDIA STATEMENT",
-      "location": "National",
-      "city_id": null,
-      "category": "Government",
-      "relevance": "Guarded",
-      "published": "11 Dec 2026, 12:16 UTC",
-      "event_date": "Fri, 11 Dec 2026 12:16:41 +0000",
-      "summary": "Guarded business impact (23/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
-      "source": "Statistics South Africa",
-      "confidence": "Confirmed",
-      "url": "https://www.statssa.gov.za/?p=20204",
-      "business_impact_score": 23
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "afrikaans": {
-      "word": "Asseblief",
-      "english": "Please",
-      "pronunciation": "AH-suh-bleef",
-      "example": "Koffie, asseblief.",
-      "example_english": "Coffee, please.",
-      "use_note": "Useful for polite requests; courtesy is important when dealing with colleagues, hosts and service staff."
+      "word": "Goeiedag",
+      "english": "Good day / Hello",
+      "pronunciation": "KHOO-ee-dakh",
+      "example": "Goeiedag. Dis goed om jou te ontmoet.",
+      "example_english": "Good day. It is good to meet you.",
+      "use_note": "A useful professional greeting, particularly when meeting someone for the first time."
     },
     "isixhosa": {
-      "word": "Ndiphilile",
-      "english": "I am well",
-      "pronunciation": "n-dee-pee-LEE-leh",
-      "example": "Ndiphilile, enkosi.",
-      "example_english": "I am well, thank you.",
-      "use_note": "A useful response when someone asks how you are."
+      "word": "Kulungile",
+      "english": "It is okay / All right",
+      "pronunciation": "koo-loon-GEE-leh",
+      "example": "Kulungile.",
+      "example_english": "All right.",
+      "use_note": "A useful acknowledgement in everyday conversation."
     },
     "rotation": "daily",
     "source_type": "curated"
