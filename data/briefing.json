@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-16T02:24:40.129032+00:00",
-    "generated_display": "16 Dec 2026, 02:24",
+    "generated_at": "2026-12-16T17:19:37.265889+00:00",
+    "generated_display": "16 Dec 2026, 17:19",
     "timezone": "Europe/London",
-    "raw_item_count": 608,
-    "normalised_item_count": 86,
-    "final_item_count": 82,
+    "raw_item_count": 593,
+    "normalised_item_count": 80,
+    "final_item_count": 75,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -19,7 +19,7 @@
       },
       "National and city news": {
         "status": "success",
-        "item_count": 582
+        "item_count": 567
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -28,10 +28,10 @@
     }
   },
   "national": {
-    "score": 65,
+    "score": 64,
     "level": "High",
     "seven_day_change": 0,
-    "summary": "High national business risk (65/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
+    "summary": "High national business risk (64/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
     "components": [
       {
         "name": "Security",
@@ -39,11 +39,11 @@
       },
       {
         "name": "Civil unrest",
-        "score": 43
+        "score": 44
       },
       {
         "name": "Infrastructure",
-        "score": 25
+        "score": 29
       },
       {
         "name": "Transport",
@@ -58,8 +58,8 @@
   "timeline": [
     {
       "date": "16 Dec",
-      "score": 65,
-      "explanation": "High national business risk (65/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
+      "score": 64,
+      "explanation": "High national business risk (64/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
     }
   ],
   "cities": [
@@ -69,8 +69,8 @@
       "latitude": -26.2041,
       "longitude": 28.0473,
       "default_zoom": 11,
-      "score": 29,
-      "level": "Low",
+      "score": 30,
+      "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
     {
@@ -99,7 +99,7 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 44,
+      "score": 41,
       "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
@@ -119,9 +119,9 @@
       "latitude": -29.0852,
       "longitude": 26.1596,
       "default_zoom": 11,
-      "score": 28,
+      "score": 25,
       "level": "Low",
-      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
+      "summary": "Current city risk is being driven by economy and business."
     },
     {
       "id": "east-london",
@@ -129,7 +129,7 @@
       "latitude": -33.0153,
       "longitude": 27.9116,
       "default_zoom": 11,
-      "score": 36,
+      "score": 35,
       "level": "Guarded",
       "summary": "No strong city-specific incidents were identified in the current collection period."
     }
@@ -139,27 +139,13 @@
     "source": "UK Foreign, Commonwealth & Development Office",
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
-    "last_updated": "05 Nov 2026, 11:07 UTC",
-    "last_checked": "2026-12-16T02:24:40.129032+00:00",
-    "summary": "Local government elections Local government elections are scheduled in South Africa on 4 November 2026. There may be an increase in political activity, including rallies and demonstrations, around the election period. Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel se...",
+    "last_updated": "16 Dec 2026, 11:10 UTC",
+    "last_checked": "2026-12-16T17:19:37.265889+00:00",
+    "summary": "Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel see advice on volunteering and adventure travel abroad Travel insurance If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
   },
   "incidents": [
-    {
-      "title": "SA’s busiest festive roads: Peak travel dates, major roadworks and where to expect delays - LNN - Network News - The Citizen",
-      "location": "Bloemfontein",
-      "type": "Road closure",
-      "severity": "Low",
-      "status": "Active",
-      "time_window": "14 Dec 2026, 13:00 UTC",
-      "summary": "SA’s busiest festive roads: Peak travel dates, major roadworks and where to expect delays - LNN - Network News The Citizen",
-      "action": "Check the route before departure and allow additional journey time.",
-      "confidence": "Reported",
-      "source": "The Citizen",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNeHRFOHlkM0tOZ3dNYmM5WnBrS2xPYzZwUDFvNUlDcGJodjVIZEw3Z043NFZieGdqRk1MT3Z0YWU1RVFiN01obUY5Rk5QOFNXWGlueXVWbDhGR3pBZDhCQm9yeTVKMXA1WnlXTkQ1akRQOVJuYkxQZmtjMTBsb1I3TGJxd0tDRWk4bVhqdVp0akxxdTFicmtlVnhNTDc5el9DUEx1c2lKZDBuQ1VfYV9ReFdHVS1jTnlmVEhGemJGN3l4ZVp1Q3B1VFJaUGVuRVVHbHUySg?oc=5",
-      "business_impact_score": 32
-    },
     {
       "title": "South Africa’s top court strikes down parts of rape law, says survivors left unprotected - Seattle Post-Intelligencer",
       "location": "National",
@@ -173,20 +159,6 @@
       "source": "Seattle Post-Intelligencer",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQkEtOFgyeEpwMkZuQUJZQkdsYlRpNy15T0Z3NGJCN0xaYlljaW1JYWI4WUFTZ1NlY1VUSllfVmhtbUQwU2RYYjUyejdacXJsWDdLTWVyVUM2aV80a2VPclZnbVFQU0NNeGk4TlRFNE5lUkJJcXpYNlF1LTVIVlpVdmhsdW54ZnhGMHFoN2Z5WVkyRVprU0paMg?oc=5",
       "business_impact_score": 41
-    },
-    {
-      "title": "South Africa’s top court strikes down parts of rape law, says survivors left unprotected - Ottumwa Courier",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "15 Dec 2026, 18:09 UTC",
-      "summary": "South Africa’s top court strikes down parts of rape law, says survivors left unprotected Ottumwa Courier",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "Ottumwa Courier",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxORElUMzJ6eDMtZFRubGd4MFh5aFlubExJOGcwQld2YTdpc0pLSHNqaFBhYmtUcHRLQ0Rqb1NXSHlPZkwxcEJ5WmdXZVg4NjFLTDlsc1Jad0VRUmpvRXpJcUdSRXMxRGlmeUJPeHVQUVFOSG1hWDVaS3hvRjdCUlBlenkydWNoWGVFcExkeUlHYkV5YS0waDFubjhMSkl1Yng5bjBvYnZuQ2gtRzhpVTFUSW1IdDgwaHI3UGEtUXgxcDZ5TTZ1VzdtUEd1Mnk3LU1kRF9VdE5VUEY1Z3ZYbjBRU2JybXhZV19tX1JRY2JOSzhoMms3RzRoMVdRV2F4aldGdnNEaEZ5Qll1UVVGRV85QUhMQ2xfdw?oc=5",
-      "business_impact_score": 41
     }
   ],
   "news": [
@@ -196,7 +168,7 @@
       "city_id": "durban-ethekwini",
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "15 Dec 2026, 10:25 UTC",
+      "published": "15 Dec 2026, 09:26 UTC",
       "event_date": "",
       "summary": "Moderate business impact (55/100). Assessed as no clear immediate threat, with national scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
       "source": "IOL",
@@ -205,31 +177,17 @@
       "business_impact_score": 55
     },
     {
-      "title": "New equipment to boost Durban port's container-handling capacity - thepost.co.za",
+      "title": "How eThekwini is tackling traffic signal vandalism with innovative solutions - thepost.co.za",
       "location": "Durban / eThekwini",
       "city_id": "durban-ethekwini",
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "14 Dec 2026, 14:01 UTC",
+      "published": "16 Dec 2026, 00:03 UTC",
       "event_date": "",
       "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
       "source": "thepost.co.za",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV2dyV1BvcG9KbzJfRVM2VXlaMWZtRExnTGZNekZGWlAzX2ZfamhwWklnSjhMVEkzZG4tWlZmaWw4TUk1XzJzMTJpSThQdjRFdld3a1FDRmdrUm9hWGhOcDFwOHVUX0UxaTBsZ1N5Mk9NRXBQWHozbC1FR1E0eGk4dXVYR2NCM2lOQUNzLUx2VU51SjB4VDBPbjhaYkNmMnRyQ2c2ZTFub0pVSFE2T0xVNG5HUld2WVRL?oc=5",
-      "business_impact_score": 44
-    },
-    {
-      "title": "Armed robbers pin Durban school transport operator against vehicle as children watch - thepost.co.za",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "14 Dec 2026, 09:45 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "thepost.co.za",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcmtMeHNOQTRfZ1d6NDJHWGNiZzU0UFB1Sjc4dGRGZHpSZHMxM1p5Z0lRZVBrVkxHNWZhYTgtYUFnVW9ibk9Ud3BmaG9ZS3RETDloSE02WUFvWHY1UnRPaDB2MVRoOUh1ckFSSVRVNVVYeGdNelNrNE5lMl9IVnpaUWF6eERKWHI0Wnl2bF9PX2VhWFRzXzA1UmxaS0lud0RzckRVWWczZHlKZUtQWlhGRVBuMUdTMW5vVlk3ejRYX1dGN1JFOHZUWkFDVEh2UW1ZbWc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQV2NRT2c1Q21hT3MwSGJwLWJwYXU4N2otN3RlMmFCVkJxcEdvZEpuZVgxT3lST1R6YnVyUDZFM1Nzcl9QLW1CQmk0NmY0VTZLRUpOdVk0WFRPVkVuZW50bFRHNzNpZjV2RDh4WEpsdXA1VUs2VGZkbVQtS183UjlkMkZNQ0ZlSFBRLTJDcVVMRXpxUDZybnpGTE5sQlk4Y3I4d09jb2M4UTNzMjhLUEpuQWgwMC1rdFNNdF9mcnV2MkVxVHB0Snp3aUNZelJ2cFpva0hzRVdCT1JGQQ?oc=5",
       "business_impact_score": 44
     },
     {
@@ -261,6 +219,34 @@
       "business_impact_score": 43
     },
     {
+      "title": "Eskom announces a 9-hour power outage in parts of Gauteng on Friday - The South African",
+      "location": "National",
+      "city_id": null,
+      "category": "Infrastructure",
+      "relevance": "Moderate",
+      "published": "15 Dec 2026, 19:08 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (43/100). Assessed as limited disruption, with local or unspecified scope and local operational disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance. Calibration applied: local impact ceiling.",
+      "source": "The South African",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3VGTksxQWlZenhqWGNvQ255d1NIZEx4dFVNcUloMld1QVZDckZweGJINk9pcDhLMzBRdUNFc2dLZzIwMXFYNkx6Wk0wclYycE5WUFZ0bkdHN0pxWFZCOXRQX0h4VncycDlGMGhtNmJfTXA5emc4dUhCaFg1dEV0TmpoSUltbnJKMEVEc1FNSThLUm1ySDdPWWZWVDRJS2ExLTNBbC1oN1NCZWc?oc=5",
+      "business_impact_score": 43
+    },
+    {
+      "title": "Durban port steps up recovery drive with new equipment to tackle cargo delays - IOL",
+      "location": "National",
+      "city_id": null,
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "16 Dec 2026, 11:00 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "IOL",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTkVXTVVRUlB5RkdMVnd0ZU1qZFpKU0dpNWhOaTVQRHFDYzR6TFRTb2hZbWdEX1pKMkxMeDBvejVGdFdPV3l2S2J4THVENEo5Y2l1aE1KZktsRW5RUGtIVGVKNVh1dXBrMmJfNEZhX2xZVTFZRVFiTTAyV0FZZWs0YlNfLVJFNUZ1SklOQnFHMDRFNHNjTW4td3VqVVNyRHIyNHAtU3FjblViLTN4TjZ1OE5qdU5oa2F5VWhLTXlDTFNhZw?oc=5",
+      "business_impact_score": 42
+    },
+    {
       "title": "Festive shopping under pressure as port delays threaten stock deliveries - IOL",
       "location": "National",
       "city_id": null,
@@ -275,31 +261,17 @@
       "business_impact_score": 42
     },
     {
-      "title": "Metair cuts jobs as Durban port disruption hits profit - thenational.co.za",
+      "title": "South Africa aims to boost exports and attract investment from BRICS countries - TV BRICS",
       "location": "National",
       "city_id": null,
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "14 Dec 2026, 15:59 UTC",
+      "published": "16 Dec 2026, 14:58 UTC",
       "event_date": "",
       "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "thenational.co.za",
+      "source": "TV BRICS",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM0pmQnZVeTU2TExsRlJkVmgzbzY4aFFDUk4wcF9LVEdBM29KVzhlbFJaY2FqRU5KcGo5X0FBQld4NGV3emVKRHlYU081VEFBeFFzc1V1LVN0UXo1Z29XbXoteEk3YTRpR1dfcDlZeFI0ZWI0SnNyWmlQWUxRREVlY255UEN4bnptR1ppajEtSUtDVEJBMGdla1ppUWhfZw?oc=5",
-      "business_impact_score": 42
-    },
-    {
-      "title": "SA agriculture eyes Asian growth amid port and tariff hurdles - Food For Mzansi",
-      "location": "National",
-      "city_id": null,
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "14 Dec 2026, 06:00 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "Food For Mzansi",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSGdkX0h3VVYwMWlicVlvQkxCOVREajJjWUpLWjNIVzFoOXJZdExzSUJENkUwTGw5SE5kMGR2dHVqOExLOVE0QXAwNTZyY2tjUTFUTlU1Z25HOWpNaXAwZ1QyTy0zVF9fOEY5WV9aV3R1UmxaZW9YVGFablE5bzZpQUQ0by1YcU1rYXVrWDJFci1McmRxbWVaTUFR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM0F0SFp0UlRnLW9sZkVnT2xjc3FQUk5LZFllZ2MycE5aT3V2ZnlZYUpQTG8tVG1faG90QUpPWW9hdlkxTDBnVE5uWk5mQ0RHR1JrMTdsNXQtRUhxZnRFMUZnQzhuR29tN3BnTXhCa3RMS2V6Z3JVeFcwdEZ1ckdLSThQYzBjUXQ4MjUwSHFwNlZYV0NHbnRCNUNsdTRILVpUYjV5ZWdzcTlnMXM?oc=5",
       "business_impact_score": 42
     },
     {
@@ -317,18 +289,18 @@
       "business_impact_score": 41
     },
     {
-      "title": "South Africa’s top court strikes down parts of rape law, says survivors left unprotected - Ottumwa Courier",
+      "title": "Pharmacy: Regulations relating to continuing professional development",
       "location": "National",
       "city_id": null,
-      "category": "Protests and civil unrest",
-      "relevance": "Moderate",
-      "published": "15 Dec 2026, 18:09 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (41/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is indirect traveller relevance.",
-      "source": "Ottumwa Courier",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxORElUMzJ6eDMtZFRubGd4MFh5aFlubExJOGcwQld2YTdpc0pLSHNqaFBhYmtUcHRLQ0Rqb1NXSHlPZkwxcEJ5WmdXZVg4NjFLTDlsc1Jad0VRUmpvRXpJcUdSRXMxRGlmeUJPeHVQUVFOSG1hWDVaS3hvRjdCUlBlenkydWNoWGVFcExkeUlHYkV5YS0waDFubjhMSkl1Yng5bjBvYnZuQ2gtRzhpVTFUSW1IdDgwaHI3UGEtUXgxcDZ5TTZ1VzdtUEd1Mnk3LU1kRF9VdE5VUEY1Z3ZYbjBRU2JybXhZV19tX1JRY2JOSzhoMms3RzRoMVdRV2F4aldGdnNEaEZ5Qll1UVVGRV85QUhMQ2xfdw?oc=5",
-      "business_impact_score": 41
+      "category": "Politics and government",
+      "relevance": "Guarded",
+      "published": "15 Dec 2026, 06:43 UTC",
+      "event_date": "Tue, 15 Dec 2026 06:43:15 +0000",
+      "summary": "Guarded business impact (27/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
+      "source": "South African Government",
+      "confidence": "Confirmed",
+      "url": "https://www.gov.za/documents/notices/pharmacy-regulations-relating-continuing-professional-development-14-dec-2026",
+      "business_impact_score": 27
     }
   ],
   "daily_language_brief": {
