@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-17T13:16:21.270310+00:00",
-    "generated_display": "17 Dec 2026, 13:16",
+    "generated_at": "2026-12-18T12:53:53.562516+00:00",
+    "generated_display": "18 Dec 2026, 12:53",
     "timezone": "Europe/London",
-    "raw_item_count": 591,
-    "normalised_item_count": 71,
-    "final_item_count": 67,
+    "raw_item_count": 608,
+    "normalised_item_count": 87,
+    "final_item_count": 85,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -19,7 +19,7 @@
       },
       "National and city news": {
         "status": "success",
-        "item_count": 565
+        "item_count": 582
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -28,10 +28,10 @@
     }
   },
   "national": {
-    "score": 63,
+    "score": 64,
     "level": "High",
     "seven_day_change": 0,
-    "summary": "High national business risk (63/100). The main current drivers are Road and transport disruption, Security and crime.",
+    "summary": "High national business risk (64/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
     "components": [
       {
         "name": "Security",
@@ -39,7 +39,7 @@
       },
       {
         "name": "Civil unrest",
-        "score": 0
+        "score": 46
       },
       {
         "name": "Infrastructure",
@@ -51,15 +51,15 @@
       },
       {
         "name": "Business environment",
-        "score": 27
+        "score": 28
       }
     ]
   },
   "timeline": [
     {
-      "date": "17 Dec",
-      "score": 63,
-      "explanation": "High national business risk (63/100). The main current drivers are Road and transport disruption, Security and crime."
+      "date": "18 Dec",
+      "score": 64,
+      "explanation": "High national business risk (64/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
     }
   ],
   "cities": [
@@ -69,9 +69,9 @@
       "latitude": -26.2041,
       "longitude": 28.0473,
       "default_zoom": 11,
-      "score": 25,
+      "score": 26,
       "level": "Low",
-      "summary": "Current city risk is being driven by unclassified news, infrastructure."
+      "summary": "Current city risk is being driven by security and crime, unclassified news."
     },
     {
       "id": "cape-town",
@@ -79,9 +79,9 @@
       "latitude": -33.9249,
       "longitude": 18.4241,
       "default_zoom": 11,
-      "score": 29,
-      "level": "Low",
-      "summary": "Current city risk is being driven by security and crime."
+      "score": 36,
+      "level": "Guarded",
+      "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
     {
       "id": "pretoria-tshwane",
@@ -89,9 +89,9 @@
       "latitude": -25.7479,
       "longitude": 28.2293,
       "default_zoom": 11,
-      "score": 31,
+      "score": 32,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by security and crime, unclassified news."
+      "summary": "Current city risk is being driven by security and crime, infrastructure."
     },
     {
       "id": "durban-ethekwini",
@@ -99,7 +99,7 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 36,
+      "score": 46,
       "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
@@ -109,9 +109,9 @@
       "latitude": -33.9608,
       "longitude": 25.6022,
       "default_zoom": 11,
-      "score": 26,
+      "score": 25,
       "level": "Low",
-      "summary": "Current city risk is being driven by economy and business, unclassified news."
+      "summary": "Current city risk is being driven by unclassified news."
     },
     {
       "id": "bloemfontein",
@@ -121,7 +121,7 @@
       "default_zoom": 11,
       "score": 35,
       "level": "Guarded",
-      "summary": "No strong city-specific incidents were identified in the current collection period."
+      "summary": "Current city risk is being driven by unclassified news."
     },
     {
       "id": "east-london",
@@ -140,26 +140,83 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "16 Dec 2026, 11:10 UTC",
-    "last_checked": "2026-12-17T13:16:21.270310+00:00",
+    "last_checked": "2026-12-18T12:53:53.562516+00:00",
     "summary": "Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel see advice on volunteering and adventure travel abroad Travel insurance If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
   },
-  "incidents": [],
+  "incidents": [
+    {
+      "title": "The Politics of Anger: Youth Protest and the Struggle for Inclusion in Africa - www.accord.org.za",
+      "location": "National",
+      "type": "Demonstration",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "17 Dec 2026, 19:54 UTC",
+      "summary": "The Politics of Anger: Youth Protest and the Struggle for Inclusion in Africa www.accord.org.za",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
+      "confidence": "Reported",
+      "source": "www.accord.org.za",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVQ3ZzJTQWtxRUowUTE0eUFZamdXclp1RmhCVTA0OXlQZnRzRlVpSEZTT2Y5UC1tTHBSNURIMnBpekJEN05TV3QwdE5iUTFZX2daUTU0RklpWF9QanFnTzVyM0VWb2lVWUVNQ29vMDRNVGd3NWpkd3oydEFWVDAwa09ldmU1SVFCaDVXcXVrYVNpdU5zY2Z3SVVMM3JJZw?oc=5",
+      "business_impact_score": 46
+    }
+  ],
   "news": [
     {
-      "title": "Eskom announces a 9-hour power outage in parts of Gauteng on Friday - The South African",
+      "title": "Over 4 000 motorists settle traffic fines at Cape Town road show - SABC News",
+      "location": "Cape Town",
+      "city_id": "cape-town",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "18 Dec 2026, 09:31 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with localised (cape town) scope and substantial business disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is movement relevance.",
+      "source": "SABC News",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdkh3enVaZ1o3UE9fNEZQcndiUVpUTzhnbUUwVUZwenhPcnBDbTZBRGNhZl8wOG4zcXlzek9EdjdJY0w3eXRzXzI4eGJZOWd3ZTMwb3c5QW1WSjZNdUEyTGY2WS0yOGRhaEVEU25QZjJDbXRMYnZjQU1rTHhyd0hWdE5xX0RGaXQ5eW0wOTRRTWNMdl9XMHRGYnpSM3J2T3J6?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "The Politics of Anger: Youth Protest and the Struggle for Inclusion in Africa - www.accord.org.za",
       "location": "National",
       "city_id": null,
-      "category": "Infrastructure",
+      "category": "Protests and civil unrest",
       "relevance": "Moderate",
-      "published": "15 Dec 2026, 19:08 UTC",
+      "published": "17 Dec 2026, 19:54 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (43/100). Assessed as limited disruption, with local or unspecified scope and local operational disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance. Calibration applied: local impact ceiling.",
-      "source": "The South African",
+      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "www.accord.org.za",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3VGTksxQWlZenhqWGNvQ255d1NIZEx4dFVNcUloMld1QVZDckZweGJINk9pcDhLMzBRdUNFc2dLZzIwMXFYNkx6Wk0wclYycE5WUFZ0bkdHN0pxWFZCOXRQX0h4VncycDlGMGhtNmJfTXA5emc4dUhCaFg1dEV0TmpoSUltbnJKMEVEc1FNSThLUm1ySDdPWWZWVDRJS2ExLTNBbC1oN1NCZWc?oc=5",
-      "business_impact_score": 43
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVQ3ZzJTQWtxRUowUTE0eUFZamdXclp1RmhCVTA0OXlQZnRzRlVpSEZTT2Y5UC1tTHBSNURIMnBpekJEN05TV3QwdE5iUTFZX2daUTU0RklpWF9QanFnTzVyM0VWb2lVWUVNQ29vMDRNVGd3NWpkd3oydEFWVDAwa09ldmU1SVFCaDVXcXVrYVNpdU5zY2Z3SVVMM3JJZw?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "Motorists warned of increased N3 traffic as soccer fans head to Durban for Carling Cup final - IOL",
+      "location": "Durban / eThekwini",
+      "city_id": "durban-ethekwini",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "18 Dec 2026, 06:09 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "IOL",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcjVUenFWSy14SF9DdHdTVk5UV3F4by1HRkE5WC1PY3REZ0dOODU0QzVwVDd1TTNySWxkeWtudGkzbGwyQl8yOVd3TmdoRFp2OEl1NlFkNDYwWGVZUUplUVRTLTVKenJyT01RZFV3eUlveFJfbEtFcWZYQ0ZlQ2RzNlJlWlVsSWpYY2RLbXI3VVZlQkMxanpOUWh3VUg5NGVoT2lsR0dOaFJsZ01faUEwYmlxOVpoazJwNnJoWk1vNHhjVFdRRzBaZmE2VmcwWDI0RDFlYVVJcw?oc=5",
+      "business_impact_score": 44
+    },
+    {
+      "title": "New equipment to boost Durban port's container-handling capacity - thestar.co.za",
+      "location": "Durban / eThekwini",
+      "city_id": "durban-ethekwini",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "18 Dec 2026, 01:33 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "thestar.co.za",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZF80Zk8tNFJUZFhIY2I1YTRIUFJpcTJQcFA2UUpVQ2pTRUVSQlhMck5Fb0JISi1rOHFVZkZObWEwbDRZMkNuUF9IbDNDNTh1Rk1MTlVnYzhhVmR3TFVKYjJyamZUZ3R5SUVob3h6b3hCNnhqRTJTUlJET3h0dGctTThONWJDMmdsM3lpRzdCckQyWTNNOTVaSUFmNjBTamI1SVNiYVUyTzRkVENyVXVqZFQ3QXlaQ2VJ?oc=5",
+      "business_impact_score": 44
     },
     {
       "title": "Rail, port delays remain biggest threat to Super Group: S&P - thenational.co.za",
@@ -176,65 +233,37 @@
       "business_impact_score": 42
     },
     {
-      "title": "Durban port steps up recovery drive with new equipment to tackle cargo delays - IOL",
+      "title": "Plant Breeders’ Rights Act: Receipts of Applications for Plant Breeders’ Rights",
       "location": "National",
       "city_id": null,
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "16 Dec 2026, 11:00 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "IOL",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTkVXTVVRUlB5RkdMVnd0ZU1qZFpKU0dpNWhOaTVQRHFDYzR6TFRTb2hZbWdEX1pKMkxMeDBvejVGdFdPV3l2S2J4THVENEo5Y2l1aE1KZktsRW5RUGtIVGVKNVh1dXBrMmJfNEZhX2xZVTFZRVFiTTAyV0FZZWs0YlNfLVJFNUZ1SklOQnFHMDRFNHNjTW4td3VqVVNyRHIyNHAtU3FjblViLTN4TjZ1OE5qdU5oa2F5VWhLTXlDTFNhZw?oc=5",
-      "business_impact_score": 42
-    },
-    {
-      "title": "Business Talk – Laurium Capital Portfolio Manager Shwebi Gqosha discusses income funds in South Africa - BusinessTech",
-      "location": "National",
-      "city_id": null,
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "17 Dec 2026, 09:01 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "BusinessTech",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPbjZlYi1CMk5UQW1iTi1pR0VSWVl5OTB3VkxSVTdrMGNCOEIxNURMOFlhS1c4WEQ4aW5KTnpxOVRwOFBTcWJQaUg2Y21RQklmVXlPT0hZb0hyNnRNMzJ0Mi1jVXBTNXA0aGMtZTNiak8wZDBYNmFQckF1X2otMG5qT3R0Z2NKaWhmWWhub25RVndQdFJEYzR4UHlvbzZXMHFWcXE1UDhtTHBCWEhlRi1FblVfREhleTFVWTdSU3hJY2tRLXdsaGhSWGhfbFRkMjY4LTFnX3lVempBZ3ozTkhTVmln?oc=5",
-      "business_impact_score": 42
-    },
-    {
-      "title": "South Africa aims to boost exports and attract investment from BRICS countries - TV BRICS",
-      "location": "National",
-      "city_id": null,
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "15 Dec 2026, 21:00 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "TV BRICS",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM0F0SFp0UlRnLW9sZkVnT2xjc3FQUk5LZFllZ2MycE5aT3V2ZnlZYUpQTG8tVG1faG90QUpPWW9hdlkxTDBnVE5uWk5mQ0RHR1JrMTdsNXQtRUhxZnRFMUZnQzhuR29tN3BnTXhCa3RMS2V6Z3JVeFcwdEZ1ckdLSThQYzBjUXQ4MjUwSHFwNlZYV0NHbnRCNUNsdTRILVpUYjV5ZWdzcTlnMXM?oc=5",
-      "business_impact_score": 42
+      "category": "Government",
+      "relevance": "Guarded",
+      "published": "18 Dec 2026, 10:55 UTC",
+      "event_date": "Fri, 18 Dec 2026 10:55:26 +0000",
+      "summary": "Guarded business impact (27/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
+      "source": "South African Government",
+      "confidence": "Confirmed",
+      "url": "https://www.gov.za/documents/notices/plant-breeders%E2%80%99-rights-act-receipts-applications-plant-breeders%E2%80%99-rights-11-dec",
+      "business_impact_score": 27
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "afrikaans": {
-      "word": "Ooreenkoms",
-      "english": "Agreement / Deal",
-      "pronunciation": "OO-ruhn-koms",
-      "example": "Ons het 'n ooreenkoms.",
-      "example_english": "We have an agreement.",
-      "use_note": "Useful in negotiation and commercial discussions; context determines whether it means an agreement or deal."
+      "word": "Kontrak",
+      "english": "Contract",
+      "pronunciation": "KON-trak",
+      "example": "Ons bespreek die kontrak.",
+      "example_english": "We are discussing the contract.",
+      "use_note": "Straightforward commercial vocabulary that may be recognised easily by English speakers."
     },
     "isixhosa": {
-      "word": "Hayi",
-      "english": "No",
-      "pronunciation": "HAH-yee",
-      "example": "Hayi.",
-      "example_english": "No.",
-      "use_note": "A basic negative response; tone and context remain important in professional interaction."
+      "word": "Enkosi",
+      "english": "Thank you",
+      "pronunciation": "en-KOH-see",
+      "example": "Enkosi.",
+      "example_english": "Thank you.",
+      "use_note": "One of the most useful isiXhosa expressions for polite professional, hospitality and everyday interaction."
     },
     "rotation": "daily",
     "source_type": "curated"
