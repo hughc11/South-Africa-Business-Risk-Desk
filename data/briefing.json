@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-19T12:19:54.538364+00:00",
-    "generated_display": "19 Dec 2026, 12:19",
+    "generated_at": "2026-12-20T12:27:40.853177+00:00",
+    "generated_display": "20 Dec 2026, 12:27",
     "timezone": "Europe/London",
-    "raw_item_count": 610,
-    "normalised_item_count": 86,
-    "final_item_count": 84,
+    "raw_item_count": 608,
+    "normalised_item_count": 76,
+    "final_item_count": 74,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -19,7 +19,7 @@
       },
       "National and city news": {
         "status": "success",
-        "item_count": 584
+        "item_count": 582
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -28,18 +28,18 @@
     }
   },
   "national": {
-    "score": 64,
+    "score": 61,
     "level": "High",
     "seven_day_change": 0,
-    "summary": "High national business risk (64/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
+    "summary": "High national business risk (61/100). The main current drivers are Road and transport disruption, Security and crime.",
     "components": [
       {
         "name": "Security",
-        "score": 32
+        "score": 29
       },
       {
         "name": "Civil unrest",
-        "score": 46
+        "score": 0
       },
       {
         "name": "Infrastructure",
@@ -47,7 +47,7 @@
       },
       {
         "name": "Transport",
-        "score": 47
+        "score": 44
       },
       {
         "name": "Business environment",
@@ -57,9 +57,9 @@
   },
   "timeline": [
     {
-      "date": "19 Dec",
-      "score": 64,
-      "explanation": "High national business risk (64/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
+      "date": "20 Dec",
+      "score": 61,
+      "explanation": "High national business risk (61/100). The main current drivers are Road and transport disruption, Security and crime."
     }
   ],
   "cities": [
@@ -69,9 +69,9 @@
       "latitude": -26.2041,
       "longitude": 28.0473,
       "default_zoom": 11,
-      "score": 26,
+      "score": 29,
       "level": "Low",
-      "summary": "Current city risk is being driven by security and crime, unclassified news."
+      "summary": "Current city risk is being driven by security and crime."
     },
     {
       "id": "cape-town",
@@ -89,9 +89,9 @@
       "latitude": -25.7479,
       "longitude": 28.2293,
       "default_zoom": 11,
-      "score": 32,
-      "level": "Guarded",
-      "summary": "Current city risk is being driven by security and crime, infrastructure."
+      "score": 29,
+      "level": "Low",
+      "summary": "Current city risk is being driven by security and crime, unclassified news."
     },
     {
       "id": "durban-ethekwini",
@@ -99,7 +99,7 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 47,
+      "score": 35,
       "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
@@ -109,9 +109,9 @@
       "latitude": -33.9608,
       "longitude": 25.6022,
       "default_zoom": 11,
-      "score": 25,
-      "level": "Low",
-      "summary": "Current city risk is being driven by unclassified news."
+      "score": 34,
+      "level": "Guarded",
+      "summary": "No strong city-specific incidents were identified in the current collection period."
     },
     {
       "id": "bloemfontein",
@@ -129,7 +129,7 @@
       "latitude": -33.0153,
       "longitude": 27.9116,
       "default_zoom": 11,
-      "score": 35,
+      "score": 34,
       "level": "Guarded",
       "summary": "No strong city-specific incidents were identified in the current collection period."
     }
@@ -140,7 +140,7 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "16 Dec 2026, 11:10 UTC",
-    "last_checked": "2026-12-19T12:19:54.538364+00:00",
+    "last_checked": "2026-12-20T12:27:40.853177+00:00",
     "summary": "Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel see advice on volunteering and adventure travel abroad Travel insurance If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
@@ -177,62 +177,6 @@
       "business_impact_score": 46
     },
     {
-      "title": "Over 4 000 motorists settle traffic fines at Cape Town road show - SABC News",
-      "location": "Cape Town",
-      "city_id": "cape-town",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "18 Dec 2026, 09:31 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with localised (cape town) scope and substantial business disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is movement relevance.",
-      "source": "SABC News",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdkh3enVaZ1o3UE9fNEZQcndiUVpUTzhnbUUwVUZwenhPcnBDbTZBRGNhZl8wOG4zcXlzek9EdjdJY0w3eXRzXzI4eGJZOWd3ZTMwb3c5QW1WSjZNdUEyTGY2WS0yOGRhaEVEU25QZjJDbXRMYnZjQU1rTHhyd0hWdE5xX0RGaXQ5eW0wOTRRTWNMdl9XMHRGYnpSM3J2T3J6?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "The Politics of Anger: Youth Protest and the Struggle for Inclusion in Africa - www.accord.org.za",
-      "location": "National",
-      "city_id": null,
-      "category": "Protests and civil unrest",
-      "relevance": "Moderate",
-      "published": "17 Dec 2026, 19:54 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "www.accord.org.za",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVVQ3ZzJTQWtxRUowUTE0eUFZamdXclp1RmhCVTA0OXlQZnRzRlVpSEZTT2Y5UC1tTHBSNURIMnBpekJEN05TV3QwdE5iUTFZX2daUTU0RklpWF9QanFnTzVyM0VWb2lVWUVNQ29vMDRNVGd3NWpkd3oydEFWVDAwa09ldmU1SVFCaDVXcXVrYVNpdU5zY2Z3SVVMM3JJZw?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "Motorists warned of increased N3 traffic as soccer fans head to Durban for Carling Cup final - IOL",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "18 Dec 2026, 06:09 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "IOL",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcjVUenFWSy14SF9DdHdTVk5UV3F4by1HRkE5WC1PY3REZ0dOODU0QzVwVDd1TTNySWxkeWtudGkzbGwyQl8yOVd3TmdoRFp2OEl1NlFkNDYwWGVZUUplUVRTLTVKenJyT01RZFV3eUlveFJfbEtFcWZYQ0ZlQ2RzNlJlWlVsSWpYY2RLbXI3VVZlQkMxanpOUWh3VUg5NGVoT2lsR0dOaFJsZ01faUEwYmlxOVpoazJwNnJoWk1vNHhjVFdRRzBaZmE2VmcwWDI0RDFlYVVJcw?oc=5",
-      "business_impact_score": 44
-    },
-    {
-      "title": "New equipment to boost Durban port's container-handling capacity - thestar.co.za",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "18 Dec 2026, 01:33 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "thestar.co.za",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZF80Zk8tNFJUZFhIY2I1YTRIUFJpcTJQcFA2UUpVQ2pTRUVSQlhMck5Fb0JISi1rOHFVZkZObWEwbDRZMkNuUF9IbDNDNTh1Rk1MTlVnYzhhVmR3TFVKYjJyamZUZ3R5SUVob3h6b3hCNnhqRTJTUlJET3h0dGctTThONWJDMmdsM3lpRzdCckQyWTNNOTVaSUFmNjBTamI1SVNiYVUyTzRkVENyVXVqZFQ3QXlaQ2VJ?oc=5",
-      "business_impact_score": 44
-    },
-    {
       "title": "Durban port steps up recovery drive with new equipment to tackle cargo delays - thestar.co.za",
       "location": "National",
       "city_id": null,
@@ -245,81 +189,25 @@
       "confidence": "Reported",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWjVCZ0JfTGNyTTZsa1JlRlFVWUhIWU1aOHdRa2RsOTMwVk5TbWl1ZVZZdEk3ZUFCVG1tdjZsZEwtczB6MlZkeUdxUHcxV24zUHladFBUNXFDOWRRZ0cyLTEyMU5GeE94T0Uzb0lEOGlGMkhWTTdrWlFWR0xSRk1UZmZ0MGkydHpLT25uVkhacmYtZ3lXdUFTZEN1SXZTWnd6M19nRGppVm5LZXRMTWd6ZE5OMHpncHVEUGQybkRBTW5xdkRIVTVn?oc=5",
       "business_impact_score": 42
-    },
-    {
-      "title": "Durban port delays expose businesses to container charges of up to R17,500 a day - thestar.co.za",
-      "location": "National",
-      "city_id": null,
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "18 Dec 2026, 06:52 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "thestar.co.za",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPLWRkTXFBaTlRdF9lWFRKeXM0RldTLWt5NlZkalZmYW1ncVJmS2lwTUQyNldhQzNuamxXV3Z0VlJONUJhMEQ4bkFjdGE3ZGVUTUJ4TmEtcWRELW43QnZxaFE2NDBFZXh5c3ZxR1Zmald6Y2h3b2dKaWQyMmdtWEx2a3A5TnpNY3ItODlhTVp1dzhHTGt4QU1qM3Ytc25tSUc3WkZ6ckk3eUlFN1NzVm5Ed0lScGJsV3R3NnNyS2NaamV5eEtp?oc=5",
-      "business_impact_score": 42
-    },
-    {
-      "title": "South African tycoon Sandile Zungu’s ZICO reports $207m in deals across 10 countries - African Insider",
-      "location": "National",
-      "city_id": null,
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "19 Dec 2026, 07:07 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "African Insider",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPOVB6STJ5NVhnZl9ZWk05Wk1fZnJmd2RpTzBVNWZRTkJwZlR6RHZNNzEyTklOM1ZDY1dUOFBoR2hkNV8waHZ6OEI5ZmMtdzBacFBfN3lLR056cmVYcUhCRThRZzFDRFdLck0xam5ZMVpRcEczUWN6QlBROVRNLVhYOWJXQUZ0QlplLTJrTTJ3QUVEOF9CV216WXRMcDk1WUdxMTdOLTVTcldKWHhLdzZKU05HbUh2UXFwWFNjV3JqU1M?oc=5",
-      "business_impact_score": 42
-    },
-    {
-      "title": "Plant Breeders’ Rights Act: Receipts of Applications for Plant Breeders’ Rights",
-      "location": "National",
-      "city_id": null,
-      "category": "Government",
-      "relevance": "Guarded",
-      "published": "18 Dec 2026, 10:55 UTC",
-      "event_date": "Fri, 18 Dec 2026 10:55:26 +0000",
-      "summary": "Guarded business impact (27/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
-      "source": "South African Government",
-      "confidence": "Confirmed",
-      "url": "https://www.gov.za/documents/notices/plant-breeders%E2%80%99-rights-act-receipts-applications-plant-breeders%E2%80%99-rights-11-dec",
-      "business_impact_score": 27
-    },
-    {
-      "title": "Municipal electricity and water: A decade of purchases and sales",
-      "location": "National",
-      "city_id": null,
-      "category": "Infrastructure",
-      "relevance": "Guarded",
-      "published": "18 Dec 2026, 08:46 UTC",
-      "event_date": "Fri, 18 Dec 2026 08:46:29 +0000",
-      "summary": "Guarded business impact (24/100). Assessed as no clear immediate threat, with local scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
-      "source": "Statistics South Africa",
-      "confidence": "Confirmed",
-      "url": "https://www.statssa.gov.za/?p=20227",
-      "business_impact_score": 24
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "afrikaans": {
-      "word": "Kollega",
-      "english": "Colleague",
-      "pronunciation": "koo-LEH-khah",
-      "example": "Laat ek jou aan my kollega voorstel.",
-      "example_english": "Let me introduce you to my colleague.",
-      "use_note": "Useful when making introductions in meetings or workplace settings."
+      "word": "Kantoor",
+      "english": "Office",
+      "pronunciation": "kahn-TOOR",
+      "example": "Ons ontmoet by die kantoor.",
+      "example_english": "We are meeting at the office.",
+      "use_note": "Useful for confirming a workplace or meeting location."
     },
     "isixhosa": {
-      "word": "Igama",
-      "english": "Name",
-      "pronunciation": "ee-GAH-mah",
-      "example": "Lithini igama lakho?",
-      "example_english": "What is your name?",
-      "use_note": "Useful in introductions; the full phrase is more practical than using the noun on its own."
+      "word": "Nceda",
+      "english": "Please / Help",
+      "pronunciation": "n-CEH-dah",
+      "example": "Nceda.",
+      "example_english": "Please / Help.",
+      "use_note": "A useful polite or assistance-related expression; the precise meaning depends on the sentence around it."
     },
     "rotation": "daily",
     "source_type": "curated"
