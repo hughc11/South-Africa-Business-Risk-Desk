@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-21T15:34:26.282551+00:00",
-    "generated_display": "21 Dec 2026, 15:34",
+    "generated_at": "2026-12-22T14:11:15.561826+00:00",
+    "generated_display": "22 Dec 2026, 14:11",
     "timezone": "Europe/London",
-    "raw_item_count": 606,
-    "normalised_item_count": 74,
-    "final_item_count": 72,
+    "raw_item_count": 502,
+    "normalised_item_count": 69,
+    "final_item_count": 68,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -19,7 +19,7 @@
       },
       "National and city news": {
         "status": "success",
-        "item_count": 580
+        "item_count": 476
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -28,10 +28,10 @@
     }
   },
   "national": {
-    "score": 64,
+    "score": 63,
     "level": "High",
     "seven_day_change": 0,
-    "summary": "High national business risk (64/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
+    "summary": "High national business risk (63/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
     "components": [
       {
         "name": "Security",
@@ -43,7 +43,7 @@
       },
       {
         "name": "Infrastructure",
-        "score": 28
+        "score": 32
       },
       {
         "name": "Transport",
@@ -57,9 +57,9 @@
   },
   "timeline": [
     {
-      "date": "21 Dec",
-      "score": 64,
-      "explanation": "High national business risk (64/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
+      "date": "22 Dec",
+      "score": 63,
+      "explanation": "High national business risk (63/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
     }
   ],
   "cities": [
@@ -69,9 +69,9 @@
       "latitude": -26.2041,
       "longitude": 28.0473,
       "default_zoom": 11,
-      "score": 35,
-      "level": "Guarded",
-      "summary": "No strong city-specific incidents were identified in the current collection period."
+      "score": 17,
+      "level": "Low",
+      "summary": "Current city risk is being driven by infrastructure."
     },
     {
       "id": "cape-town",
@@ -79,9 +79,9 @@
       "latitude": -33.9249,
       "longitude": 18.4241,
       "default_zoom": 11,
-      "score": 41,
+      "score": 36,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by road and transport disruption."
+      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
     {
       "id": "pretoria-tshwane",
@@ -99,7 +99,7 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 35,
+      "score": 36,
       "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
@@ -140,7 +140,7 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "16 Dec 2026, 11:10 UTC",
-    "last_checked": "2026-12-21T15:34:26.282551+00:00",
+    "last_checked": "2026-12-22T14:11:15.561826+00:00",
     "summary": "Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel see advice on volunteering and adventure travel abroad Travel insurance If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
@@ -158,34 +158,6 @@
       "confidence": "Reported",
       "source": "The South African",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdVd1TTdqMmo3Qy1YdVIxZDZrV0ZCN255V2wycVNhZWp3WFNqblNYNlZNbkl2ay1mUVBLSzhSZzhsZUtVaU0yY1A5ejNvUGt4WTJwLU1lOHRZTFJZaHN6MnBwUHhEbEgzUDR4S2k2X1Y1amFTWkpVNXlHcjViTXRmdDktRnQyZXZERklZY2tnVGp6Vy1KcHRjaUFzQzE4cXlrbGJNVUNOc2M5UGs?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "Fighter Ackerman keeps faith in South Africa to strike back - Cricbuzz",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "21 Dec 2026, 13:40 UTC",
-      "summary": "Fighter Ackerman keeps faith in South Africa to strike back Cricbuzz",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "Cricbuzz",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd2JpMW9oZmJZNEdkMXJWaExXd0lNM0JnMEx1MVNRelhGdWZlSzhtWmptZnZFVmh0TE1oTXdFbjBpWnFpYnFVblNEZG5BR1B0dWlLVi16dXBxcXBZRUdDR0VSa2RFZ0NLOU5ramR6d0E5NGE4dm51b3hPTm90SDVLRkxpejNDLVFfUVdCMXkxaElHWm9scTRsQW4wOHFWeG1VMlNtTXE5QQ?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "South Africa's anti-immigration protest dilemma - DW.com",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "20 Dec 2026, 04:26 UTC",
-      "summary": "South Africa's anti-immigration protest dilemma DW.com",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVJTYk9QWWFORjR2ZmlyVW1xQ0tBbDVRR0Y1UWlHanRlXy1Dc2JIZHYyU3ZRREFHT0hLTGhKaUgyZGE3TGVfaG11WG5PMlVzZDlJQ2xBYm4tblNNVE4wbmhEU3ZzNC1ZSDJnNzdwVkRleVQ0MW5RMkt6c3RvNnlXb2pIeEhnSXVBV0R3?oc=5",
       "business_impact_score": 46
     }
   ],
@@ -205,60 +177,18 @@
       "business_impact_score": 46
     },
     {
-      "title": "Fighter Ackerman keeps faith in South Africa to strike back - Cricbuzz",
+      "title": "Eskom announces a 7-hour power outage in parts of Gauteng - The South African",
       "location": "National",
       "city_id": null,
-      "category": "Protests and civil unrest",
+      "category": "Infrastructure",
       "relevance": "Moderate",
-      "published": "21 Dec 2026, 13:40 UTC",
+      "published": "22 Dec 2026, 10:19 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "Cricbuzz",
+      "summary": "Moderate business impact (43/100). Assessed as limited disruption, with local or unspecified scope and local operational disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance. Calibration applied: local impact ceiling.",
+      "source": "The South African",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd2JpMW9oZmJZNEdkMXJWaExXd0lNM0JnMEx1MVNRelhGdWZlSzhtWmptZnZFVmh0TE1oTXdFbjBpWnFpYnFVblNEZG5BR1B0dWlLVi16dXBxcXBZRUdDR0VSa2RFZ0NLOU5ramR6d0E5NGE4dm51b3hPTm90SDVLRkxpejNDLVFfUVdCMXkxaElHWm9scTRsQW4wOHFWeG1VMlNtTXE5QQ?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "South Africa's anti-immigration protest dilemma - DW.com",
-      "location": "National",
-      "city_id": null,
-      "category": "Protests and civil unrest",
-      "relevance": "Moderate",
-      "published": "20 Dec 2026, 04:26 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "DW.com",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRVJTYk9QWWFORjR2ZmlyVW1xQ0tBbDVRR0Y1UWlHanRlXy1Dc2JIZHYyU3ZRREFHT0hLTGhKaUgyZGE3TGVfaG11WG5PMlVzZDlJQ2xBYm4tblNNVE4wbmhEU3ZzNC1ZSDJnNzdwVkRleVQ0MW5RMkt6c3RvNnlXb2pIeEhnSXVBV0R3?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "Study reveals alarming road traffic injury figures among children - Vukani",
-      "location": "Cape Town",
-      "city_id": "cape-town",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "21 Dec 2026, 06:30 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (cape town) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "Vukani",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNU0dCN0ZUNnIxRmtTM0l6VF8yaWM0Qm9JYmRid0REcUZvNHRVMkpoaHJZWmRCWGdMclpXNGYxeG1NQ0RDUUJMUGtsZEtzbHRPWUJ2OWJtdElzZEt1TEsteVE3VEdXVks3aldFa1UyeFQ2akdVbXV0cWY3YVpoRVp5YUMtVk1RZDVwbnNwSGd6MU5yZUdvRXRFWmExTF8xMjFubjdKZnZ3aHBKT1k?oc=5",
-      "business_impact_score": 44
-    },
-    {
-      "title": "How eThekwini is tackling traffic signal vandalism with innovative solutions - weekendargus.co.za",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "20 Dec 2026, 08:07 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "weekendargus.co.za",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaU9FQlBaOE5mMk1DVXduTndqdTJqMEJlNml3VV9JaHRXVjZJM2NxbEFpZl9LUlBEdE9EZUwxa2JUX2ZFNElZOVBVcmJ0S0xUVE9vZkJXZFQ0elBNM0wxSEUzNE0xZGhQMVlMZWYzU3Z2a29JU1p6UUZJbFNJUlBuMU8wSjZTR0tuNzFGVFVXNFlIMmVYd0hWWUVfMEw5VzFvSjk0alp0U3lkVjRPdTJ1RlM3clVTcklOTm8zc3BIVXcyUEwtbGtMNDNRMzVTcFFXbmp3LTBMeFVrV3hRSEVUdA?oc=5",
-      "business_impact_score": 44
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPWVRqSGJnc3NuTVBDZVBVZVZNN25HZ2MzVUM1VmV6c3NaX2g1Qlp4WnNNQnAwU25adjZGZGdYWUVuU0lxVk04UGtkdGQwRjVUeGs5Z3hSYmNaNjdNb29SVTg2X2dIZjZaMHoyMGQ0aGtVZmcyVnFySEVDT1pfSG40WjRMcm8xNDJaQmZoUW9ERE5MVUpjcmQxZzRxQQ?oc=5",
+      "business_impact_score": 43
     },
     {
       "title": "International Trade Administration: Trade Policy Directive and Notice in terms of Section 5 and 6 (1) (b) of the Act: Placing of certain Steel Products under Import Control issued by the Minister of Trade, Industry and Competition",
@@ -290,22 +220,22 @@
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "afrikaans": {
-      "word": "Afspraak",
-      "english": "Appointment",
-      "pronunciation": "AHF-sprahk",
-      "example": "Ek sien uit na ons afspraak.",
-      "example_english": "I am looking forward to our appointment.",
-      "use_note": "Useful when arranging or referring to a scheduled professional meeting."
+      "word": "Skedule",
+      "english": "Schedule",
+      "pronunciation": "skuh-DOO-luh",
+      "example": "Hoe besig is jou skedule?",
+      "example_english": "How busy is your schedule?",
+      "use_note": "Practical vocabulary for arranging meetings and discussing availability."
     },
     "isixhosa": {
-      "word": "Ninjani?",
-      "english": "How are you? (several people)",
-      "pronunciation": "neen-JAH-nee",
-      "example": "Molweni, ninjani?",
-      "example_english": "Hello, how are you all?",
-      "use_note": "The plural form, useful when greeting a small group or team."
+      "word": "Hamba kakuhle",
+      "english": "Goodbye (to one person leaving)",
+      "pronunciation": "HAHM-bah kah-KOO-hleh",
+      "example": "Hamba kakuhle.",
+      "example_english": "Go well / Goodbye.",
+      "use_note": "Traditionally said to one person who is leaving; useful when ending an interaction courteously."
     },
     "rotation": "daily",
     "source_type": "curated"
