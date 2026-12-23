@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-22T14:11:15.561826+00:00",
-    "generated_display": "22 Dec 2026, 14:11",
+    "generated_at": "2026-12-23T13:55:44.146020+00:00",
+    "generated_display": "23 Dec 2026, 13:55",
     "timezone": "Europe/London",
-    "raw_item_count": 502,
-    "normalised_item_count": 69,
-    "final_item_count": 68,
+    "raw_item_count": 606,
+    "normalised_item_count": 72,
+    "final_item_count": 70,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -19,7 +19,7 @@
       },
       "National and city news": {
         "status": "success",
-        "item_count": 476
+        "item_count": 580
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -35,7 +35,7 @@
     "components": [
       {
         "name": "Security",
-        "score": 29
+        "score": 32
       },
       {
         "name": "Civil unrest",
@@ -43,7 +43,7 @@
       },
       {
         "name": "Infrastructure",
-        "score": 32
+        "score": 28
       },
       {
         "name": "Transport",
@@ -57,7 +57,7 @@
   },
   "timeline": [
     {
-      "date": "22 Dec",
+      "date": "23 Dec",
       "score": 63,
       "explanation": "High national business risk (63/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
     }
@@ -79,9 +79,9 @@
       "latitude": -33.9249,
       "longitude": 18.4241,
       "default_zoom": 11,
-      "score": 36,
-      "level": "Guarded",
-      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
+      "score": 25,
+      "level": "Low",
+      "summary": "Current city risk is being driven by unclassified news."
     },
     {
       "id": "pretoria-tshwane",
@@ -89,9 +89,9 @@
       "latitude": -25.7479,
       "longitude": 28.2293,
       "default_zoom": 11,
-      "score": 28,
-      "level": "Low",
-      "summary": "Current city risk is being driven by security and crime, unclassified news."
+      "score": 36,
+      "level": "Guarded",
+      "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
     {
       "id": "durban-ethekwini",
@@ -99,7 +99,7 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 36,
+      "score": 39,
       "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
@@ -109,9 +109,9 @@
       "latitude": -33.9608,
       "longitude": 25.6022,
       "default_zoom": 11,
-      "score": 35,
-      "level": "Guarded",
-      "summary": "No strong city-specific incidents were identified in the current collection period."
+      "score": 25,
+      "level": "Low",
+      "summary": "Current city risk is being driven by unclassified news."
     },
     {
       "id": "bloemfontein",
@@ -119,8 +119,8 @@
       "latitude": -29.0852,
       "longitude": 26.1596,
       "default_zoom": 11,
-      "score": 35,
-      "level": "Guarded",
+      "score": 25,
+      "level": "Low",
       "summary": "Current city risk is being driven by unclassified news."
     },
     {
@@ -140,41 +140,40 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "16 Dec 2026, 11:10 UTC",
-    "last_checked": "2026-12-22T14:11:15.561826+00:00",
+    "last_checked": "2026-12-23T13:55:44.146020+00:00",
     "summary": "Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel see advice on volunteering and adventure travel abroad Travel insurance If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
   },
-  "incidents": [
-    {
-      "title": "PowerBall mega jackpot: Last chance to strike it rich before Christmas - The South African",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "21 Dec 2026, 13:45 UTC",
-      "summary": "PowerBall mega jackpot: Last chance to strike it rich before Christmas The South African",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "The South African",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdVd1TTdqMmo3Qy1YdVIxZDZrV0ZCN255V2wycVNhZWp3WFNqblNYNlZNbkl2ay1mUVBLSzhSZzhsZUtVaU0yY1A5ejNvUGt4WTJwLU1lOHRZTFJZaHN6MnBwUHhEbEgzUDR4S2k2X1Y1amFTWkpVNXlHcjViTXRmdDktRnQyZXZERklZY2tnVGp6Vy1KcHRjaUFzQzE4cXlrbGJNVUNOc2M5UGs?oc=5",
-      "business_impact_score": 46
-    }
-  ],
+  "incidents": [],
   "news": [
     {
-      "title": "PowerBall mega jackpot: Last chance to strike it rich before Christmas - The South African",
-      "location": "National",
-      "city_id": null,
-      "category": "Protests and civil unrest",
+      "title": "Northern Pretoria residents demand Tshwane metro action on roads, traffic lights and crime - The Citizen",
+      "location": "Pretoria / Tshwane",
+      "city_id": "pretoria-tshwane",
+      "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "21 Dec 2026, 13:45 UTC",
+      "published": "22 Dec 2026, 17:48 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "The South African",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (pretoria / tshwane) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "The Citizen",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdVd1TTdqMmo3Qy1YdVIxZDZrV0ZCN255V2wycVNhZWp3WFNqblNYNlZNbkl2ay1mUVBLSzhSZzhsZUtVaU0yY1A5ejNvUGt4WTJwLU1lOHRZTFJZaHN6MnBwUHhEbEgzUDR4S2k2X1Y1amFTWkpVNXlHcjViTXRmdDktRnQyZXZERklZY2tnVGp6Vy1KcHRjaUFzQzE4cXlrbGJNVUNOc2M5UGs?oc=5",
-      "business_impact_score": 46
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdnlaZ2p2MlVIUlBhaDQxUVg0ZWszR1VOTjIzT25tem1sRkdRSlVOb1NfNWFMQnZWeEJtQm9CTnBaTC0zYU5OWkVIQ0dsOFNzQVlnN21IR1lLX0ROMFhURlg1ZkMySm5TNVluWXQxdFZhZ1JUaWNzWUZMYzBaeFJDdzd3anU5V2h6NUtsUHRvUGhzTWJBeC1jZEE2S2RhdV9WU0RlLWFVUEYwTWNRUEFicFEyZzFIdkNheU43WW9SUmJZMEVEdE9LaGJzNzk5Y2M2Ry1UUHBSQm5ycEtDdTZxQjRpX0pKdw?oc=5",
+      "business_impact_score": 44
+    },
+    {
+      "title": "Gunfire in Brooklyn as jewellery store robbery goes wrong - IOL",
+      "location": "Pretoria / Tshwane",
+      "city_id": "pretoria-tshwane",
+      "category": "Security and crime",
+      "relevance": "Moderate",
+      "published": "23 Dec 2026, 11:25 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (43/100). Assessed as material incident, with localised (pretoria / tshwane) scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance. Calibration applied: local impact ceiling.",
+      "source": "IOL",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdi1xV1hrelZqY2lnTFpreUg5RDJqVE1BdTlBZXpnZU1RTFBCYUV5bUtQaXRudDAxZG5pcnJvbUYtdGV1cS1BX3cyMVRGSXN0RUd5TXpjRFR6ZnlUVnhKSDcxMlVSODlSYXdBUXJ0RU14bEVGX1p3VFhPZmpFcmVndGlYSVZaMlAzNEhUZFo1WUFuYlZNX2tTTENTOFhaUEJ1NGF3SlMxSUZBNngtejY1T3llNzRlNmR2MGJoak9DaGpSbG9MMG02V2hFbVJodzE0S1hNS1AtTXQ?oc=5",
+      "business_impact_score": 43
     },
     {
       "title": "Eskom announces a 7-hour power outage in parts of Gauteng - The South African",
@@ -191,51 +190,51 @@
       "business_impact_score": 43
     },
     {
-      "title": "International Trade Administration: Trade Policy Directive and Notice in terms of Section 5 and 6 (1) (b) of the Act: Placing of certain Steel Products under Import Control issued by the Minister of Trade, Industry and Competition",
+      "title": "Freight operators warn of R21,000 daily losses amid Durban port delays - IOL",
       "location": "National",
       "city_id": null,
-      "category": "Politics and government",
-      "relevance": "Guarded",
-      "published": "21 Dec 2026, 11:53 UTC",
-      "event_date": "Mon, 21 Dec 2026 11:53:58 +0000",
-      "summary": "Guarded business impact (27/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
-      "source": "South African Government",
-      "confidence": "Confirmed",
-      "url": "https://www.gov.za/documents/notices/international-trade-administration-trade-policy-directive-and-notice-terms",
-      "business_impact_score": 27
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "23 Dec 2026, 02:26 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "IOL",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDJVWk11d2stbmZKaHVMd1M5bm1GNUh3QktKUW5pOWdhUlVBbW1jbEl2cmFZMDZfQ1RKc3BUd2NzQ1JMc2pLc1lOalh0WXJUb2RxcW9HMFNkV1M4UXRyNDJrV0tWVzZNWjNzdVdJUVZQZDl5ZlBzMlp4Sk9XeVJjbE5jNGE1UGVzQjZQMnNob2tWVm96bi1yaWJIWmwyTDBtTVdXSUdOYlJzRmVYcXlYalZ3?oc=5",
+      "business_impact_score": 42
     },
     {
-      "title": "Labour Relations: Correction Notice: Bargaining Council for the Civil Engineering Industry (BCCEI): Extension of the period of Operation of the Exemptions Sector Collective Agreement",
+      "title": "When Empowerment Stands Between Children and Opportunity - The Common Sense",
       "location": "National",
       "city_id": null,
-      "category": "Government",
-      "relevance": "Guarded",
-      "published": "21 Dec 2026, 10:57 UTC",
-      "event_date": "Mon, 21 Dec 2026 10:57:28 +0000",
-      "summary": "Guarded business impact (27/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
-      "source": "South African Government",
-      "confidence": "Confirmed",
-      "url": "https://www.gov.za/documents/notices/labour-relations-correction-notice-bargaining-council-civil-engineering-industry",
-      "business_impact_score": 27
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "23 Dec 2026, 03:01 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "The Common Sense",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU3M5SndablAzNlo5R3o4S0dEdnVEVmVwMFduU0ljeWxkcFRYYS0wSGpGY0NmUEt1YThSU1MxZWJZRWFWUDBOZ3c2OTdvSFBzazZYWEFOTWVrbTdoaEp0Y2V4QnNPV0d0d3BCdlgzSnM3MW5JX0VLdlFPY2IyYlZrTEcxejZvbFE3dlZ5S1RGa0RwM2RZV0JTUGd4UDI?oc=5",
+      "business_impact_score": 42
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "afrikaans": {
-      "word": "Skedule",
-      "english": "Schedule",
-      "pronunciation": "skuh-DOO-luh",
-      "example": "Hoe besig is jou skedule?",
-      "example_english": "How busy is your schedule?",
-      "use_note": "Practical vocabulary for arranging meetings and discussing availability."
+      "word": "Begin",
+      "english": "Begin / Start",
+      "pronunciation": "buh-KHIN",
+      "example": "Sal ons begin?",
+      "example_english": "Shall we begin?",
+      "use_note": "A concise and useful phrase for opening a meeting once everyone is ready."
     },
     "isixhosa": {
-      "word": "Hamba kakuhle",
-      "english": "Goodbye (to one person leaving)",
-      "pronunciation": "HAHM-bah kah-KOO-hleh",
-      "example": "Hamba kakuhle.",
-      "example_english": "Go well / Goodbye.",
-      "use_note": "Traditionally said to one person who is leaving; useful when ending an interaction courteously."
+      "word": "Wamkelekile",
+      "english": "Welcome",
+      "pronunciation": "wahm-keh-LEH-kee-leh",
+      "example": "Wamkelekile.",
+      "example_english": "Welcome.",
+      "use_note": "Useful in hospitality and welcoming contexts; the exact form can vary with who is being addressed."
     },
     "rotation": "daily",
     "source_type": "curated"
