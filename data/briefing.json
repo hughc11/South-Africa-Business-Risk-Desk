@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-24T13:59:21.252621+00:00",
-    "generated_display": "24 Dec 2026, 13:59",
+    "generated_at": "2026-12-25T13:56:40.571143+00:00",
+    "generated_display": "25 Dec 2026, 13:56",
     "timezone": "Europe/London",
     "raw_item_count": 604,
-    "normalised_item_count": 72,
-    "final_item_count": 71,
+    "normalised_item_count": 71,
+    "final_item_count": 70,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -28,18 +28,18 @@
     }
   },
   "national": {
-    "score": 67,
+    "score": 69,
     "level": "High",
     "seven_day_change": 0,
-    "summary": "High national business risk (67/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
+    "summary": "High national business risk (69/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
     "components": [
       {
         "name": "Security",
-        "score": 32
+        "score": 29
       },
       {
         "name": "Civil unrest",
-        "score": 46
+        "score": 47
       },
       {
         "name": "Infrastructure",
@@ -47,7 +47,7 @@
       },
       {
         "name": "Transport",
-        "score": 43
+        "score": 48
       },
       {
         "name": "Business environment",
@@ -57,9 +57,9 @@
   },
   "timeline": [
     {
-      "date": "24 Dec",
-      "score": 67,
-      "explanation": "High national business risk (67/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
+      "date": "25 Dec",
+      "score": 69,
+      "explanation": "High national business risk (69/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
     }
   ],
   "cities": [
@@ -69,9 +69,9 @@
       "latitude": -26.2041,
       "longitude": 28.0473,
       "default_zoom": 11,
-      "score": 17,
-      "level": "Low",
-      "summary": "Current city risk is being driven by infrastructure."
+      "score": 38,
+      "level": "Guarded",
+      "summary": "No strong city-specific incidents were identified in the current collection period."
     },
     {
       "id": "cape-town",
@@ -79,9 +79,9 @@
       "latitude": -33.9249,
       "longitude": 18.4241,
       "default_zoom": 11,
-      "score": 25,
-      "level": "Low",
-      "summary": "Current city risk is being driven by unclassified news."
+      "score": 37,
+      "level": "Guarded",
+      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
     {
       "id": "pretoria-tshwane",
@@ -89,9 +89,9 @@
       "latitude": -25.7479,
       "longitude": 28.2293,
       "default_zoom": 11,
-      "score": 29,
-      "level": "Low",
-      "summary": "Current city risk is being driven by security and crime, unclassified news."
+      "score": 30,
+      "level": "Guarded",
+      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
     {
       "id": "durban-ethekwini",
@@ -99,7 +99,7 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 32,
+      "score": 33,
       "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
@@ -129,7 +129,7 @@
       "latitude": -33.0153,
       "longitude": 27.9116,
       "default_zoom": 11,
-      "score": 37,
+      "score": 38,
       "level": "Guarded",
       "summary": "No strong city-specific incidents were identified in the current collection period."
     }
@@ -140,126 +140,126 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "16 Dec 2026, 11:10 UTC",
-    "last_checked": "2026-12-24T13:59:21.252621+00:00",
+    "last_checked": "2026-12-25T13:56:40.571143+00:00",
     "summary": "Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel see advice on volunteering and adventure travel abroad Travel insurance If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
   },
   "incidents": [
     {
-      "title": "Six killed, 11 injured in Limpopo lightning strike - SABC News",
+      "title": "Western Cape Wildfire Watch: Live updates on fires, evacuations and road closures - IOL",
+      "location": "Cape Town",
+      "type": "Road closure",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "25 Dec 2026, 09:04 UTC",
+      "summary": "Western Cape Wildfire Watch: Live updates on fires, evacuations and road closures IOL",
+      "action": "Check the route before departure and allow additional journey time.",
+      "confidence": "Reported",
+      "source": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa3g2TkVKRkhLN2lZSGJWOGczR3c2SWJERWRWcC1xamlRdlo3RWdJQVEwUUdlTUdFNXo1VjZZLXpjNzBIbXJKZjd6MThiTC05YUs4TDRnc1M4bmREUGJpR3hreEx1aEcyc2VNUVA0VlpTVXZpTVZySzFSc2tiS2FBb0ZIaHh1NEhVWnBRWm9zNF85SVR2MGtQdGpGTkhXUkhPaGwzWi0xMWs0eFZIdThyX2ljeWJ3OGRjTGk5SXYtVmJiUQ?oc=5",
+      "business_impact_score": 62
+    },
+    {
+      "title": "Durban road closures announced for Pirates vs Chiefs final and Sharks match - IOL",
+      "location": "Durban / eThekwini",
+      "type": "Road closure",
+      "severity": "Low",
+      "status": "Active",
+      "time_window": "25 Dec 2026, 05:30 UTC",
+      "summary": "Durban road closures announced for Pirates vs Chiefs final and Sharks match IOL",
+      "action": "Check the route before departure and allow additional journey time.",
+      "confidence": "Reported",
+      "source": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOVAzbFlrWG11aXg4Ty1LUlA3aTQwQ3ZKYUpyZGEtRG9GbzlMVE5kVUZid0l6Nzgxc0p6WXFVLTZtQ2pMMFhJdWVmd29SWmhGVEtIQXRHOEV6d09QaGZ1NFQ3ME9BS24zZWRwY3BqT2c4LTNzaGZtR0JZdC1nRFVwTXA5WDNHSkQ0QTY1bnRMYXlMWXFCYWowV3JHMnhjNlJWVVBKeEYyWlByTWotTEE3OElaN2tCaUVzbngzTQ?oc=5",
+      "business_impact_score": 32
+    },
+    {
+      "title": "Lightning strike kills six during football match in Limpopo - EWN",
       "location": "National",
       "type": "Demonstration",
       "severity": "Medium",
       "status": "Active",
-      "time_window": "23 Dec 2026, 17:34 UTC",
-      "summary": "Six killed, 11 injured in Limpopo lightning strike SABC News",
+      "time_window": "24 Dec 2026, 03:38 UTC",
+      "summary": "Lightning strike kills six during football match in Limpopo EWN",
       "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
       "confidence": "Reported",
-      "source": "SABC News",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQU3IxM2p5SmRlSERORXgyVFNCZUR5Wkh6WllHalE1MlJXUmRvT3JOcUw1N0JCY1IyNkk2OXR5ZDJ1YVFmZmdMODRaQVZtNDI2dHJpcVRzemJLODNpUW9IY3l1enlFbG1OWWZIakRPLXRQM3NuY1hla2MzeEZyaEJsTWN5Q0RPTnVNUXVBMw?oc=5",
+      "source": "EWN",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNjN2VTBSMTYtS3BDUTRsWXNSVUR0M2hqeXVsU090SHFQQkJ5eC1MeG93UXowYUZPZjlmZjVQQ19sRGdHWlF3a0RDYTZQYTV5S1Nsb0JWN0c4dnpoX3hFZlVSWjZPOHVDRGoyYmdyUk1JUWI1dnEzeXlJeE5fcVB2QnVyWHF4d25lalFLRWtqMnB1RXR1NWVz?oc=5",
       "business_impact_score": 48
     },
     {
-      "title": "6 People Killed, 11 Injured by Lightning Strike During Soccer Game - People.com",
+      "title": "Lightning Strike Kills and Injures People at Soccer Tournament in South Africa - Bleacher Report",
       "location": "National",
       "type": "Demonstration",
       "severity": "Medium",
       "status": "Active",
-      "time_window": "24 Dec 2026, 10:58 UTC",
-      "summary": "6 People Killed, 11 Injured by Lightning Strike During Soccer Game People.com",
+      "time_window": "24 Dec 2026, 18:58 UTC",
+      "summary": "Lightning Strike Kills and Injures People at Soccer Tournament in South Africa Bleacher Report",
       "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
       "confidence": "Reported",
-      "source": "People.com",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU3lVbTZ1UElYRlBjOXlBX1dLTnhyMk8yN2E0ZFBnMTZhY3FOTmJmS3pyaUVZNVVOM2Q5RUpNS3A1c2VTY25hX2JxcWJyZkt6U2FROEg4SHQzZkw1WmtndjktMzRsRnVBeHV6RVhsbkJRSk5pSWlaV0ZCZGVmQkNIWE5JMEhyTk96VWptQkJHZw?oc=5",
+      "source": "Bleacher Report",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMi13akRGcEhGM1JPX3VqaEpQelhPdUlmWmhGSHF4ZWt1OTJjWlA0V2poYml5T0JTLTJQSFFNems1d3FVSEZBU2ppeU5jb3Jxd1hXZXFYSHkzdnNOQ09lcHBLaU9kWmEwWFVmckRTSWxzc2NYTXRuNE5KT3JGci1aeXE1ZXl1TFNkdFZFTlFoaVJlR0NNQlpxazNfRklRLU5YRGx3QUt1ZF9hNnBlQ0J2ME80UnYwUmJi?oc=5",
       "business_impact_score": 46
     },
     {
-      "title": "Lightning strike kills six during football match in South Africa - The Peninsula Qatar",
+      "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament - ESPN",
       "location": "National",
       "type": "Demonstration",
       "severity": "Medium",
       "status": "Active",
-      "time_window": "24 Dec 2026, 09:46 UTC",
-      "summary": "Lightning strike kills six during football match in South Africa The Peninsula Qatar",
+      "time_window": "24 Dec 2026, 15:13 UTC",
+      "summary": "Lightning strike kills 6, injures 11 at South Africa soccer tournament ESPN",
       "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
       "confidence": "Reported",
-      "source": "The Peninsula Qatar",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2tnbWppdDczdFM1QkZTNXktMVJKWlZaRnZrOVY5VUgwN0JEUF9jcFFORktVS2M2a19qOVY4N3JJOVptaHgxOVBzUm9sdXpCQml1Y3RKVkcxUEhZWWFQdzFRS0tIUFo0cVFoeVlXNDNudDNVYjk1YUZ1VGxGYXVoblZqYzZiQlZ4Ri1NZXp5cWdmUWhtRmRHMnFJekRqeTNDOEdYbEt1X1R4akc1WlBReU13dw?oc=5",
+      "source": "ESPN",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1hDc1A5TG56U2dWRW9SeFRWQmtIcXdwaFczRHNPcDVPUXlzazBCYTdSMnhIdGxfVEgyc3kzcFVJUVA2RlZ3QjZISk83bGkxWXB3NWFNejBvMnk0WjFXTEtXSXh6bW12aU5MdkMzSk5jd0ZDRkZQc0hNalBULUtFTTZfbVBybVpTMERMbQ?oc=5",
       "business_impact_score": 46
     },
     {
-      "title": "Video shows cultural event in South Africa, not tribal protest in central India - Yahoo",
+      "title": "Video shows cultural event in South Africa, not tribal protest in central India - AFP Fact Check",
       "location": "National",
       "type": "Demonstration",
       "severity": "Medium",
       "status": "Active",
-      "time_window": "24 Dec 2026, 05:31 UTC",
-      "summary": "Video shows cultural event in South Africa, not tribal protest in central India Yahoo",
+      "time_window": "24 Dec 2026, 05:32 UTC",
+      "summary": "Video shows cultural event in South Africa, not tribal protest in central India AFP Fact Check",
       "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
       "confidence": "Reported",
-      "source": "Yahoo",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWcxRVdlMFIteWNXMlpXZDhBaGtsb1VNRWVYenVUcDBoT09aU1RDZEVLdEhVZWpFLVdZem9IbXBnX3hRZzY0R2QzNkpxcWVCYU5UYS1zNDVTWHBrcnpfTFlrT0FTQ3hWbGZHb29PaWQ0QkRVZElLZ2tBcWlGLTZXSWp4NnF3Zw?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "Lightning strike kills six during football match in South Africa - Citizen Digital",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "24 Dec 2026, 03:17 UTC",
-      "summary": "Lightning strike kills six during football match in South Africa Citizen Digital",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "Citizen Digital",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeTFUaHJMRnJnWFQweEkxbnd3dVhaclZ5Y19NdjUzNjNUWFRMZUpVY0lFYmRjSU0wenItU28yTzNORDBwM2FHU1JHUFo4Smh2RHV6bGFrMzB2OFZvYnZ5eUpGWk1laEkwVjU5S1hlSjZzZ0JLM3EwUk1GVFFOdjZqZVdQOFFyV1Z0Tkgwa2FELUx6RlVZUHFVNmlrTmM4ZktibDQxcHNQQQ?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "Limpopo lightning strike kills six at South African football ground - DNE Africa",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "23 Dec 2026, 23:48 UTC",
-      "summary": "Limpopo lightning strike kills six at South African football ground DNE Africa",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "DNE Africa",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iVGdEd01iN0NpdmZ4MmVPWW5KTnhGb0tQWVRJWjRqSk5DaXZjREJiRFU3VnhmdlhDeTh0bWlrM1ZMY0FYY3dEOWxyUzEweFNOQWFmNDgzRFhjWDN0ekJ0VDBFNW95bGhQdmM4?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "Six killed in South Africa by lightning strike during football match - Al Jazeera",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "23 Dec 2026, 19:21 UTC",
-      "summary": "Six killed in South Africa by lightning strike during football match Al Jazeera",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTFlcEdsS1JsMW5RczcxMnNicVlocnNQYXZJV1ZaaHBHNjVWdHRjTlZveVYwQTkyUXYtX0J5Q0VFa3k5N0pEY2o0MUVPcFUwQy1Wd1IyTldnWllGZ2gtTnVBbS00M002YUNxZWNaMEdMaVBqSWlCY19IYi1ZOGo0NzlUb1dNeWhQZ0JWZXFtYTN2ZlNVT2hQbkZBc0FjREFKdXZUdW43ZFVQQ1NKNjV5WGZ2RdIBuAFBVV95cUxOR084Zk1RTnVITUFJQWtydTZNWWwyT2EzWHRWdFpEZTZmNWFiLWVHdjlBU0JybGZraGJSZjd0YlJ4LWx3VXJYNEROSmx2bUFKNy1NQjhwQW5QRkJEY0daVElVSVZyOHRydW9WeWtJT251elUwZFp4QXpHRG9qMVNTZnlzdjFPa01NMkdsaTBfVHo4WHdsSHBWbXZONGVhdFVDRXNYVEtEdU5OYXA0b2w3X3ZjRWI3QVB6?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "Six killed, 11 injured by lightning strike during soccer match in Limpopo village - IOL",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "23 Dec 2026, 18:12 UTC",
-      "summary": "Six killed, 11 injured by lightning strike during soccer match in Limpopo village IOL",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "IOL",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZDIwZ0VRSkpReWYtRFVJZGpTWnVEcDRWdGhVVVBDWGhmZ1JMNkZLLWpRTzdpeDJETURSZzlGalhKLThSOHhwaVIyRkVaQXVNVkxXR3NKeGFWTnFtcU5BdkNSa0V6UURpLU9wOTR2RE0wUFk3dmh4UzQ5R0RKSkZCUC1jcTdiY1VWajllREh0MEV3Q29GaE4yX2tYdTRJR1BoX19kYzJqUzJOa0dzb0psdkZVR1NpSTM2RXRQUWpTMTQwMjlib1Z6aUZKNzVkMjhPbVE?oc=5",
+      "source": "AFP Fact Check",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NTUxfX05QLUNqWTlCSmROMlhSTm0yWnRnaGw4RFNYdzlTdW9WdUZhZ2RvYXNJSGU2SkNtTWFyYXVza1RpSDVMREp3WFE4ZVNVc2s5eWRIekI?oc=5",
       "business_impact_score": 46
     }
   ],
   "news": [
+    {
+      "title": "Western Cape Wildfire Watch: Live updates on fires, evacuations and road closures - IOL",
+      "location": "Cape Town",
+      "city_id": "cape-town",
+      "category": "Road and transport disruption",
+      "relevance": "High",
+      "published": "25 Dec 2026, 09:04 UTC",
+      "event_date": "",
+      "summary": "High business impact (62/100). Assessed as serious disruptive incident, with localised (cape town) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "IOL",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa3g2TkVKRkhLN2lZSGJWOGczR3c2SWJERWRWcC1xamlRdlo3RWdJQVEwUUdlTUdFNXo1VjZZLXpjNzBIbXJKZjd6MThiTC05YUs4TDRnc1M4bmREUGJpR3hreEx1aEcyc2VNUVA0VlpTVXZpTVZySzFSc2tiS2FBb0ZIaHh1NEhVWnBRWm9zNF85SVR2MGtQdGpGTkhXUkhPaGwzWi0xMWs0eFZIdThyX2ljeWJ3OGRjTGk5SXYtVmJiUQ?oc=5",
+      "business_impact_score": 62
+    },
+    {
+      "title": "Lightning strike kills six during football match in Limpopo - EWN",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "24 Dec 2026, 03:38 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (48/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is operational relevance.",
+      "source": "EWN",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNjN2VTBSMTYtS3BDUTRsWXNSVUR0M2hqeXVsU090SHFQQkJ5eC1MeG93UXowYUZPZjlmZjVQQ19sRGdHWlF3a0RDYTZQYTV5S1Nsb0JWN0c4dnpoX3hFZlVSWjZPOHVDRGoyYmdyUk1JUWI1dnEzeXlJeE5fcVB2QnVyWHF4d25lalFLRWtqMnB1RXR1NWVz?oc=5",
+      "business_impact_score": 48
+    },
     {
       "title": "Six killed, 11 injured in Limpopo lightning strike - SABC News",
       "location": "National",
@@ -275,87 +275,45 @@
       "business_impact_score": 48
     },
     {
-      "title": "6 People Killed, 11 Injured by Lightning Strike During Soccer Game - People.com",
+      "title": "Lightning Strike Kills and Injures People at Soccer Tournament in South Africa - Bleacher Report",
       "location": "National",
       "city_id": null,
       "category": "Protests and civil unrest",
       "relevance": "Moderate",
-      "published": "24 Dec 2026, 10:58 UTC",
+      "published": "24 Dec 2026, 18:58 UTC",
       "event_date": "",
       "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "People.com",
+      "source": "Bleacher Report",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPU3lVbTZ1UElYRlBjOXlBX1dLTnhyMk8yN2E0ZFBnMTZhY3FOTmJmS3pyaUVZNVVOM2Q5RUpNS3A1c2VTY25hX2JxcWJyZkt6U2FROEg4SHQzZkw1WmtndjktMzRsRnVBeHV6RVhsbkJRSk5pSWlaV0ZCZGVmQkNIWE5JMEhyTk96VWptQkJHZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMi13akRGcEhGM1JPX3VqaEpQelhPdUlmWmhGSHF4ZWt1OTJjWlA0V2poYml5T0JTLTJQSFFNems1d3FVSEZBU2ppeU5jb3Jxd1hXZXFYSHkzdnNOQ09lcHBLaU9kWmEwWFVmckRTSWxzc2NYTXRuNE5KT3JGci1aeXE1ZXl1TFNkdFZFTlFoaVJlR0NNQlpxazNfRklRLU5YRGx3QUt1ZF9hNnBlQ0J2ME80UnYwUmJi?oc=5",
       "business_impact_score": 46
     },
     {
-      "title": "Lightning strike kills six during football match in South Africa - The Peninsula Qatar",
+      "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament - ESPN",
       "location": "National",
       "city_id": null,
       "category": "Protests and civil unrest",
       "relevance": "Moderate",
-      "published": "24 Dec 2026, 09:46 UTC",
+      "published": "24 Dec 2026, 15:13 UTC",
       "event_date": "",
       "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "The Peninsula Qatar",
+      "source": "ESPN",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2tnbWppdDczdFM1QkZTNXktMVJKWlZaRnZrOVY5VUgwN0JEUF9jcFFORktVS2M2a19qOVY4N3JJOVptaHgxOVBzUm9sdXpCQml1Y3RKVkcxUEhZWWFQdzFRS0tIUFo0cVFoeVlXNDNudDNVYjk1YUZ1VGxGYXVoblZqYzZiQlZ4Ri1NZXp5cWdmUWhtRmRHMnFJekRqeTNDOEdYbEt1X1R4akc1WlBReU13dw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1hDc1A5TG56U2dWRW9SeFRWQmtIcXdwaFczRHNPcDVPUXlzazBCYTdSMnhIdGxfVEgyc3kzcFVJUVA2RlZ3QjZISk83bGkxWXB3NWFNejBvMnk0WjFXTEtXSXh6bW12aU5MdkMzSk5jd0ZDRkZQc0hNalBULUtFTTZfbVBybVpTMERMbQ?oc=5",
       "business_impact_score": 46
     },
     {
-      "title": "Video shows cultural event in South Africa, not tribal protest in central India - Yahoo",
+      "title": "Video shows cultural event in South Africa, not tribal protest in central India - AFP Fact Check",
       "location": "National",
       "city_id": null,
       "category": "Protests and civil unrest",
       "relevance": "Moderate",
-      "published": "24 Dec 2026, 05:31 UTC",
+      "published": "24 Dec 2026, 05:32 UTC",
       "event_date": "",
       "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "Yahoo",
+      "source": "AFP Fact Check",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYWcxRVdlMFIteWNXMlpXZDhBaGtsb1VNRWVYenVUcDBoT09aU1RDZEVLdEhVZWpFLVdZem9IbXBnX3hRZzY0R2QzNkpxcWVCYU5UYS1zNDVTWHBrcnpfTFlrT0FTQ3hWbGZHb29PaWQ0QkRVZElLZ2tBcWlGLTZXSWp4NnF3Zw?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "Lightning strike kills six during football match in South Africa - Citizen Digital",
-      "location": "National",
-      "city_id": null,
-      "category": "Protests and civil unrest",
-      "relevance": "Moderate",
-      "published": "24 Dec 2026, 03:17 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "Citizen Digital",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeTFUaHJMRnJnWFQweEkxbnd3dVhaclZ5Y19NdjUzNjNUWFRMZUpVY0lFYmRjSU0wenItU28yTzNORDBwM2FHU1JHUFo4Smh2RHV6bGFrMzB2OFZvYnZ5eUpGWk1laEkwVjU5S1hlSjZzZ0JLM3EwUk1GVFFOdjZqZVdQOFFyV1Z0Tkgwa2FELUx6RlVZUHFVNmlrTmM4ZktibDQxcHNQQQ?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "Limpopo lightning strike kills six at South African football ground - DNE Africa",
-      "location": "National",
-      "city_id": null,
-      "category": "Protests and civil unrest",
-      "relevance": "Moderate",
-      "published": "23 Dec 2026, 23:48 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "DNE Africa",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1iVGdEd01iN0NpdmZ4MmVPWW5KTnhGb0tQWVRJWjRqSk5DaXZjREJiRFU3VnhmdlhDeTh0bWlrM1ZMY0FYY3dEOWxyUzEweFNOQWFmNDgzRFhjWDN0ekJ0VDBFNW95bGhQdmM4?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "Six killed in South Africa by lightning strike during football match - Al Jazeera",
-      "location": "National",
-      "city_id": null,
-      "category": "Protests and civil unrest",
-      "relevance": "Moderate",
-      "published": "23 Dec 2026, 19:21 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "Al Jazeera",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTFlcEdsS1JsMW5RczcxMnNicVlocnNQYXZJV1ZaaHBHNjVWdHRjTlZveVYwQTkyUXYtX0J5Q0VFa3k5N0pEY2o0MUVPcFUwQy1Wd1IyTldnWllGZ2gtTnVBbS00M002YUNxZWNaMEdMaVBqSWlCY19IYi1ZOGo0NzlUb1dNeWhQZ0JWZXFtYTN2ZlNVT2hQbkZBc0FjREFKdXZUdW43ZFVQQ1NKNjV5WGZ2RdIBuAFBVV95cUxOR084Zk1RTnVITUFJQWtydTZNWWwyT2EzWHRWdFpEZTZmNWFiLWVHdjlBU0JybGZraGJSZjd0YlJ4LWx3VXJYNEROSmx2bUFKNy1NQjhwQW5QRkJEY0daVElVSVZyOHRydW9WeWtJT251elUwZFp4QXpHRG9qMVNTZnlzdjFPa01NMkdsaTBfVHo4WHdsSHBWbXZONGVhdFVDRXNYVEtEdU5OYXA0b2w3X3ZjRWI3QVB6?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NTUxfX05QLUNqWTlCSmROMlhSTm0yWnRnaGw4RFNYdzlTdW9WdUZhZ2RvYXNJSGU2SkNtTWFyYXVza1RpSDVMREp3WFE4ZVNVc2s5eWRIekI?oc=5",
       "business_impact_score": 46
     },
     {
@@ -364,7 +322,7 @@
       "city_id": null,
       "category": "Protests and civil unrest",
       "relevance": "Moderate",
-      "published": "23 Dec 2026, 18:12 UTC",
+      "published": "23 Dec 2026, 18:16 UTC",
       "event_date": "",
       "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
       "source": "IOL",
@@ -373,51 +331,51 @@
       "business_impact_score": 46
     },
     {
-      "title": "Lightning strike kills 6 during football match in South Africa - Türkiye Today",
+      "title": "Republic of South Africa, 1996: NERSA Language Policy",
       "location": "National",
       "city_id": null,
-      "category": "Protests and civil unrest",
-      "relevance": "Moderate",
-      "published": "24 Dec 2026, 07:33 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (45/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is short-term; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "Türkiye Today",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU1JtTVBiNmVXbmNsVWJPb3FWNWNKYzhZRFlnOEo4elJYV1VlS09ibjl0cDVuajlNdngyMUUtcU1hSWczSGRSaVNfUFFhSFFJSFRITmR4TU0xVEJtN2tkSG9KSG5yWnFHSG9PNHZUMG9TdXZjYVhYT05Sd2dIUllkdE1Da2dKdmpVQ2ZTZHdsMU1xalRHOEVOb1NYNHU1SEp5R2FtSnpHT2c?oc=5",
-      "business_impact_score": 45
+      "category": "Politics and government",
+      "relevance": "Guarded",
+      "published": "24 Dec 2026, 10:19 UTC",
+      "event_date": "Thu, 24 Dec 2026 10:19:19 +0000",
+      "summary": "Guarded business impact (27/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
+      "source": "South African Government",
+      "confidence": "Confirmed",
+      "url": "https://www.gov.za/documents/notices/republic-south-africa-1996-nersa-language-policy-18-dec-2026",
+      "business_impact_score": 27
     },
     {
-      "title": "Motorists warned of increased N3 traffic as soccer fans head to Durban for Carling Cup final - IOL",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
-      "relevance": "Moderate",
-      "published": "23 Dec 2026, 08:00 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "IOL",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcjVUenFWSy14SF9DdHdTVk5UV3F4by1HRkE5WC1PY3REZ0dOODU0QzVwVDd1TTNySWxkeWtudGkzbGwyQl8yOVd3TmdoRFp2OEl1NlFkNDYwWGVZUUplUVRTLTVKenJyT01RZFV3eUlveFJfbEtFcWZYQ0ZlQ2RzNlJlWlVsSWpYY2RLbXI3VVZlQkMxanpOUWh3VUg5NGVoT2lsR0dOaFJsZ01faUEwYmlxOVpoazJwNnJoWk1vNHhjVFdRRzBaZmE2VmcwWDI0RDFlYVVJcw?oc=5",
-      "business_impact_score": 44
+      "title": "National Heritage Resources: Amendment of Gazette Notice No. 931, published in the Government Gazette 37101 on 2nd December 2013: The Aforesand Notice is Amended to adjust & Clarify the Boundaries of the Union Buildings Complex National Heritage site in",
+      "location": "National",
+      "city_id": null,
+      "category": "Politics and government",
+      "relevance": "Guarded",
+      "published": "24 Dec 2026, 10:06 UTC",
+      "event_date": "Thu, 24 Dec 2026 10:06:58 +0000",
+      "summary": "Guarded business impact (27/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
+      "source": "South African Government",
+      "confidence": "Confirmed",
+      "url": "https://www.gov.za/documents/notices/national-heritage-resources-amendment-gazette-notice-no-931-published-government",
+      "business_impact_score": 27
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-24",
+    "date": "2026-12-25",
     "afrikaans": {
-      "word": "Saamstem",
-      "english": "Agree",
-      "pronunciation": "SAHM-stem",
-      "example": "Ek stem saam.",
-      "example_english": "I agree.",
-      "use_note": "Useful in meetings and negotiations when expressing agreement clearly and politely."
+      "word": "Voorstel",
+      "english": "Suggestion / Proposal",
+      "pronunciation": "FOOR-stel",
+      "example": "Wat stel jy voor?",
+      "example_english": "What do you suggest?",
+      "use_note": "Useful for inviting another person's recommendation during a discussion or negotiation."
     },
     "isixhosa": {
-      "word": "Uxolo",
-      "english": "Excuse me / Sorry",
-      "pronunciation": "oo-KHOH-loh",
-      "example": "Uxolo.",
-      "example_english": "Excuse me / Sorry.",
-      "use_note": "Useful for politely getting attention or apologising in everyday interaction."
+      "word": "Molo",
+      "english": "Hello (one person)",
+      "pronunciation": "MOH-loh",
+      "example": "Molo.",
+      "example_english": "Hello.",
+      "use_note": "Use when greeting one person; a simple local greeting can be a respectful way to begin an interaction."
     },
     "rotation": "daily",
     "source_type": "curated"
