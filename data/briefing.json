@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-26T13:15:31.970708+00:00",
-    "generated_display": "26 Dec 2026, 13:15",
+    "generated_at": "2026-12-27T13:27:32.192833+00:00",
+    "generated_display": "27 Dec 2026, 13:27",
     "timezone": "Europe/London",
-    "raw_item_count": 604,
-    "normalised_item_count": 61,
-    "final_item_count": 60,
+    "raw_item_count": 605,
+    "normalised_item_count": 56,
+    "final_item_count": 55,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -19,7 +19,7 @@
       },
       "National and city news": {
         "status": "success",
-        "item_count": 578
+        "item_count": 579
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -47,7 +47,7 @@
       },
       {
         "name": "Transport",
-        "score": 44
+        "score": 43
       },
       {
         "name": "Business environment",
@@ -57,7 +57,7 @@
   },
   "timeline": [
     {
-      "date": "26 Dec",
+      "date": "27 Dec",
       "score": 66,
       "explanation": "High national business risk (66/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
     }
@@ -79,9 +79,9 @@
       "latitude": -33.9249,
       "longitude": 18.4241,
       "default_zoom": 11,
-      "score": 25,
-      "level": "Low",
-      "summary": "Current city risk is being driven by unclassified news."
+      "score": 36,
+      "level": "Guarded",
+      "summary": "No strong city-specific incidents were identified in the current collection period."
     },
     {
       "id": "pretoria-tshwane",
@@ -89,9 +89,9 @@
       "latitude": -25.7479,
       "longitude": 28.2293,
       "default_zoom": 11,
-      "score": 30,
+      "score": 31,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
+      "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
     {
       "id": "durban-ethekwini",
@@ -99,8 +99,8 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 33,
-      "level": "Guarded",
+      "score": 29,
+      "level": "Low",
       "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
     {
@@ -140,7 +140,7 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "16 Dec 2026, 11:10 UTC",
-    "last_checked": "2026-12-26T13:15:31.970708+00:00",
+    "last_checked": "2026-12-27T13:27:32.192833+00:00",
     "summary": "Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel see advice on volunteering and adventure travel abroad Travel insurance If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
@@ -152,7 +152,7 @@
       "type": "Road closure",
       "severity": "Low",
       "status": "Active",
-      "time_window": "25 Dec 2026, 05:30 UTC",
+      "time_window": "27 Dec 2026, 03:14 UTC",
       "summary": "Durban road closures announced for Pirates vs Chiefs final and Sharks match IOL",
       "action": "Check the route before departure and allow additional journey time.",
       "confidence": "Reported",
@@ -163,51 +163,37 @@
   ],
   "news": [
     {
-      "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament - ESPN",
+      "title": "Durban port steps up recovery drive with new equipment to tackle cargo delays - sundayindependent.co.za",
       "location": "National",
       "city_id": null,
-      "category": "Protests and civil unrest",
-      "relevance": "Moderate",
-      "published": "24 Dec 2026, 15:13 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
-      "source": "ESPN",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOV1hDc1A5TG56U2dWRW9SeFRWQmtIcXdwaFczRHNPcDVPUXlzazBCYTdSMnhIdGxfVEgyc3kzcFVJUVA2RlZ3QjZISk83bGkxWXB3NWFNejBvMnk0WjFXTEtXSXh6bW12aU5MdkMzSk5jd0ZDRkZQc0hNalBULUtFTTZfbVBybVpTMERMbQ?oc=5",
-      "business_impact_score": 46
-    },
-    {
-      "title": "Motorists warned of increased N3 traffic as soccer fans head to Durban for Carling Cup final - IOL",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "26 Dec 2026, 04:27 UTC",
+      "published": "26 Dec 2026, 14:46 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "IOL",
+      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "sundayindependent.co.za",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcjVUenFWSy14SF9DdHdTVk5UV3F4by1HRkE5WC1PY3REZ0dOODU0QzVwVDd1TTNySWxkeWtudGkzbGwyQl8yOVd3TmdoRFp2OEl1NlFkNDYwWGVZUUplUVRTLTVKenJyT01RZFV3eUlveFJfbEtFcWZYQ0ZlQ2RzNlJlWlVsSWpYY2RLbXI3VVZlQkMxanpOUWh3VUg5NGVoT2lsR0dOaFJsZ01faUEwYmlxOVpoazJwNnJoWk1vNHhjVFdRRzBaZmE2VmcwWDI0RDFlYVVJcw?oc=5",
-      "business_impact_score": 44
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdWl4YUpkTDEzZ01rRTUzMDEyVmxicW96MmJOS09EcU40d0dfb2J2YndhSmNoRWlrMkQzNFdCTThQUkdtcGltV09GU3l5a1lZdWNGVlpIVWZjQ0h0bVp4YmpaN3RVZHNlc2tKaVM4b1ZuMGZjRVd1TGNNYmRyV2tuWVBFdmNwM05XcE5haGlVaHZ4el9fTEdkM3NlY0NHNWxYOVVJdlI1OEpqdndRNUxfQnp4WFpodHhPUkZIeU9OU3BhUTVwaWptcFBib01LbmdJc0IwbA?oc=5",
+      "business_impact_score": 42
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-26",
+    "date": "2026-12-27",
     "afrikaans": {
-      "word": "Verslag",
-      "english": "Report",
-      "pronunciation": "fur-SLAKH",
-      "example": "Ek het die verslag nodig.",
-      "example_english": "I need the report.",
-      "use_note": "Common workplace vocabulary for written reporting and business information."
+      "word": "Aanbieding",
+      "english": "Presentation",
+      "pronunciation": "AHN-bee-ding",
+      "example": "Dankie vir die aanbieding.",
+      "example_english": "Thank you for the presentation.",
+      "use_note": "Useful around briefings, pitches and formal business presentations."
     },
     "isixhosa": {
-      "word": "Ewe",
-      "english": "Yes",
-      "pronunciation": "EH-weh",
-      "example": "Ewe.",
-      "example_english": "Yes.",
-      "use_note": "A basic affirmative response useful in everyday interaction."
+      "word": "Ndiyabulela",
+      "english": "I thank you",
+      "pronunciation": "n-dee-yah-boo-LEH-lah",
+      "example": "Ndiyabulela.",
+      "example_english": "I thank you.",
+      "use_note": "A fuller expression of gratitude that can add warmth to a courteous interaction."
     },
     "rotation": "daily",
     "source_type": "curated"
