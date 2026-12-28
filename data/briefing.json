@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-27T13:27:32.192833+00:00",
-    "generated_display": "27 Dec 2026, 13:27",
+    "generated_at": "2026-12-28T16:49:38.818156+00:00",
+    "generated_display": "28 Dec 2026, 16:49",
     "timezone": "Europe/London",
-    "raw_item_count": 605,
-    "normalised_item_count": 56,
-    "final_item_count": 55,
+    "raw_item_count": 602,
+    "normalised_item_count": 62,
+    "final_item_count": 62,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -19,7 +19,7 @@
       },
       "National and city news": {
         "status": "success",
-        "item_count": 579
+        "item_count": 576
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -28,26 +28,26 @@
     }
   },
   "national": {
-    "score": 66,
+    "score": 72,
     "level": "High",
     "seven_day_change": 0,
-    "summary": "High national business risk (66/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
+    "summary": "High national business risk (72/100). The main current drivers are Road and transport disruption, Security and crime.",
     "components": [
       {
         "name": "Security",
-        "score": 30
+        "score": 28
       },
       {
         "name": "Civil unrest",
-        "score": 47
+        "score": 46
       },
       {
         "name": "Infrastructure",
-        "score": 24
+        "score": 29
       },
       {
         "name": "Transport",
-        "score": 43
+        "score": 54
       },
       {
         "name": "Business environment",
@@ -57,9 +57,9 @@
   },
   "timeline": [
     {
-      "date": "27 Dec",
-      "score": 66,
-      "explanation": "High national business risk (66/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
+      "date": "28 Dec",
+      "score": 72,
+      "explanation": "High national business risk (72/100). The main current drivers are Road and transport disruption, Security and crime."
     }
   ],
   "cities": [
@@ -79,9 +79,9 @@
       "latitude": -33.9249,
       "longitude": 18.4241,
       "default_zoom": 11,
-      "score": 36,
+      "score": 38,
       "level": "Guarded",
-      "summary": "No strong city-specific incidents were identified in the current collection period."
+      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
     {
       "id": "pretoria-tshwane",
@@ -89,9 +89,9 @@
       "latitude": -25.7479,
       "longitude": 28.2293,
       "default_zoom": 11,
-      "score": 31,
-      "level": "Guarded",
-      "summary": "Current city risk is being driven by road and transport disruption, security and crime."
+      "score": 25,
+      "level": "Low",
+      "summary": "Current city risk is being driven by infrastructure, unclassified news."
     },
     {
       "id": "durban-ethekwini",
@@ -99,8 +99,8 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 29,
-      "level": "Low",
+      "score": 40,
+      "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, security and crime."
     },
     {
@@ -109,9 +109,9 @@
       "latitude": -33.9608,
       "longitude": 25.6022,
       "default_zoom": 11,
-      "score": 36,
-      "level": "Guarded",
-      "summary": "No strong city-specific incidents were identified in the current collection period."
+      "score": 25,
+      "level": "Low",
+      "summary": "Current city risk is being driven by unclassified news."
     },
     {
       "id": "bloemfontein",
@@ -119,9 +119,9 @@
       "latitude": -29.0852,
       "longitude": 26.1596,
       "default_zoom": 11,
-      "score": 25,
-      "level": "Low",
-      "summary": "Current city risk is being driven by unclassified news."
+      "score": 40,
+      "level": "Guarded",
+      "summary": "No strong city-specific incidents were identified in the current collection period."
     },
     {
       "id": "east-london",
@@ -129,7 +129,7 @@
       "latitude": -33.0153,
       "longitude": 27.9116,
       "default_zoom": 11,
-      "score": 36,
+      "score": 40,
       "level": "Guarded",
       "summary": "No strong city-specific incidents were identified in the current collection period."
     }
@@ -140,12 +140,54 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "16 Dec 2026, 11:10 UTC",
-    "last_checked": "2026-12-27T13:27:32.192833+00:00",
+    "last_checked": "2026-12-28T16:49:38.818156+00:00",
     "summary": "Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel see advice on volunteering and adventure travel abroad Travel insurance If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
   },
   "incidents": [
+    {
+      "title": "Duma Commends Emergency Responders Following N2 Tanker Explosion and Road Closure - Free State Central News",
+      "location": "Durban / eThekwini",
+      "type": "Road closure",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "28 Dec 2026, 07:53 UTC",
+      "summary": "Duma Commends Emergency Responders Following N2 Tanker Explosion and Road Closure Free State Central News",
+      "action": "Check the route before departure and allow additional journey time.",
+      "confidence": "Reported",
+      "source": "Free State Central News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjVDWVVQaXViRWZhODNIWk1yMnhhMW9oT2dZOVd0dkZOeUl2ZnVlVWVfOVpBQmJxOHd2SFhqcFc2MFlJeHlvdjI3ZVR5STFfclpnaVpGcnc5UXVWOU1nVUdzMVVJTDRrbnJZTm5xTmdzemNlYTNLOVdpMF9SRXNyTktqN0JHWWF2QWdoZVlOVXJHTTFJSW5IY3RpVEFCZExOcU9RQlNaTzJCWUJG?oc=5",
+      "business_impact_score": 62
+    },
+    {
+      "title": "Tweede Nuwe Jaar 2027: What you need to know about the parade routes and road closures - Time Out Worldwide",
+      "location": "Cape Town",
+      "type": "Road closure",
+      "severity": "Low",
+      "status": "Active",
+      "time_window": "28 Dec 2026, 03:06 UTC",
+      "summary": "Tweede Nuwe Jaar 2027: What you need to know about the parade routes and road closures Time Out Worldwide",
+      "action": "Check the route before departure and allow additional journey time.",
+      "confidence": "Reported",
+      "source": "Time Out Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPbXVEOHlfVnQxamZlcmc4aUVxNEw4NEVTMXQzT3VkQlZHZ28tUEZlZGJBZ3VjYjJmMlhLVEMyMHRGZjBrQ09hcjdCU2NtODB0c2Q3SHZZbi1yckltV2F4THNhRlh4MW9TMTBqc1VkTThwajhMa2ZKMGJaOEk1ZUxIU0xzRkZuZUtmYi1wSW9xbVQzVFRrdU5uemdmZTIwZFRIaEFrZFBEekI2QmVacy1zMS1MLUYyMXhUZlNqUlFEellNV1dTSXd5QVhhdw?oc=5",
+      "business_impact_score": 32
+    },
+    {
+      "title": "Tanker explodes on South Africa's N2 highway, forcing major road closure near Durban - Gulf News",
+      "location": "Durban / eThekwini",
+      "type": "Road closure",
+      "severity": "Low",
+      "status": "Active",
+      "time_window": "27 Dec 2026, 23:52 UTC",
+      "summary": "Tanker explodes on South Africa's N2 highway, forcing major road closure near Durban Gulf News",
+      "action": "Check the route before departure and allow additional journey time.",
+      "confidence": "Reported",
+      "source": "Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSDFZOEVpNGlQMWQwVHg1NzVHc2lybTFlVWp6bDQ0YURZMmFiWjd4aTI3bXI0ajJEOVlwbVZ0bzZRWHFLdGp1eWZLTzlFcncwOGtZQ2RPWEFkT1Jpc2loZzAzeGN3eHZmd2k2TkNuZFp1QW51c2lvaW5FZHRCbTcxTkVWN1NianJuaXU4V0pSd3hiUHNYbFM3ek1rNFUzd0ZuTUxqa2Z6VFJ6aXJheXM4YVFfWTdqU0VSSUhiWjd4aGo2RVJ4enR30gHaAUFVX3lxTFBQcExMNnBreXJUTGlRYzFZa1NxLTRKYmlFVjliWWQwT0tnRFVlNXUzSUJTOGlDTWZWMmhQS2xQcWRjQklLa1FyYXJLeW03WUViczlmOGI5ZzN6ZDJaQk9nQ2I2WDh2NmhZMmh3X1BUSFo5U2ZGaXhtQ01kRy1qWE5qUXZkTlFiYUJ6cm5mNVpTZFB6QkduMmJUTFMySUstemswVGhhT3hSeE5mX29IRl9lT2stRXFfNGVyaGVFdkphTVFXZ3NGTThiVHV0VzU5VWFheUJ6cE5Ld1hR?oc=5",
+      "business_impact_score": 32
+    },
     {
       "title": "Durban road closures announced for Pirates vs Chiefs final and Sharks match - IOL",
       "location": "Durban / eThekwini",
@@ -159,41 +201,223 @@
       "source": "IOL",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNOVAzbFlrWG11aXg4Ty1LUlA3aTQwQ3ZKYUpyZGEtRG9GbzlMVE5kVUZid0l6Nzgxc0p6WXFVLTZtQ2pMMFhJdWVmd29SWmhGVEtIQXRHOEV6d09QaGZ1NFQ3ME9BS24zZWRwY3BqT2c4LTNzaGZtR0JZdC1nRFVwTXA5WDNHSkQ0QTY1bnRMYXlMWXFCYWowV3JHMnhjNlJWVVBKeEYyWlByTWotTEE3OElaN2tCaUVzbngzTQ?oc=5",
       "business_impact_score": 32
+    },
+    {
+      "title": "Russia, China, South Africa Condemn US Strike On Cuba - Arise News",
+      "location": "National",
+      "type": "Demonstration",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "28 Dec 2026, 14:05 UTC",
+      "summary": "Russia, China, South Africa Condemn US Strike On Cuba Arise News",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
+      "confidence": "Reported",
+      "source": "Arise News",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zT2EwVW91UFg0c0N6S3FCV1Bubk9wMGF6VG8yVmR1QmlKeDg0MmRSTGJvNWhRSk15b1haNDBtNHF5NDhlX3Z1U0tQZmkyV3NWUWFnNTVNb1Zzc1F3d3JwWDBydHZWRTBEcVY1alN3dUZtcldzRlg2RTBRdjZkdw?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "South Africa condemns US precision strike on Havana naval shipyard as ‘crime of aggression’ - IOL",
+      "location": "National",
+      "type": "Demonstration",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "28 Dec 2026, 12:00 UTC",
+      "summary": "South Africa condemns US precision strike on Havana naval shipyard as ‘crime of aggression’ IOL",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
+      "confidence": "Reported",
+      "source": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc2FoeG83VGVmOW5UTnpCZEJQd3AyeFNMVENFaEZwV1hxbDJTWEp2VTBSeW45UkktZ2s1ampTWkVCemtUMlVpQWNZY0JEN2p6cjM1bUw0eTNEckoxZnl4YkdiTUZSVjJnOTZScW1Tc3pPSlNCdmdoUExOcmpxOVJUTnc3eUs5clU4U200NzVRNmplYUZ3eWZZdUY3Q3pwTXVlMVhBZkF2eWVNTnAwakZhaHpTalVtZjVCMUdIOHpoR043ZzdTZ3JiREZmNmFzaXM?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "South Africa calls for UN action over US strike on Cuba - IOL",
+      "location": "National",
+      "type": "Demonstration",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "28 Dec 2026, 10:55 UTC",
+      "summary": "South Africa calls for UN action over US strike on Cuba IOL",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
+      "confidence": "Reported",
+      "source": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUFOaFNrZHlva2VQbk1ORDU0VEp0aUF1aEZpMnNvYnAwdF9oZWJlZkl5MWEycDZxUExNMkhyQlZZSF9ZQjh0VFpQcEJmVHY1RWFIclNJYkk0UWhCVXlnTTRmeHUwelFwSkxaTjFEblAyeXd1Q3BIOVRVWnMxTk5CRkVDajUwdDM2SWJlWVYxVUIwUWd3?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "'Unprovoked act of aggression': Russia, South Africa & Brazil condemn US strike on Cuba; how world reacte - The Times of India",
+      "location": "National",
+      "type": "Demonstration",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "28 Dec 2026, 10:37 UTC",
+      "summary": "'Unprovoked act of aggression': Russia, South Africa & Brazil condemn US strike on Cuba; how world reacte The Times of India",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
+      "confidence": "Reported",
+      "source": "The Times of India",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQOEU4R1pXdDJ3eDZyaW9EMnVrb3hKQXpGdjBROUdwNDhqcDYyNTdaZnZvSW55ZmJxM2R4OUpsVjNLQU80aHo0dGxRMEN0TEtNMEVtVWtvTnN5R0szV2JuZEZWM3h4cW5pRzUwTTBNOXFLSDNCOVNqVTh2cXl0ZTU2RnZUblI1NGRld2trV2cwa21DVE5fUVhyblhtNjFnc0VOeGp5Y1NaZm9fbXlDSTZlVEtyT2ppMG51WWJVdVczS0lNQVZNZGZNQXZEUkpTREFxdGk1Nm9sdUVpYjl0R19ZWFU0R3NVbEQxYUlUMnpyclRmOFBnbXVvUFM3a0F5elV5VVA0aXpHU3FrVldOdnE0Q0h0Z9IBmAJBVV95cUxNSVpFdU1vamNMTjdjbXh4QlVZUTB1ZEZhSVFudVJHcU1UYW5xMVNxRGZFclJVYzNuUHMwd2ltSnQtVVgtWmdaYzA5VmZyOUpVZW1QN0F0dS1qeXZsQVlaMEN3QTJFZmtQb292aUpHX2tWd3d6M3hYOVZkTDNCX1ZDUkFTcmVqaGRSLUl4UVY3NkxHRi1KNjI2eGVoVVdienZUajhNcmlZZXNMMEFKT0l5T1FUOTZNTmFYcWVobTJuZHFCSG1BMEtKUDh0TkNUeEowQ0VnWjNJNm0xWmtJM0l4YjJvaEduS2w0aDEwaE9iUDIwbWVwZXRNRnpidm80T1BUUV9FSWlNWWh5Q3lkNm1RcXpTOFFKVEVz?oc=5",
+      "business_impact_score": 46
     }
   ],
   "news": [
     {
-      "title": "Durban port steps up recovery drive with new equipment to tackle cargo delays - sundayindependent.co.za",
+      "title": "Duma Commends Emergency Responders Following N2 Tanker Explosion and Road Closure - Free State Central News",
+      "location": "Durban / eThekwini",
+      "city_id": "durban-ethekwini",
+      "category": "Road and transport disruption",
+      "relevance": "High",
+      "published": "28 Dec 2026, 07:53 UTC",
+      "event_date": "",
+      "summary": "High business impact (62/100). Assessed as serious disruptive incident, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "Free State Central News",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjVDWVVQaXViRWZhODNIWk1yMnhhMW9oT2dZOVd0dkZOeUl2ZnVlVWVfOVpBQmJxOHd2SFhqcFc2MFlJeHlvdjI3ZVR5STFfclpnaVpGcnc5UXVWOU1nVUdzMVVJTDRrbnJZTm5xTmdzemNlYTNLOVdpMF9SRXNyTktqN0JHWWF2QWdoZVlOVXJHTTFJSW5IY3RpVEFCZExOcU9RQlNaTzJCWUJG?oc=5",
+      "business_impact_score": 62
+    },
+    {
+      "title": "Transnet cyber attack shuts down five container terminals as ports crisis deepens - IOL",
       "location": "National",
       "city_id": null,
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "26 Dec 2026, 14:46 UTC",
+      "published": "28 Dec 2026, 04:48 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
-      "source": "sundayindependent.co.za",
+      "summary": "Moderate business impact (56/100). Assessed as material incident, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "IOL",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdWl4YUpkTDEzZ01rRTUzMDEyVmxicW96MmJOS09EcU40d0dfb2J2YndhSmNoRWlrMkQzNFdCTThQUkdtcGltV09GU3l5a1lZdWNGVlpIVWZjQ0h0bVp4YmpaN3RVZHNlc2tKaVM4b1ZuMGZjRVd1TGNNYmRyV2tuWVBFdmNwM05XcE5haGlVaHZ4el9fTEdkM3NlY0NHNWxYOVVJdlI1OEpqdndRNUxfQnp4WFpodHhPUkZIeU9OU3BhUTVwaWptcFBib01LbmdJc0IwbA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOGxXQVQ2eHFUVktZek0xUjkweHhNd2F1Z0lWaUI1bzRBS2pjSHlXLS1vVlZBeFJuZ0pzN243OVUzcE1xVWh4OXVmOVE3VFNQaU1Xd2FNMXYwZ281OEZTVjFrY0tSMUVLUVNFWXZqSjVMSnNYakkzOUVsd1FnNlc4am9FZnMtUU9jd3dEXzN1aERSRFdYSUVvT21wanJBZ2swaUg1anhWb1F4djdpYlpzbTVBdUF6cHowMHFYaVJHWUM0Z284aU5fWg?oc=5",
+      "business_impact_score": 56
+    },
+    {
+      "title": "Russia, China, South Africa Condemn US Strike On Cuba - Arise News",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "28 Dec 2026, 14:05 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "Arise News",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE8zT2EwVW91UFg0c0N6S3FCV1Bubk9wMGF6VG8yVmR1QmlKeDg0MmRSTGJvNWhRSk15b1haNDBtNHF5NDhlX3Z1U0tQZmkyV3NWUWFnNTVNb1Zzc1F3d3JwWDBydHZWRTBEcVY1alN3dUZtcldzRlg2RTBRdjZkdw?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "South Africa condemns US precision strike on Havana naval shipyard as ‘crime of aggression’ - IOL",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "28 Dec 2026, 12:00 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "IOL",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPc2FoeG83VGVmOW5UTnpCZEJQd3AyeFNMVENFaEZwV1hxbDJTWEp2VTBSeW45UkktZ2s1ampTWkVCemtUMlVpQWNZY0JEN2p6cjM1bUw0eTNEckoxZnl4YkdiTUZSVjJnOTZScW1Tc3pPSlNCdmdoUExOcmpxOVJUTnc3eUs5clU4U200NzVRNmplYUZ3eWZZdUY3Q3pwTXVlMVhBZkF2eWVNTnAwakZhaHpTalVtZjVCMUdIOHpoR043ZzdTZ3JiREZmNmFzaXM?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "South Africa calls for UN action over US strike on Cuba - IOL",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "28 Dec 2026, 10:55 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "IOL",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUFOaFNrZHlva2VQbk1ORDU0VEp0aUF1aEZpMnNvYnAwdF9oZWJlZkl5MWEycDZxUExNMkhyQlZZSF9ZQjh0VFpQcEJmVHY1RWFIclNJYkk0UWhCVXlnTTRmeHUwelFwSkxaTjFEblAyeXd1Q3BIOVRVWnMxTk5CRkVDajUwdDM2SWJlWVYxVUIwUWd3?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "'Unprovoked act of aggression': Russia, South Africa & Brazil condemn US strike on Cuba; how world reacte - The Times of India",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "28 Dec 2026, 10:37 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "The Times of India",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQOEU4R1pXdDJ3eDZyaW9EMnVrb3hKQXpGdjBROUdwNDhqcDYyNTdaZnZvSW55ZmJxM2R4OUpsVjNLQU80aHo0dGxRMEN0TEtNMEVtVWtvTnN5R0szV2JuZEZWM3h4cW5pRzUwTTBNOXFLSDNCOVNqVTh2cXl0ZTU2RnZUblI1NGRld2trV2cwa21DVE5fUVhyblhtNjFnc0VOeGp5Y1NaZm9fbXlDSTZlVEtyT2ppMG51WWJVdVczS0lNQVZNZGZNQXZEUkpTREFxdGk1Nm9sdUVpYjl0R19ZWFU0R3NVbEQxYUlUMnpyclRmOFBnbXVvUFM3a0F5elV5VVA0aXpHU3FrVldOdnE0Q0h0Z9IBmAJBVV95cUxNSVpFdU1vamNMTjdjbXh4QlVZUTB1ZEZhSVFudVJHcU1UYW5xMVNxRGZFclJVYzNuUHMwd2ltSnQtVVgtWmdaYzA5VmZyOUpVZW1QN0F0dS1qeXZsQVlaMEN3QTJFZmtQb292aUpHX2tWd3d6M3hYOVZkTDNCX1ZDUkFTcmVqaGRSLUl4UVY3NkxHRi1KNjI2eGVoVVdienZUajhNcmlZZXNMMEFKT0l5T1FUOTZNTmFYcWVobTJuZHFCSG1BMEtKUDh0TkNUeEowQ0VnWjNJNm0xWmtJM0l4YjJvaEduS2w0aDEwaE9iUDIwbWVwZXRNRnpidm80T1BUUV9FSWlNWWh5Q3lkNm1RcXpTOFFKVEVz?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "South Africa condemns US military strikes against Cuba - South African Government News Agency",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "28 Dec 2026, 10:51 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (45/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance.",
+      "source": "South African Government News Agency",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPYUQ4NXo1Q1RtYkRxaUFvcGZwb2wxVWZad051NWJzM2dvNDQzQ0RsdUwzM0VJdlQ3U2QyM05zZ2VxTVI1YjFSV3ZQekpfZ3YtOEVCWHRYWTBlRGRmVW9MRW9YTFpna2ZQNl9XQnlKdWtFVDZFOGlwWWhFdjhxRkdQT0F3UDV6RW85d1N1SE00R2o5V3lFMkxuZQ?oc=5",
+      "business_impact_score": 45
+    },
+    {
+      "title": "Cape Town suburbs emerge as alleged hubs for gang-linked sex trafficking - IOL",
+      "location": "Cape Town",
+      "city_id": "cape-town",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "27 Dec 2026, 08:00 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (cape town) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "IOL",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQclZjZ2tDTWtfZFE1M2dmZ05GZnYzWXlIRVdJSmlpMV9teGNvU09mMnhMUm1qRk5helNDeUxxYUpQVzh4TkJLXzBHWnlSQ2FXbDdzUFBOTDlzUWJ6a3NuSGtVTE5SN1pNMXVCOGNiMlp5c2JySFNqeG11Z2U4QnRhYkVEbUh4cmJJazJIQVp4dlR2b3ptdFpOSElyWHlhVDhiME5nNDlad1VpU2FzdVo0MTlDaWc1MkJybVNUM3VIeUZKQQ?oc=5",
+      "business_impact_score": 44
+    },
+    {
+      "title": "Watch – After years of load shedding, Eskom has spare power for data centres - Daily Maverick",
+      "location": "National",
+      "city_id": null,
+      "category": "Infrastructure",
+      "relevance": "Moderate",
+      "published": "28 Dec 2026, 10:13 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is operational relevance.",
+      "source": "Daily Maverick",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQU04M0pZOHp5ZWYzTlJxVTdCbjBvaW5mdHI2dHVlTXVweXJkNC1GeFpOaTBvS2xkcUJ1Zk54M2pZN1lYWFk3NkhxWXIwUWtUc1hwd3pxUGctS19PTi1WVTd2NDA5NmdGaG4teGU2Tk1wR0lDWUdENGlWXzBHZm5qM29sdXJMRGZMVDAtRlg0dENrZ3dFOTFYVDBQa2RldUQ3Y2NreGNrb2F1RDJlUnE0Sjg4U210WFU2WGVHVzlLMFQ?oc=5",
       "business_impact_score": 42
+    },
+    {
+      "title": "South Africa condemns US strikes on Cuba, calls for urgent UN action - thenational.co.za",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "28 Dec 2026, 12:08 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (41/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is indirect traveller relevance.",
+      "source": "thenational.co.za",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObkNIZmlYTDBWUGY1cGxHeVV1SXo1ZTJTZ1NTWURYaldPSVR5d3hvRFdKekpsUWptTzV2WGdnQThVSDRUX2pXbUxIZXZ6N0N4SDJ1Zm9LekJLVTNPNHhHQ1Q1Rmd1Yk5mbmhIM0MtM0h4REFsZVVVZUNRRFhpU3MweVo3VWphVUhVd3FwQVVBRzFTVGZRanJ1TWVoazU5MmhOdm1UT0hYZVRSVEp1WHhV?oc=5",
+      "business_impact_score": 41
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "afrikaans": {
-      "word": "Aanbieding",
-      "english": "Presentation",
-      "pronunciation": "AHN-bee-ding",
-      "example": "Dankie vir die aanbieding.",
-      "example_english": "Thank you for the presentation.",
-      "use_note": "Useful around briefings, pitches and formal business presentations."
+      "word": "Adviseur",
+      "english": "Adviser",
+      "pronunciation": "at-fuh-SUR",
+      "example": "Sy is ons adviseur.",
+      "example_english": "She is our adviser.",
+      "use_note": "Useful when describing professional roles in consulting or business discussions."
     },
     "isixhosa": {
-      "word": "Ndiyabulela",
-      "english": "I thank you",
-      "pronunciation": "n-dee-yah-boo-LEH-lah",
-      "example": "Ndiyabulela.",
-      "example_english": "I thank you.",
-      "use_note": "A fuller expression of gratitude that can add warmth to a courteous interaction."
+      "word": "Ndiphilile",
+      "english": "I am well",
+      "pronunciation": "n-dee-pee-LEE-leh",
+      "example": "Ndiphilile, enkosi.",
+      "example_english": "I am well, thank you.",
+      "use_note": "A useful response when someone asks how you are."
     },
     "rotation": "daily",
     "source_type": "curated"
