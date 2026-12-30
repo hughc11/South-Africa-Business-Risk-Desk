@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-29T15:11:46.059529+00:00",
-    "generated_display": "29 Dec 2026, 15:11",
+    "generated_at": "2026-12-30T14:27:11.186789+00:00",
+    "generated_display": "30 Dec 2026, 14:27",
     "timezone": "Europe/London",
-    "raw_item_count": 26,
-    "normalised_item_count": 26,
-    "final_item_count": 26,
+    "raw_item_count": 569,
+    "normalised_item_count": 72,
+    "final_item_count": 71,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -19,7 +19,7 @@
       },
       "National and city news": {
         "status": "success",
-        "item_count": 0
+        "item_count": 543
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -28,26 +28,26 @@
     }
   },
   "national": {
-    "score": 52,
-    "level": "Moderate",
+    "score": 66,
+    "level": "High",
     "seven_day_change": 0,
-    "summary": "Moderate national business risk (52/100). The main current drivers are Road and transport disruption, Security and crime.",
+    "summary": "High national business risk (66/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
     "components": [
       {
         "name": "Security",
-        "score": 0
+        "score": 29
       },
       {
         "name": "Civil unrest",
-        "score": 0
+        "score": 46
       },
       {
         "name": "Infrastructure",
-        "score": 24
+        "score": 29
       },
       {
         "name": "Transport",
-        "score": 44
+        "score": 45
       },
       {
         "name": "Business environment",
@@ -57,9 +57,9 @@
   },
   "timeline": [
     {
-      "date": "29 Dec",
-      "score": 52,
-      "explanation": "Moderate national business risk (52/100). The main current drivers are Road and transport disruption, Security and crime."
+      "date": "30 Dec",
+      "score": 66,
+      "explanation": "High national business risk (66/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
     }
   ],
   "cities": [
@@ -69,9 +69,9 @@
       "latitude": -26.2041,
       "longitude": 28.0473,
       "default_zoom": 11,
-      "score": 29,
+      "score": 25,
       "level": "Low",
-      "summary": "No strong city-specific incidents were identified in the current collection period."
+      "summary": "Current city risk is being driven by infrastructure, economy and business."
     },
     {
       "id": "cape-town",
@@ -79,9 +79,9 @@
       "latitude": -33.9249,
       "longitude": 18.4241,
       "default_zoom": 11,
-      "score": 29,
-      "level": "Low",
-      "summary": "No strong city-specific incidents were identified in the current collection period."
+      "score": 35,
+      "level": "Guarded",
+      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
     {
       "id": "pretoria-tshwane",
@@ -89,9 +89,9 @@
       "latitude": -25.7479,
       "longitude": 28.2293,
       "default_zoom": 11,
-      "score": 29,
-      "level": "Low",
-      "summary": "No strong city-specific incidents were identified in the current collection period."
+      "score": 37,
+      "level": "Guarded",
+      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
     {
       "id": "durban-ethekwini",
@@ -99,9 +99,9 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 29,
-      "level": "Low",
-      "summary": "No strong city-specific incidents were identified in the current collection period."
+      "score": 36,
+      "level": "Guarded",
+      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
     {
       "id": "gqeberha",
@@ -111,7 +111,7 @@
       "default_zoom": 11,
       "score": 29,
       "level": "Low",
-      "summary": "No strong city-specific incidents were identified in the current collection period."
+      "summary": "Current city risk is being driven by security and crime."
     },
     {
       "id": "bloemfontein",
@@ -119,9 +119,9 @@
       "latitude": -29.0852,
       "longitude": 26.1596,
       "default_zoom": 11,
-      "score": 29,
+      "score": 27,
       "level": "Low",
-      "summary": "No strong city-specific incidents were identified in the current collection period."
+      "summary": "Current city risk is being driven by security and crime, unclassified news."
     },
     {
       "id": "east-london",
@@ -129,8 +129,8 @@
       "latitude": -33.0153,
       "longitude": 27.9116,
       "default_zoom": 11,
-      "score": 29,
-      "level": "Low",
+      "score": 36,
+      "level": "Guarded",
       "summary": "No strong city-specific incidents were identified in the current collection period."
     }
   ],
@@ -140,59 +140,228 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "16 Dec 2026, 11:10 UTC",
-    "last_checked": "2026-12-29T15:11:46.059529+00:00",
+    "last_checked": "2026-12-30T14:27:11.186789+00:00",
     "summary": "Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel see advice on volunteering and adventure travel abroad Travel insurance If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
   },
-  "incidents": [],
+  "incidents": [
+    {
+      "title": "Bay Hotel Staff Protest In Peak Season [Video] - 2oceansvibe News",
+      "location": "National",
+      "type": "Demonstration",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "30 Dec 2026, 06:19 UTC",
+      "summary": "Bay Hotel Staff Protest In Peak Season [Video] 2oceansvibe News",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
+      "confidence": "Reported",
+      "source": "2oceansvibe News",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUU9SMVVPZkZQOW1XR2NvWks4NTFYVGpMU0xVdFhBdU1ETnpYcGRmTVlGRzZaNW16SnVHUFJHVWxOTTJqRUdzenljMjB2WGFvTTN3aDJPajNuSEhzNFVqVWMwUmNfWFJvenlHS3JFNkVKcDhrZ2hOT185NzZNczVTYjhBWnAzRU9oMndMZFZR?oc=5",
+      "business_impact_score": 48
+    },
+    {
+      "title": "US strike on Havana: Will Africa unite behind Cuba? - The Citizen",
+      "location": "National",
+      "type": "Demonstration",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "30 Dec 2026, 12:48 UTC",
+      "summary": "US strike on Havana: Will Africa unite behind Cuba? The Citizen",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
+      "confidence": "Reported",
+      "source": "The Citizen",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcERxOTBYOWlERFBkM1liZ2hJSTFGT0hhVENoOWJVOHEybDVHZHdMSjZMbV9uNUhWU3B5LUVqVVFCa1gzTi1uYUo1Z0ZmSkE4VEZMNHdSR0RySVVfREQzdGJmb0NKN2huYzFHSWRmZ3FIVTlBaV8zbnFyX1lzbVZtUVBxYmRUOVZrZHV4Y3JXLWI1M1hQSTFqMXlR?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "Demonstration Alert - U.S. Embassy Pretoria - Pretoria, South Africa – Thursday, December 31, 2026 - U.S. Embassy & Consulates in South Africa (.gov)",
+      "location": "National",
+      "type": "Demonstration",
+      "severity": "Medium",
+      "status": "Active",
+      "time_window": "30 Dec 2026, 09:07 UTC",
+      "summary": "Demonstration Alert - U.S. Embassy Pretoria - Pretoria, South Africa – Thursday, December 31, 2026 U.S. Embassy & Consulates in South Africa (.gov)",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
+      "confidence": "Reported",
+      "source": "U.S. Embassy & Consulates in South Africa (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajE2djRFM1Bod21KcFNGRndTTk9WZ2tqb0NQcDBlazRpdnFXTkZBdVd0NU9qcV9pNzV3WFhhRklKNVBvNC1vb1lHalB3Tl81bW5HLTlSLWtoOXVOTTc2Wi1lMDdvZkFLSzBrX0xVcjVxMmk3a1A5Z2hGcUtYTFZzX1FlNzEyZVVOSGVFbFZ4VUdYc2hwQldSZ2VBcVhlTmpic09IQW9RZ0ptY09rR0dvc3Nhb04?oc=5",
+      "business_impact_score": 41
+    },
+    {
+      "title": "US strikes on Cuba spark further SA protests, with consulate demonstration planned - EWN",
+      "location": "National",
+      "type": "Demonstration",
+      "severity": "Low",
+      "status": "Active",
+      "time_window": "30 Dec 2026, 05:58 UTC",
+      "summary": "US strikes on Cuba spark further SA protests, with consulate demonstration planned EWN",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
+      "confidence": "Reported",
+      "source": "EWN",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTXNxcDN6YTZ0U2dDaklNdGhkakRuTk5OOXhwVmRoTlFtRUZYRW1lbXd2VFVyWUJhQUp4ZzNuSFRpSUNGcnI3YVQxZkNFdnA0RzZvdFNGVi0xWWVBTzF2aW9wcHhEdzdOTUJ5aHZwMFJrRXF1T1FZOFN4eHhaUnNMdWtrTEdpckkzSlVuUFlsbDMwZEx5VnJDbFZ0SVlPTFFxWWdDdlRMbDRDM200dG5CSDgwTDE?oc=5",
+      "business_impact_score": 22
+    }
+  ],
   "news": [
     {
-      "title": "South African Police Service Act: Amendment: South African Police Service Employment Regulations",
+      "title": "Bay Hotel Staff Protest In Peak Season [Video] - 2oceansvibe News",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "30 Dec 2026, 06:19 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (48/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "2oceansvibe News",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUU9SMVVPZkZQOW1XR2NvWks4NTFYVGpMU0xVdFhBdU1ETnpYcGRmTVlGRzZaNW16SnVHUFJHVWxOTTJqRUdzenljMjB2WGFvTTN3aDJPajNuSEhzNFVqVWMwUmNfWFJvenlHS3JFNkVKcDhrZ2hOT185NzZNczVTYjhBWnAzRU9oMndMZFZR?oc=5",
+      "business_impact_score": 48
+    },
+    {
+      "title": "TMPD cracks down on illegal public transport operators - SABC News",
+      "location": "Pretoria / Tshwane",
+      "city_id": "pretoria-tshwane",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "29 Dec 2026, 13:33 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with localised (pretoria / tshwane) scope and substantial business disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is movement relevance.",
+      "source": "SABC News",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcUNZTjQwRDFJNzB0Y1lRbDItVkc5VFNLV0N0VThHaThiQW9VaEJwR3hFbUpzek9sMkRGVWF0S1BHRVljYWJTNW5YOVF0ekNicmxCaW05WjliYTN5VFZGODBPUFRsNWxHYmJKQkpPZXBiUXVwTm96MHRxYjJsZWYyaUJFbnd6OGl3ejNRX0gtM3E1Nkk?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "US strike on Havana: Will Africa unite behind Cuba? - The Citizen",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "30 Dec 2026, 12:48 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (46/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "The Citizen",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcERxOTBYOWlERFBkM1liZ2hJSTFGT0hhVENoOWJVOHEybDVHZHdMSjZMbV9uNUhWU3B5LUVqVVFCa1gzTi1uYUo1Z0ZmSkE4VEZMNHdSR0RySVVfREQzdGJmb0NKN2huYzFHSWRmZ3FIVTlBaV8zbnFyX1lzbVZtUVBxYmRUOVZrZHV4Y3JXLWI1M1hQSTFqMXlR?oc=5",
+      "business_impact_score": 46
+    },
+    {
+      "title": "Cape Town Port Warns Of Seven Months Of Disruption As New Cranes Arrive - SA Trucker",
+      "location": "Cape Town",
+      "city_id": "cape-town",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "29 Dec 2026, 14:19 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (cape town) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "SA Trucker",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY3FhX1MyZm9Lcl9ZY25KZVZWNHZQOVRubTBsaGRlRzJzXzI2bnFLdTJ4NUprWUUzNElOV0tYWFA0RjUwb1hteW54M3ZMM2ZKUTRUSVNiRG9jd1NMWllpQW85Ynoxd0R6VWFCZVBkQnJYN052NndiSWQ2WmlRSkF4dE9SY1VocHpJT3A2TtIBkgFBVV95cUxPX1RUaUpNRDVNblBxazlGbnRiN2tYNU45U3JBNk9RSzZYbVk0YnpmN2RSN3A2UWk1VGtlUHRkR0lOSTloN1lTa3RpbTFXMGNiQzUxby01N0RsU1ZqLUt3UDU2dlZOaWdveDgxSzk2Y3B1S1RlLUgtQVFWbGlPcFY1RUZEZGprc1ROVURueFZMWUdtUQ?oc=5",
+      "business_impact_score": 44
+    },
+    {
+      "title": "PICS | Hawks seize millions in illegal weight-loss injections at Pretoria salon after reported fatality - IOL",
+      "location": "Pretoria / Tshwane",
+      "city_id": "pretoria-tshwane",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "30 Dec 2026, 05:07 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (pretoria / tshwane) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "IOL",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbko2cXJqWWdlYmViR0JmYXc4YnlOS0dpNEQ5MDJmdXBTSDQyaXQzNTVjSzR0Q29HMnZ0aE5vbXVKZHhUSXpuTXFNb2xFVjBIOWNhNFNvZXl0empKb0FSVElrS0tJeFU3dWFmQ3lHVE00UnZ6MGZ6NVUtZVlZVHhKWVYxWUF4ZzRTMllGR3hCQ3Y5VTd2VGZCY01UaUxUUWhfWEpNQjZGMEVuNFZaSl92dXZUOW5HZzVZcTRHdl9WOVpPcUMydWNPbHVzYmE3OHRqT2tseFVQWDc3Z0hJX3VIdnhmWQ?oc=5",
+      "business_impact_score": 44
+    },
+    {
+      "title": "Prasa reports progress on lineside fencing work as infrastructure rehabilitation drive maintains momentum - Railway Gazette International",
+      "location": "Pretoria / Tshwane",
+      "city_id": "pretoria-tshwane",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "29 Dec 2026, 13:02 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (pretoria / tshwane) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "Railway Gazette International",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYVJ6TW5paUZZSkMwQmRseVl4amxvemlrYTJ6R3c4QzBVaDZBYjdPN0VNcS01YTlfbWxscHM3SjhrWkdGeHRpUGZBQ1VMMGNBOXpEMnUyWnJkVlJPNnJMTlM4c1ZrUU82MHFyOXBlRVg4ZmIwNS11YkItM1JsSkdITDFRdkg2aUpINkwxLWhkRWQydnBfcDlRTTROaWg4VmxNZEhJalg5NFBmQ1k0Y0RldnBUOVo0UU8ySnZMZFFrOHJFNS1Jb3hNRmlURXZPbWpDOGFPR3lCaWNHTmtCZWYwemJBd1BRa1R5Q3k0VmYwQjZxN2s?oc=5",
+      "business_impact_score": 44
+    },
+    {
+      "title": "Cuba rejects US claims of weapons threat after strikes - Daily Maverick",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "28 Dec 2026, 22:28 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (43/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is indirect traveller relevance.",
+      "source": "Daily Maverick",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOURVZkpFc3dxdG9CbFZielk5ZnNEYlhHblRZcDQ1NGxNNWQycldXQnplWWtMQUR3U2dkYlI4WV9QM3N3dW42N0dZb1phOUJMcDR1SkFhRXFIajhRQXA3MWJvTExPeTVqN2l5TUdyeG1fODJRNVFCQVNpNWV6dU5KQ21id3dUUTMwT3BpS3RuQzFwNlBKRzJ4TUFSdzY3ZHhKUmpRUm1LbEtQUQ?oc=5",
+      "business_impact_score": 43
+    },
+    {
+      "title": "Watch – After years of load shedding, Eskom has spare power for data centres - Daily Maverick",
+      "location": "National",
+      "city_id": null,
+      "category": "Infrastructure",
+      "relevance": "Moderate",
+      "published": "28 Dec 2026, 14:28 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (42/100). Assessed as no clear immediate threat, with local or unspecified scope and substantial business disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is operational relevance.",
+      "source": "Daily Maverick",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOQU04M0pZOHp5ZWYzTlJxVTdCbjBvaW5mdHI2dHVlTXVweXJkNC1GeFpOaTBvS2xkcUJ1Zk54M2pZN1lYWFk3NkhxWXIwUWtUc1hwd3pxUGctS19PTi1WVTd2NDA5NmdGaG4teGU2Tk1wR0lDWUdENGlWXzBHZm5qM29sdXJMRGZMVDAtRlg0dENrZ3dFOTFYVDBQa2RldUQ3Y2NreGNrb2F1RDJlUnE0Sjg4U210WFU2WGVHVzlLMFQ?oc=5",
+      "business_impact_score": 42
+    },
+    {
+      "title": "Demonstration Alert - U.S. Embassy Pretoria - Pretoria, South Africa – Thursday, December 31, 2026 - U.S. Embassy & Consulates in South Africa (.gov)",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "30 Dec 2026, 09:07 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (41/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is indirect traveller relevance.",
+      "source": "U.S. Embassy & Consulates in South Africa (.gov)",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajE2djRFM1Bod21KcFNGRndTTk9WZ2tqb0NQcDBlazRpdnFXTkZBdVd0NU9qcV9pNzV3WFhhRklKNVBvNC1vb1lHalB3Tl81bW5HLTlSLWtoOXVOTTc2Wi1lMDdvZkFLSzBrX0xVcjVxMmk3a1A5Z2hGcUtYTFZzX1FlNzEyZVVOSGVFbFZ4VUdYc2hwQldSZ2VBcVhlTmpic09IQW9RZ0ptY09rR0dvc3Nhb04?oc=5",
+      "business_impact_score": 41
+    },
+    {
+      "title": "Local Government: Municipal Systems Act: Amendment: Regulations on Appointment and Conditions of Employment of Senior Managers, 2026: Comments invited",
       "location": "National",
       "city_id": null,
       "category": "Politics and government",
       "relevance": "Guarded",
-      "published": "29 Dec 2026, 07:21 UTC",
-      "event_date": "Tue, 29 Dec 2026 07:21:47 +0000",
-      "summary": "Guarded business impact (27/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
+      "published": "30 Dec 2026, 10:01 UTC",
+      "event_date": "Wed, 30 Dec 2026 10:01:35 +0000",
+      "summary": "Guarded business impact (28/100). Assessed as no clear immediate threat, with local scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
       "source": "South African Government",
       "confidence": "Confirmed",
-      "url": "https://www.gov.za/documents/notices/south-african-police-service-act-amendment-south-african-police-service",
-      "business_impact_score": 27
-    },
-    {
-      "title": "Financial Markets: Approval of amendments to the A2X Trading Rules: Central Order Book Cross Trade Type",
-      "location": "National",
-      "city_id": null,
-      "category": "Economy and business",
-      "relevance": "Guarded",
-      "published": "28 Dec 2026, 10:37 UTC",
-      "event_date": "Mon, 28 Dec 2026 10:37:17 +0000",
-      "summary": "Guarded business impact (27/100). Assessed as no clear immediate threat, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is official or primary source; traveller relevance is indirect traveller relevance. Calibration applied: local impact ceiling.",
-      "source": "South African Government",
-      "confidence": "Confirmed",
-      "url": "https://www.gov.za/documents/notices/financial-markets-approval-amendments-a2x-trading-rules-central-order-book-cross",
-      "business_impact_score": 27
+      "url": "https://www.gov.za/documents/notices/local-government-municipal-systems-act-amendment-regulations-appointment-and",
+      "business_impact_score": 28
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "afrikaans": {
-      "word": "Produktief",
-      "english": "Productive",
-      "pronunciation": "pro-duk-TEEF",
-      "example": "Dit was baie produktief.",
-      "example_english": "That was very productive.",
-      "use_note": "A positive, professional way to describe a useful meeting or discussion."
+      "word": "Dankie",
+      "english": "Thank you",
+      "pronunciation": "DAHN-kee",
+      "example": "Dankie vir jou tyd.",
+      "example_english": "Thank you for your time.",
+      "use_note": "A simple, widely useful expression of thanks after a meeting, introduction or assistance."
     },
     "isixhosa": {
-      "word": "Kulungile",
-      "english": "It is okay / All right",
-      "pronunciation": "koo-loon-GEE-leh",
-      "example": "Kulungile.",
-      "example_english": "All right.",
-      "use_note": "A useful acknowledgement in everyday conversation."
+      "word": "Unjani?",
+      "english": "How are you? (one person)",
+      "pronunciation": "oon-JAH-nee",
+      "example": "Molo, unjani?",
+      "example_english": "Hello, how are you?",
+      "use_note": "A friendly follow-up to a greeting when speaking to one person."
     },
     "rotation": "daily",
     "source_type": "curated"
