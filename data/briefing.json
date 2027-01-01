@@ -2,12 +2,12 @@
   "metadata": {
     "project": "South Africa Business Risk Desk",
     "data_status": "live intelligence",
-    "generated_at": "2026-12-31T14:39:28.224901+00:00",
-    "generated_display": "31 Dec 2026, 14:39",
+    "generated_at": "2027-01-01T15:02:11.971580+00:00",
+    "generated_display": "01 Jan 2027, 15:02",
     "timezone": "Europe/London",
-    "raw_item_count": 600,
-    "normalised_item_count": 87,
-    "final_item_count": 85,
+    "raw_item_count": 510,
+    "normalised_item_count": 74,
+    "final_item_count": 72,
     "collector_results": {
       "FCDO travel advice": {
         "status": "success",
@@ -19,7 +19,7 @@
       },
       "National and city news": {
         "status": "success",
-        "item_count": 574
+        "item_count": 484
       },
       "i-TRAFFIC": {
         "status": "success",
@@ -28,26 +28,26 @@
     }
   },
   "national": {
-    "score": 69,
+    "score": 67,
     "level": "High",
     "seven_day_change": 0,
-    "summary": "High national business risk (69/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
+    "summary": "High national business risk (67/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest.",
     "components": [
       {
         "name": "Security",
-        "score": 29
+        "score": 32
       },
       {
         "name": "Civil unrest",
-        "score": 46
+        "score": 47
       },
       {
         "name": "Infrastructure",
-        "score": 29
+        "score": 24
       },
       {
         "name": "Transport",
-        "score": 49
+        "score": 45
       },
       {
         "name": "Business environment",
@@ -57,9 +57,9 @@
   },
   "timeline": [
     {
-      "date": "31 Dec",
-      "score": 69,
-      "explanation": "High national business risk (69/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
+      "date": "01 Jan",
+      "score": 67,
+      "explanation": "High national business risk (67/100). The main current drivers are Road and transport disruption, Security and crime, Protests and civil unrest."
     }
   ],
   "cities": [
@@ -69,9 +69,9 @@
       "latitude": -26.2041,
       "longitude": 28.0473,
       "default_zoom": 11,
-      "score": 32,
+      "score": 47,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by road and transport disruption, infrastructure."
+      "summary": "Current city risk is being driven by road and transport disruption."
     },
     {
       "id": "cape-town",
@@ -89,7 +89,7 @@
       "latitude": -25.7479,
       "longitude": 28.2293,
       "default_zoom": 11,
-      "score": 33,
+      "score": 37,
       "level": "Guarded",
       "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
     },
@@ -99,9 +99,9 @@
       "latitude": -29.8587,
       "longitude": 31.0218,
       "default_zoom": 11,
-      "score": 46,
+      "score": 35,
       "level": "Guarded",
-      "summary": "Current city risk is being driven by road and transport disruption, unclassified news."
+      "summary": "Current city risk is being driven by protests and civil unrest, road and transport disruption."
     },
     {
       "id": "gqeberha",
@@ -109,9 +109,9 @@
       "latitude": -33.9608,
       "longitude": 25.6022,
       "default_zoom": 11,
-      "score": 29,
-      "level": "Low",
-      "summary": "Current city risk is being driven by security and crime."
+      "score": 37,
+      "level": "Guarded",
+      "summary": "No strong city-specific incidents were identified in the current collection period."
     },
     {
       "id": "bloemfontein",
@@ -119,8 +119,8 @@
       "latitude": -29.0852,
       "longitude": 26.1596,
       "default_zoom": 11,
-      "score": 28,
-      "level": "Low",
+      "score": 32,
+      "level": "Guarded",
       "summary": "Current city risk is being driven by security and crime, unclassified news."
     },
     {
@@ -129,7 +129,7 @@
       "latitude": -33.0153,
       "longitude": 27.9116,
       "default_zoom": 11,
-      "score": 38,
+      "score": 37,
       "level": "Guarded",
       "summary": "No strong city-specific incidents were identified in the current collection period."
     }
@@ -140,25 +140,25 @@
     "status": "Official travel advice available",
     "section": "Warnings and insurance",
     "last_updated": "16 Dec 2026, 11:10 UTC",
-    "last_checked": "2026-12-31T14:39:28.224901+00:00",
+    "last_checked": "2027-01-01T15:02:11.971580+00:00",
     "summary": "Before you travel No travel can be guaranteed safe. Read all the advice in this guide. You may also find it helpful to: see general advice for women travellers read our guide on disability and travel abroad see general advice for LGBT+ travellers read about safety for solo and independent travel see advice on volunteering and adventure travel abroad Travel insurance If you choose to travel, research your destinations and get appropriate travel insurance . Insurance should cover your itinerary, planned activities...",
     "url": "https://www.gov.uk/foreign-travel-advice/south-africa/warnings-and-insurance",
     "confidence": "Confirmed"
   },
   "incidents": [
     {
-      "title": "N3 Durban-bound Closed After Fiery Truck Crash Near Swinburne - SA Trucker",
+      "title": "Durban residents bring traffic to standstill in protest over worsening water crisis - IOL",
       "location": "Durban / eThekwini",
-      "type": "Road closure",
-      "severity": "Low",
+      "type": "Demonstration",
+      "severity": "Medium",
       "status": "Active",
-      "time_window": "31 Dec 2026, 07:38 UTC",
-      "summary": "N3 Durban-bound Closed After Fiery Truck Crash Near Swinburne SA Trucker",
-      "action": "Check the route before departure and allow additional journey time.",
+      "time_window": "31 Dec 2026, 15:00 UTC",
+      "summary": "Durban residents bring traffic to standstill in protest over worsening water crisis IOL",
+      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
       "confidence": "Reported",
-      "source": "SA Trucker",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSDExT0IySnZLU3lMNVhXWGRYcXVTZWxYWC1HTFVuTUkwQmlLYXpadlRlc0p4M1J3VDRrdGZfMzJLeGg4a0tfTXIycHVvTzAwRjUyVjlNNU9pbEd3NXpoUVJkTXhoaDFNOVBMU1Z3aGJHdF9CY3NCdGpYbXo5QVRkStIBhgFBVV95cUxQY3FneGdGMFBWaTZnX1JVRnJfa2tiZWlaSjVPbmxXb3VGX1owNWFTTjdmTmlDSU5LUnRNT2FQTnV5Tk1OV29Wc1RrdFlIcnZyejFxdnJSa2JnWnIzY1hPeFdaaldhQXVyZmw4TGtQY0RrWlBwckROdW1PSS1Mb0lnNUZEY2Jvdw?oc=5",
-      "business_impact_score": 24
+      "source": "IOL",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZk5FUkNFYkhjN0J3ZXYwLVhyekROVERFRHhVN0JMRmNOVmFqVHl3N0ZYLVNPVHA4bWI2VUtrc2U1VF9NUy1ydHZ5anF6TUJMWnVxQTFUZE9XYXZXUXNxN3ZpVnBCVXIyR1FpX0tCS25nMTFib2xkalFVT0pPVnhZakZYaW9pTnlzRUl0QUFzSTAwSnNGTy15cW81ckNUVDlSSDR5VW4xN04xclBoaGJUc3YtdUc2WHF5cXIzaWVJZVlRUm5JTF9SMkZxZXZLUQ?oc=5",
+      "business_impact_score": 49
     },
     {
       "title": "Cuba strike was far away from 192 South Africa medical students: Motsoaledi - TimesLIVE",
@@ -175,91 +175,35 @@
       "business_impact_score": 48
     },
     {
-      "title": "‘Lift US blockade now’: South Africans take Cuba solidarity protest to US consulate - Daily Maverick",
+      "title": "Today in Africa: Drone Strike Kills Al Jazeera Cameraman in Eastern Sudan - OkayAfrica",
       "location": "National",
       "type": "Demonstration",
       "severity": "Medium",
       "status": "Active",
-      "time_window": "30 Dec 2026, 19:59 UTC",
-      "summary": "‘Lift US blockade now’: South Africans take Cuba solidarity protest to US consulate Daily Maverick",
+      "time_window": "31 Dec 2026, 19:06 UTC",
+      "summary": "Today in Africa: Drone Strike Kills Al Jazeera Cameraman in Eastern Sudan OkayAfrica",
       "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
       "confidence": "Reported",
-      "source": "Daily Maverick",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeUozN0RMc1BwTHgxZ2gwdHlxcXhSc0kwWkFmOUZqMjRpaWN0c1VNSS1NNHpxQ1VGeGJ4clB0UmdxUFNsdDZtNnVZMUZOVXpmRnlsMXB5U1Y2UGVNcVk3ckR6NHNKazl5NUxqNEN1M09uR191ekhkZWtKb0VxcU1nQWkzT080LUwyM3lKek9rc1ZCV2FmSTVEUHNnZzZEX0xYS21oN3dib3FOY1VwMEhUag?oc=5",
-      "business_impact_score": 48
-    },
-    {
-      "title": "Eye on Africa - South Africans voice solidarity after US strikes on Cuba - France 24",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "30 Dec 2026, 21:57 UTC",
-      "summary": "Eye on Africa - South Africans voice solidarity after US strikes on Cuba France 24",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "France 24",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVnBfNjVkdGxfeDdwVjh1T1l1OW9vTzhaQkY4QzNiZEFVRENLRDhkYWZ1LUM5N2VqdG5nTkN0cEFnN3pFOGJYNnBxSUxRS2FweXpZaDAySXRGZWYzUTFxM2JqUXNiT1JQQjd6dlZoYkVOcU5NMjZWWm8tWjZQS2ZfSDBSdFlJRFViV3NnUlBHcVR5S2tONVJZUU5Lc3BZOG9fdkdHOFhkUk9oSG1oZmtTSzQ2emlQMWM?oc=5",
-      "business_impact_score": 41
-    },
-    {
-      "title": "Demonstration Alert - U.S. Embassy Pretoria - Pretoria, South Africa – Thursday, December 31, 2026 - U.S. Embassy & Consulates in South Africa (.gov)",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "30 Dec 2026, 21:07 UTC",
-      "summary": "Demonstration Alert - U.S. Embassy Pretoria - Pretoria, South Africa – Thursday, December 31, 2026 U.S. Embassy & Consulates in South Africa (.gov)",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "U.S. Embassy & Consulates in South Africa (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajE2djRFM1Bod21KcFNGRndTTk9WZ2tqb0NQcDBlazRpdnFXTkZBdVd0NU9qcV9pNzV3WFhhRklKNVBvNC1vb1lHalB3Tl81bW5HLTlSLWtoOXVOTTc2Wi1lMDdvZkFLSzBrX0xVcjVxMmk3a1A5Z2hGcUtYTFZzX1FlNzEyZVVOSGVFbFZ4VUdYc2hwQldSZ2VBcVhlTmpic09IQW9RZ0ptY09rR0dvc3Nhb04?oc=5",
-      "business_impact_score": 41
-    },
-    {
-      "title": "South Africans rally in solidarity with Cuba, condemn US strikes and demand accountability - Africanews",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "30 Dec 2026, 16:59 UTC",
-      "summary": "South Africans rally in solidarity with Cuba, condemn US strikes and demand accountability Africanews",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "Africanews",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTy1SMk43VkdNOEMtaFd1NUpGaE5PcWpNc0ZySzRuaFNlb3RpWHJJRGpkNk1feExCU1BfREVrUDU0Nk5ialhRamlOLWJ2LU16NzF6blh5M0xzR3ViLVVYdWJQT1lGWkNVT0g5VHpiX0dsM3RUOWRRUFEwYVlMdXJrdmhYN0dmY3hMSHpreC02VUlFSHhBaVJfazBzLTg5S2JPd3R1YVBHdjV0a1hPYXozb2EzSWVNci1FeWU1bzRMbm5QdlZEUjRJ0gHMAUFVX3lxTE9JWW52Y1ZFNDByczZGQUVKSUFMMm9icm1WTEk2blgxMVlKdU1SbGUtTFdESzdPTHhucWoycTEycEhOY0hadlREWC1tS2ZGV19ETGRpSGlNWFpxZlhWSW1IakpXTzdHM3NzMWVwSUFIYVA5Y0ZmM3g4NFpIUVRmdjN5TFFkTWIxZ2kyTGI4TGVySGh5QUpfSE40Y050WXN0MXViaEJPYXdYdnRrVE5JbUZfYXFJY1MtZWpJRTNpZU9pUUFMTTdnQk5EOFVMdw?oc=5",
-      "business_impact_score": 41
-    },
-    {
-      "title": "Africa rallies behind Cuba as US strikes on Caribbean nation draw outrage - DW.com",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Medium",
-      "status": "Active",
-      "time_window": "30 Dec 2026, 13:54 UTC",
-      "summary": "Africa rallies behind Cuba as US strikes on Caribbean nation draw outrage DW.com",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "DW.com",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFMS0xb1h5eTFmNEpXYlA4VE5uWl84U210YXFGYVRKNDhGRkhacGR4RXZJaGxZTUUzQWlHaF93eC1vbVhqdmMzc0IwZmpYbW9zUnRZLVpsc2tvWFRrek1ianNoRVlRcERwaUFKdG9HVzU1cXBqSTJMNGQySFBUa0XSAX9BVV95cUxQZ3UwSHFHaENpaFNncUpNWEpJQXQwVVhFS0FJbEFpOGdkWklieE9RVXhoRlMweXNLRVYxcGktc1B2ZG96VVNIaXhvSG9EakZnMXptWC1UWEluQmJxeTVHYkdvbEZzOXBUZ2lhNWxFR255ZFNGZUlCUEQ4c2VGNXJZ?oc=5",
-      "business_impact_score": 41
-    },
-    {
-      "title": "US strikes on Cuba spark further SA protests, with consulate demonstration planned - EWN",
-      "location": "National",
-      "type": "Demonstration",
-      "severity": "Low",
-      "status": "Active",
-      "time_window": "30 Dec 2026, 19:37 UTC",
-      "summary": "US strikes on Cuba spark further SA protests, with consulate demonstration planned EWN",
-      "action": "Avoid the affected area, confirm meeting access and allow additional travel time.",
-      "confidence": "Reported",
-      "source": "EWN",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX2hBbjZWb3JZUTJPSWdoS184SzUtSEtneFI1eDVIWFAzd19hTThDSHhiM0J3dVFkODlxZERLOE43d3lSQmdFeVRyTW9kUHVYV2hjRU00LUpFVnFGWk9JSHZiMWV5VjJjUWRDQ2htSWx4N09RUjJmYlI3Tmc1Mk1FdnF5TkVrNThidGctVXEtRDI5VGRSNXFjQVdZQmhRamNnRkFkai1Pbw?oc=5",
-      "business_impact_score": 22
+      "source": "OkayAfrica",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNalVHbjBBOWRSMHVTME56U0tNSDRKelYwclltQnlIQnlrT2xpLWpOQVAtQ0k1RlM3NWhGNHctTkhJeENZQlFWczZPSElRd3NaY0ZVbXRaeEhxM2dVU3FHYVNVOFB2Z2FTUlhwYjNQX0dLRjR1TmV5VU9SMXg0aXliMWFLRFFkY2hXSU5CVnloNUdwZWg4RlhFVHQtMUxIdDdFTVNWVE5fQzRYX2s?oc=5",
+      "business_impact_score": 45
     }
   ],
   "news": [
+    {
+      "title": "Durban residents bring traffic to standstill in protest over worsening water crisis - IOL",
+      "location": "Durban / eThekwini",
+      "city_id": "durban-ethekwini",
+      "category": "Protests and civil unrest",
+      "relevance": "Moderate",
+      "published": "31 Dec 2026, 15:00 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (49/100). Assessed as serious disruptive incident, with localised (durban / ethekwini) scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "IOL",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZk5FUkNFYkhjN0J3ZXYwLVhyekROVERFRHhVN0JMRmNOVmFqVHl3N0ZYLVNPVHA4bWI2VUtrc2U1VF9NUy1ydHZ5anF6TUJMWnVxQTFUZE9XYXZXUXNxN3ZpVnBCVXIyR1FpX0tCS25nMTFib2xkalFVT0pPVnhZakZYaW9pTnlzRUl0QUFzSTAwSnNGTy15cW81ckNUVDlSSDR5VW4xN04xclBoaGJUc3YtdUc2WHF5cXIzaWVJZVlRUm5JTF9SMkZxZXZLUQ?oc=5",
+      "business_impact_score": 49
+    },
     {
       "title": "Cuba strike was far away from 192 South Africa medical students: Motsoaledi - TimesLIVE",
       "location": "National",
@@ -303,18 +247,18 @@
       "business_impact_score": 47
     },
     {
-      "title": "Durban Airport (DUR) Guide: Terminals and Transport - The Aviation Hub",
-      "location": "Durban / eThekwini",
-      "city_id": "durban-ethekwini",
-      "category": "Road and transport disruption",
+      "title": "Today in Africa: Drone Strike Kills Al Jazeera Cameraman in Eastern Sudan - OkayAfrica",
+      "location": "National",
+      "city_id": null,
+      "category": "Protests and civil unrest",
       "relevance": "Moderate",
-      "published": "30 Dec 2026, 01:00 UTC",
+      "published": "31 Dec 2026, 19:06 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (46/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is direct travel relevance.",
-      "source": "The Aviation Hub",
+      "summary": "Moderate business impact (45/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is short-term; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance.",
+      "source": "OkayAfrica",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94aDdFUm0wbW9JazVhUlhxMDhCLV9Ybkd0MGJzVEo4bkJzSG9IVTNBUWJ2ZUZyYnVjVDFYM2U0Q2dFUF9WZGFpUVpTUHRBalF3TjE3WUhtTjB3Y0RQd2Fz?oc=5",
-      "business_impact_score": 46
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNalVHbjBBOWRSMHVTME56U0tNSDRKelYwclltQnlIQnlrT2xpLWpOQVAtQ0k1RlM3NWhGNHctTkhJeENZQlFWczZPSElRd3NaY0ZVbXRaeEhxM2dVU3FHYVNVOFB2Z2FTUlhwYjNQX0dLRjR1TmV5VU9SMXg0aXliMWFLRFFkY2hXSU5CVnloNUdwZWg4RlhFVHQtMUxIdDdFTVNWVE5fQzRYX2s?oc=5",
+      "business_impact_score": 45
     },
     {
       "title": "Motorists warned of increased N3 traffic as soccer fans head to Durban for Carling Cup final - IOL",
@@ -322,12 +266,26 @@
       "city_id": "durban-ethekwini",
       "category": "Road and transport disruption",
       "relevance": "Moderate",
-      "published": "31 Dec 2026, 07:23 UTC",
+      "published": "01 Jan 2027, 06:34 UTC",
       "event_date": "",
       "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (durban / ethekwini) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
       "source": "IOL",
       "confidence": "Reported",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcjVUenFWSy14SF9DdHdTVk5UV3F4by1HRkE5WC1PY3REZ0dOODU0QzVwVDd1TTNySWxkeWtudGkzbGwyQl8yOVd3TmdoRFp2OEl1NlFkNDYwWGVZUUplUVRTLTVKenJyT01RZFV3eUlveFJfbEtFcWZYQ0ZlQ2RzNlJlWlVsSWpYY2RLbXI3VVZlQkMxanpOUWh3VUg5NGVoT2lsR0dOaFJsZ01faUEwYmlxOVpoazJwNnJoWk1vNHhjVFdRRzBaZmE2VmcwWDI0RDFlYVVJcw?oc=5",
+      "business_impact_score": 44
+    },
+    {
+      "title": "PICS | Hawks seize millions in illegal weight-loss injections at Pretoria salon after reported fatality - IOL",
+      "location": "Pretoria / Tshwane",
+      "city_id": "pretoria-tshwane",
+      "category": "Road and transport disruption",
+      "relevance": "Moderate",
+      "published": "01 Jan 2027, 02:04 UTC",
+      "event_date": "",
+      "summary": "Moderate business impact (44/100). Assessed as no clear immediate threat, with localised (pretoria / tshwane) scope and substantial business disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is movement relevance.",
+      "source": "IOL",
+      "confidence": "Reported",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQbko2cXJqWWdlYmViR0JmYXc4YnlOS0dpNEQ5MDJmdXBTSDQyaXQzNTVjSzR0Q29HMnZ0aE5vbXVKZHhUSXpuTXFNb2xFVjBIOWNhNFNvZXl0empKb0FSVElrS0tJeFU3dWFmQ3lHVE00UnZ6MGZ6NVUtZVlZVHhKWVYxWUF4ZzRTMllGR3hCQ3Y5VTd2VGZCY01UaUxUUWhfWEpNQjZGMEVuNFZaSl92dXZUOW5HZzVZcTRHdl9WOVpPcUMydWNPbHVzYmE3OHRqT2tseFVQWDc3Z0hJX3VIdnhmWQ?oc=5",
       "business_impact_score": 44
     },
     {
@@ -345,79 +303,51 @@
       "business_impact_score": 44
     },
     {
-      "title": "Eye on Africa - South Africans voice solidarity after US strikes on Cuba - France 24",
-      "location": "National",
-      "city_id": null,
-      "category": "Protests and civil unrest",
+      "title": "Police arrest robbery suspect and profile 80 people in Bloemfontein - novanews.co.za",
+      "location": "Bloemfontein",
+      "city_id": "bloemfontein",
+      "category": "Security and crime",
       "relevance": "Moderate",
-      "published": "30 Dec 2026, 21:57 UTC",
+      "published": "01 Jan 2027, 06:44 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (41/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is indirect traveller relevance.",
-      "source": "France 24",
+      "summary": "Moderate business impact (43/100). Assessed as material incident, with localised (bloemfontein) scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is operational relevance. Calibration applied: local impact ceiling.",
+      "source": "novanews.co.za",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVnBfNjVkdGxfeDdwVjh1T1l1OW9vTzhaQkY4QzNiZEFVRENLRDhkYWZ1LUM5N2VqdG5nTkN0cEFnN3pFOGJYNnBxSUxRS2FweXpZaDAySXRGZWYzUTFxM2JqUXNiT1JQQjd6dlZoYkVOcU5NMjZWWm8tWjZQS2ZfSDBSdFlJRFViV3NnUlBHcVR5S2tONVJZUU5Lc3BZOG9fdkdHOFhkUk9oSG1oZmtTSzQ2emlQMWM?oc=5",
-      "business_impact_score": 41
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORHV4UFh3SVY0eDItRFplZmtnRjh3b2RneTFwMHY5UXNlU21zTzhqQXZwb3c2TmRNRnJFLTh4OFdodEtmMFR4YURlY2VzNlpmUDNjZV9FQUdRdzNORzk2NzNCYk1YZ3B0TXFmNjU5TGtQZWJaN2RvZldlVG1fU0hEYXB0eHF4UU80dXVpRDMtbE13LUpWS1E3bjZhNzZ2eEUzdTVmRG1fYU0ydTNI?oc=5",
+      "business_impact_score": 43
     },
     {
-      "title": "Demonstration Alert - U.S. Embassy Pretoria - Pretoria, South Africa – Thursday, December 31, 2026 - U.S. Embassy & Consulates in South Africa (.gov)",
+      "title": "US strikes on Cuba about ‘self-enrichment’, says ANC’s deputy secretary-general - News24",
       "location": "National",
       "city_id": null,
       "category": "Protests and civil unrest",
       "relevance": "Moderate",
-      "published": "30 Dec 2026, 21:07 UTC",
+      "published": "30 Dec 2026, 16:27 UTC",
       "event_date": "",
-      "summary": "Moderate business impact (41/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is indirect traveller relevance.",
-      "source": "U.S. Embassy & Consulates in South Africa (.gov)",
+      "summary": "Moderate business impact (43/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is established news source; traveller relevance is indirect traveller relevance.",
+      "source": "News24",
       "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPajE2djRFM1Bod21KcFNGRndTTk9WZ2tqb0NQcDBlazRpdnFXTkZBdVd0NU9qcV9pNzV3WFhhRklKNVBvNC1vb1lHalB3Tl81bW5HLTlSLWtoOXVOTTc2Wi1lMDdvZkFLSzBrX0xVcjVxMmk3a1A5Z2hGcUtYTFZzX1FlNzEyZVVOSGVFbFZ4VUdYc2hwQldSZ2VBcVhlTmpic09IQW9RZ0ptY09rR0dvc3Nhb04?oc=5",
-      "business_impact_score": 41
-    },
-    {
-      "title": "South Africans rally in solidarity with Cuba, condemn US strikes and demand accountability - Africanews",
-      "location": "National",
-      "city_id": null,
-      "category": "Protests and civil unrest",
-      "relevance": "Moderate",
-      "published": "30 Dec 2026, 16:59 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (41/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is indirect traveller relevance.",
-      "source": "Africanews",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTy1SMk43VkdNOEMtaFd1NUpGaE5PcWpNc0ZySzRuaFNlb3RpWHJJRGpkNk1feExCU1BfREVrUDU0Nk5ialhRamlOLWJ2LU16NzF6blh5M0xzR3ViLVVYdWJQT1lGWkNVT0g5VHpiX0dsM3RUOWRRUFEwYVlMdXJrdmhYN0dmY3hMSHpreC02VUlFSHhBaVJfazBzLTg5S2JPd3R1YVBHdjV0a1hPYXozb2EzSWVNci1FeWU1bzRMbm5QdlZEUjRJ0gHMAUFVX3lxTE9JWW52Y1ZFNDByczZGQUVKSUFMMm9icm1WTEk2blgxMVlKdU1SbGUtTFdESzdPTHhucWoycTEycEhOY0hadlREWC1tS2ZGV19ETGRpSGlNWFpxZlhWSW1IakpXTzdHM3NzMWVwSUFIYVA5Y0ZmM3g4NFpIUVRmdjN5TFFkTWIxZ2kyTGI4TGVySGh5QUpfSE40Y050WXN0MXViaEJPYXdYdnRrVE5JbUZfYXFJY1MtZWpJRTNpZU9pUUFMTTdnQk5EOFVMdw?oc=5",
-      "business_impact_score": 41
-    },
-    {
-      "title": "Africa rallies behind Cuba as US strikes on Caribbean nation draw outrage - DW.com",
-      "location": "National",
-      "city_id": null,
-      "category": "Protests and civil unrest",
-      "relevance": "Moderate",
-      "published": "30 Dec 2026, 13:54 UTC",
-      "event_date": "",
-      "summary": "Moderate business impact (41/100). Assessed as serious disruptive incident, with local or unspecified scope and limited immediate disruption. Duration is duration unclear; source assessment is source confidence not independently confirmed; traveller relevance is indirect traveller relevance.",
-      "source": "DW.com",
-      "confidence": "Reported",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBFMS0xb1h5eTFmNEpXYlA4VE5uWl84U210YXFGYVRKNDhGRkhacGR4RXZJaGxZTUUzQWlHaF93eC1vbVhqdmMzc0IwZmpYbW9zUnRZLVpsc2tvWFRrek1ianNoRVlRcERwaUFKdG9HVzU1cXBqSTJMNGQySFBUa0XSAX9BVV95cUxQZ3UwSHFHaENpaFNncUpNWEpJQXQwVVhFS0FJbEFpOGdkWklieE9RVXhoRlMweXNLRVYxcGktc1B2ZG96VVNIaXhvSG9EakZnMXptWC1UWEluQmJxeTVHYkdvbEZzOXBUZ2lhNWxFR255ZFNGZUlCUEQ4c2VGNXJZ?oc=5",
-      "business_impact_score": 41
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTlUxbjlvTXk0YlRqQzgwTGxPY2ViakktSlcxakl4dGtpNVRuUWhPNkxlY25aQTNGTllWSncwOHRJbUxDdG5MODhueTdHb2NLTF9RUEdyVjBReThyZ0FTeFkzTFpNNTVFVkhZR1V2WFF2Znl2RVhMMVRtbzlkYURPcXJSX0c4dV9KeGpIVXFKUzBiS0VDZGhsTWxlZkQ0Q1Q1LXlrRzcwcHdHMDN4SGY0QWFESHlVMWF3WElQak4zSm1FRnc?oc=5",
+      "business_impact_score": 43
     }
   ],
   "daily_language_brief": {
-    "date": "2026-12-31",
+    "date": "2027-01-01",
     "afrikaans": {
-      "word": "Baie dankie",
-      "english": "Thank you very much",
-      "pronunciation": "BY-uh DAHN-kee",
-      "example": "Baie dankie vir die vergadering.",
-      "example_english": "Thank you very much for the meeting.",
-      "use_note": "A warmer form of thanks that remains appropriate in professional and hospitality settings."
+      "word": "Asseblief",
+      "english": "Please",
+      "pronunciation": "AH-suh-bleef",
+      "example": "Koffie, asseblief.",
+      "example_english": "Coffee, please.",
+      "use_note": "Useful for polite requests; courtesy is important when dealing with colleagues, hosts and service staff."
     },
     "isixhosa": {
-      "word": "Sala kakuhle",
-      "english": "Goodbye (to one person staying)",
-      "pronunciation": "SAH-lah kah-KOO-hleh",
-      "example": "Sala kakuhle.",
-      "example_english": "Goodbye.",
-      "use_note": "Traditionally said by the person leaving to one person who is staying."
+      "word": "Molweni",
+      "english": "Hello (several people)",
+      "pronunciation": "moh-LWEH-nee",
+      "example": "Molweni.",
+      "example_english": "Hello, everyone.",
+      "use_note": "The plural greeting, useful when entering a meeting or greeting a group."
     },
     "rotation": "daily",
     "source_type": "curated"
